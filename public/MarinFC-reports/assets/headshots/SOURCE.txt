@@ -1,0 +1,9 @@
+Player headshots for Marin FC B2013-14 Blue player cards.
+
+Files: <jersey>.jpg (400x400 JPEG, quality 80). EXIF and GPS metadata are stripped.
+
+Source: club roster photos from the team's Byga roster, downloaded for this
+purpose and cropped to a face-friendly square (bias toward the top of the
+frame). Originals are not stored in this folder or in the published repo.
+
+The Marin FC crest remains a separate asset (../marinfc-logo.png).
