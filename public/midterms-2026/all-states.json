@@ -9,7 +9,7 @@
     "2018": "https://www.fec.gov/resources/cms-content/documents/federalelections2018.pdf",
     "2022": "https://www.fec.gov/resources/cms-content/documents/federalelections2022.pdf"
   },
-  "house_2026_gap": "2026 House votes are the AP election-results file at Nov. 27, 2026, 9:14 AM PT, summed by party. Counts were not lowered unless every House district in the state is marked certified. Called seats are unchanged: 259 Democratic and 173 Republican, with 3 uncalled. Louisiana's 5th and 6th districts are Dec. 12 runoffs. D.C. has no voting House seat. Official ballots are a separate measure.",
+  "house_2026_gap": "2026 House votes are the AP election-results file at Nov. 28, 2026, 9:21 AM PT, summed by party. Counts were not lowered unless every House district in the state is marked certified. Called seats are unchanged: 259 Democratic and 173 Republican, with 3 uncalled. Louisiana's 5th and 6th districts are Dec. 12 runoffs. D.C. has no voting House seat. Official ballots are a separate measure.",
   "states": [
     {
       "code": "AL",
@@ -1547,12 +1547,12 @@
         "other": 6146,
         "districts": 2,
         "zero_districts": [],
-        "percent_in": 98.4,
-        "percent_min": 97.8,
+        "percent_in": 99.0,
+        "percent_min": 99.0,
         "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "source": "AP election-results file, Nov. 28, 2026, 9:21 AM PT, summed by party. Not certified. Expected vote is 99.0%, up from 98.4%. Party totals were not changed.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Nov. 28, 2026, 9:21 AM PT"
       },
       "top_2026": {
         "office": "Governor",
@@ -3070,15 +3070,15 @@
       },
       "top_2022": null,
       "official_ballots": {
-        "ballots": 2009313,
+        "ballots": 2010140,
         "registered": 3109199,
-        "turnout_pct": 64.62,
+        "turnout_pct": 64.65,
         "certified": false,
         "certification_date": null,
-        "as_of": "Nov. 26, 2026, 9:15 AM PT",
+        "as_of": "Nov. 28, 2026, 9:15 AM PT",
         "source": "Oregon Secretary of State",
         "url": "https://results.oregonvotes.gov/",
-        "measure": "Ballots counted on the state results page. Results last updated 11/26/2026, 9:15 AM PT. The page prints 3,106,679 active registered voters. The stored count of 3,109,199 was kept because it is higher. Turnout here is 2,009,313 divided by 3,109,199. The page does not say certified."
+        "measure": "Ballots counted on the state results page. Results last updated 11/28/2026, 9:15 AM PT. The page prints 3,104,929 active registered voters. The stored count of 3,109,199 was kept because it is higher. Turnout here is 2,010,140 divided by 3,109,199. The page does not say certified."
       }
     },
     {
@@ -4720,6 +4720,6 @@
     "label": "Latest count, not certified",
     "source": "Associated Press election-results file",
     "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-    "as_of": "Nov. 27, 2026, 9:14 AM PT"
+    "as_of": "Nov. 28, 2026, 9:21 AM PT"
   }
 }
