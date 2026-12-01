@@ -1,7 +1,8 @@
 {
-  "lastUpdated": "2026-11-29T09:15:00-08:00",
-  "lastUpdatedLabel": "Sun Nov 29, 2026, 9:15 AM PT",
+  "lastUpdated": "2026-12-01T09:15:00-08:00",
+  "lastUpdatedLabel": "Tue Dec 1, 2026, 9:15 AM PT",
   "notes": [
+    "Dec. 1, 9:15 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is D 66,975,771, R 50,234,143, Other 1,790,380. California official ballots are 13,529,347 (SOS 8:07 a.m. Dec. 1), up from 13,523,171, not certified. Governor Xavier Becerra is 8,744,520 and Steve Hilton is 4,573,675, the higher AP figures from 8:01 a.m. PT. Oregon ballots counted are 2,012,211 as of 9:00 AM PT, up from 2,010,140. The page prints 3,093,038 active registered voters; 3,109,199 was kept because it is higher. The AP file marks House districts certified in Colorado, Indiana, Maine, Michigan, Montana, and Nebraska, and those vote totals were updated. Maine governor and Senate, and Michigan governor and Senate, are marked certified in the AP file. Certified replacements that lowered a count: MI House rep 2,108,972 to 2,108,297; MI John James 2,095,233 to 2,094,566; MI Anthony Hudson 44,504 to 44,497; MI Donna Brandenburg 20,146 to 20,140; MI Mike Rogers 2,181,111 to 2,180,444; MI Lydia Christensen 49,707 to 49,699; MI Tim Long 26,550 to 26,535; MI Douglas P. Marsh 12,564 to 12,554; MI Walter P. Kristy 7,262 to 7,253.",
     "Nov. 29, 9:15 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is unchanged at D 66,968,911, R 50,231,435, Other 1,789,168. Colorado certified the election on Nov. 27: 2,738,648 ballots cast, 66.68% of 4,106,918 active voters. That certified total replaces 2,765,912 ballots returned as of Nov. 12, which was not certified. California official ballots remain 13,523,171 and Oregon ballots counted remain 2,010,140.",
     "Nov. 28, 9:21 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is unchanged at D 66,968,911, R 50,231,435, Other 1,789,168. California official ballots are 13,523,171 (SOS 12:37 p.m. Nov. 27), up from 13,522,931, not certified. Governor Xavier Becerra is 8,740,865 and Steve Hilton is 4,571,086, from that same SOS report. Oregon ballots counted are 2,010,140 as of 9:15 AM PT, up from 2,009,313. The page prints 3,104,929 active registered voters; 3,109,199 was kept because it is higher. Maine's expected House vote is 99.0%, up from 98.4%. The vote totals were not changed.",
     "Nov. 27, 9:14 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is D 66,968,911, R 50,231,435, Other 1,789,168. California House votes rose in the AP file. Governor Xavier Becerra is 8,740,760 and Steve Hilton is 4,571,085, above the Nov. 25 Secretary of State report. Official ballots stay 13,522,931; that statewide file is still November 25, 6:54 p.m., and it is not certified. Arizona certified the election on Nov. 23: 2,608,915 votes cast, 59.63% of 4,374,827 eligible voters, the same count as registered voters. Oregon's results page, updated 9:00 AM PT, still shows 2,009,313 ballots counted. A Nov. 16 bulletin's 2,037,005 was unofficial ballot-return data and was not final. North Carolina's statewide file is still labeled unofficial at 4,242,667. Michigan's Nov. 23 canvass said more than 4.8 million ballots and did not print an exact total.",
@@ -10716,51 +10717,51 @@
           "winner": "Jocelyn Benson",
           "party": "D",
           "margin": "+10.8 pts",
-          "source": "AP, ~10:45 PM PT (1:45 a.m. EST Wed) via Michigan Public AP wire https://www.michiganpublic.org/politics-government/2026-11-04/who-won-michigan-governors-race (\"The Associated Press declared Benson the winner at 1:45 a.m. EST\"); also Patch AP projection | votes AP via NBC News, ~11:46 PM PT | Latest count, not certified. AP via NBC News, 2:49 PM ET, Nov. 6, 2026. https://www.nbcnews.com/politics/2026-elections/governor-results | Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:01 AM PT Nov. 14.",
+          "source": "AP, ~10:45 PM PT (1:45 a.m. EST Wed) via Michigan Public AP wire https://www.michiganpublic.org/politics-government/2026-11-04/who-won-michigan-governors-race (\"The Associated Press declared Benson the winner at 1:45 a.m. EST\"); also Patch AP projection | votes AP via NBC News, ~11:46 PM PT | Latest count, not certified. AP via NBC News, 2:49 PM ET, Nov. 6, 2026. https://www.nbcnews.com/politics/2026-elections/governor-results | Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:01 AM PT Nov. 14. | AP election-results file, Dec. 1, 2026, 9:15 AM PT. Every candidate total in this contest is marked certified. Where the certified figure was lower, it replaced the earlier count.",
           "candidates": [
             {
               "name": "Jocelyn Benson",
               "party": "D",
               "incumbent": null,
-              "votes": 2614277,
+              "votes": 2615251,
               "pct": 54.6
             },
             {
               "name": "John James",
               "party": "R",
               "incumbent": null,
-              "votes": 2095233,
+              "votes": 2094566,
               "pct": 43.7
             },
             {
               "name": "Anthony Hudson",
               "party": "L",
               "incumbent": null,
-              "votes": 44504,
+              "votes": 44497,
               "pct": 0.9
             },
             {
               "name": "Donna Brandenburg",
               "party": "UST",
               "incumbent": null,
-              "votes": 20146,
+              "votes": 20140,
               "pct": 0.4
             },
             {
               "name": "Douglas Campbell",
               "party": "Green",
               "incumbent": null,
-              "votes": 17616,
+              "votes": 17624,
               "pct": 0.4
             }
           ],
-          "reporting_pct": 99.0,
+          "reporting_pct": 100.0,
           "win_probability": {
             "status": "results pending",
             "values": null,
             "source": null
           },
-          "votes_as_of": "Nov. 14, 2026, 9:01 AM PT"
+          "votes_as_of": "Dec. 1, 2026, 9:15 AM PT"
         },
         {
           "race": "U.S. Senate",
@@ -10768,58 +10769,58 @@
           "winner": "Abdul El-Sayed",
           "party": "D",
           "margin": "+7.1 pts",
-          "source": "AP, ~11:27 PM PT (2:27 a.m. EST Wed per Exa AP call timestamp); AP winner wire via 9NEWS (AP byline) https://www.9news.com/article/news/politics/elections/democrat-abdul-el-sayed-wins-election-us-senate-michigan/507-575c7945-804e-48ee-b376-83beed7c1a6f | votes AP via NBC News, ~11:46 PM PT | Latest count, not certified. AP via NBC News, 2:50 PM ET, Nov. 6, 2026. https://www.nbcnews.com/politics/2026-elections/senate-results | Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13. | Latest count, not certified. AP election-results file, 9:01 AM PT Nov. 14.",
+          "source": "AP, ~11:27 PM PT (2:27 a.m. EST Wed per Exa AP call timestamp); AP winner wire via 9NEWS (AP byline) https://www.9news.com/article/news/politics/elections/democrat-abdul-el-sayed-wins-election-us-senate-michigan/507-575c7945-804e-48ee-b376-83beed7c1a6f | votes AP via NBC News, ~11:46 PM PT | Latest count, not certified. AP via NBC News, 2:50 PM ET, Nov. 6, 2026. https://www.nbcnews.com/politics/2026-elections/senate-results | Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13. | Latest count, not certified. AP election-results file, 9:01 AM PT Nov. 14. | AP election-results file, Dec. 1, 2026, 9:15 AM PT. Every candidate total in this contest is marked certified. Where the certified figure was lower, it replaced the earlier count.",
           "candidates": [
             {
               "name": "Abdul El-Sayed",
               "party": "D",
               "incumbent": null,
-              "votes": 2520895,
-              "pct": 52.5
+              "votes": 2521908,
+              "pct": 52.6
             },
             {
               "name": "Mike Rogers",
               "party": "R",
               "incumbent": null,
-              "votes": 2181111,
-              "pct": 45.5
+              "votes": 2180444,
+              "pct": 45.4
             },
             {
               "name": "Lydia Christensen",
               "party": "L",
               "incumbent": null,
-              "votes": 49707,
+              "votes": 49699,
               "pct": 1.0
             },
             {
               "name": "Tim Long",
               "party": "UST",
               "incumbent": null,
-              "votes": 26550,
+              "votes": 26535,
               "pct": 0.6
             },
             {
               "name": "Douglas P. Marsh",
               "party": "Green",
               "incumbent": null,
-              "votes": 12564,
+              "votes": 12554,
               "pct": 0.3
             },
             {
               "name": "Walter P. Kristy",
               "party": "NLP",
               "incumbent": null,
-              "votes": 7262,
+              "votes": 7253,
               "pct": 0.2
             }
           ],
-          "reporting_pct": 99.0,
+          "reporting_pct": 100.0,
           "win_probability": {
             "status": "results pending",
             "values": null,
             "source": null
           },
-          "votes_as_of": "Nov. 14, 2026, 9:01 AM PT"
+          "votes_as_of": "Dec. 1, 2026, 9:15 AM PT"
         }
       ],
       "feeds": [
@@ -23576,20 +23577,20 @@
           "winner": "Xavier Becerra",
           "party": "D",
           "margin": "+31.3 pts",
-          "source": "AP, AP race-call article ~8:01 PM PT https://apnews.com/article/california-governor-election-becerra-hilton-newsom-aae9829ede7e3f0c5e4512d5732d4df3 | votes AP via NBC News, ~11:46 PM PT | California Secretary of State, November 6, 2026, 9:27 a.m., 100% of precincts (23,860 of 23,860) https://api.sos.ca.gov/returns/governor | California Secretary of State governor.json, November 7, 2026, 5:48 p.m. PT: Becerra 6,773,781, Hilton 3,575,025. https://media.sos.ca.gov/media/governor.json. Same totals on NBC/AP at 9:03 AM PT Nov. 8. Expected vote on that NBC pull is 75%. Not certified. | California Secretary of State, November 9, 2026, 7:43 a.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 12, 2026, 7:53 a.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13. | California Secretary of State, November 13, 2026, 7:09 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | Latest count, not certified. AP election-results file, 9:20 AM PT Nov. 17. | Latest count, not certified. AP election-results file, 9:25 AM PT Nov. 18. | Latest count, not certified. AP election-results file, 9:22 AM PT Nov. 19. | Latest count, not certified. AP election-results file, 9:13 AM PT Nov. 20. | California Secretary of State, November 20, 2026, 6:26 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State statewide returns, November 21, 2026, 4:37 p.m. Becerra 8,715,921, Hilton 4,561,512. Not certified. | California Secretary of State, November 23, 2026, 8:47 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 24, 2026, 5:13 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 25, 2026, 6:54 p.m., 100% of precincts. Becerra 8,740,676, Hilton 4,571,042. https://api.sos.ca.gov/returns/governor | AP election-results file, 7:46 AM PT Nov. 27. Becerra 8,740,760, Hilton 4,571,085. Higher than the California Secretary of State report of Nov. 25, 6:54 p.m. (8,740,676 and 4,571,042). Not certified. | California Secretary of State, November 27, 2026, 12:37 p.m., 100% of precincts. Becerra 8,740,865, Hilton 4,571,086. https://api.sos.ca.gov/returns/governor",
+          "source": "AP, AP race-call article ~8:01 PM PT https://apnews.com/article/california-governor-election-becerra-hilton-newsom-aae9829ede7e3f0c5e4512d5732d4df3 | votes AP via NBC News, ~11:46 PM PT | California Secretary of State, November 6, 2026, 9:27 a.m., 100% of precincts (23,860 of 23,860) https://api.sos.ca.gov/returns/governor | California Secretary of State governor.json, November 7, 2026, 5:48 p.m. PT: Becerra 6,773,781, Hilton 3,575,025. https://media.sos.ca.gov/media/governor.json. Same totals on NBC/AP at 9:03 AM PT Nov. 8. Expected vote on that NBC pull is 75%. Not certified. | California Secretary of State, November 9, 2026, 7:43 a.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 12, 2026, 7:53 a.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13. | California Secretary of State, November 13, 2026, 7:09 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | Latest count, not certified. AP election-results file, 9:20 AM PT Nov. 17. | Latest count, not certified. AP election-results file, 9:25 AM PT Nov. 18. | Latest count, not certified. AP election-results file, 9:22 AM PT Nov. 19. | Latest count, not certified. AP election-results file, 9:13 AM PT Nov. 20. | California Secretary of State, November 20, 2026, 6:26 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State statewide returns, November 21, 2026, 4:37 p.m. Becerra 8,715,921, Hilton 4,561,512. Not certified. | California Secretary of State, November 23, 2026, 8:47 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 24, 2026, 5:13 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 25, 2026, 6:54 p.m., 100% of precincts. Becerra 8,740,676, Hilton 4,571,042. https://api.sos.ca.gov/returns/governor | AP election-results file, 7:46 AM PT Nov. 27. Becerra 8,740,760, Hilton 4,571,085. Higher than the California Secretary of State report of Nov. 25, 6:54 p.m. (8,740,676 and 4,571,042). Not certified. | California Secretary of State, November 27, 2026, 12:37 p.m., 100% of precincts. Becerra 8,740,865, Hilton 4,571,086. https://api.sos.ca.gov/returns/governor | California Secretary of State, December 1, 2026, 8:07 a.m.: Becerra 8,744,481, Hilton 4,573,645. AP election-results file, 8:01 a.m. PT Dec. 1, is higher: Becerra 8,744,520, Hilton 4,573,675. Not certified.",
           "candidates": [
             {
               "name": "Xavier Becerra",
               "party": "D",
               "incumbent": null,
-              "votes": 8740865,
+              "votes": 8744520,
               "pct": 65.7
             },
             {
               "name": "Steve Hilton",
               "party": "R",
               "incumbent": null,
-              "votes": 4571086,
+              "votes": 4573675,
               "pct": 34.3
             }
           ],
@@ -23599,7 +23600,7 @@
             "values": null,
             "source": null
           },
-          "votes_as_of": "Nov. 27, 2026, 12:37 p.m. PT"
+          "votes_as_of": "Dec. 1, 2026, 8:07 a.m. PT"
         }
       ],
       "feeds": [
@@ -24883,16 +24884,16 @@
         "Yuba": 8912
       },
       "official_results": {
-        "ballots_cast": 13523171,
+        "ballots_cast": 13529347,
         "ballots_is_proxy": false,
         "ballots_measure": "Statewide voter turnout on the California Secretary of State reporting-status file (report type SF). Not the sum of one contest. County rows sum to this statewide row.",
-        "as_of_label": "November 27, 2026, 12:37 p.m. (as printed by the California Secretary of State)",
+        "as_of_label": "December 1, 2026, 8:07 a.m. (as printed by the California Secretary of State)",
         "source": "California Secretary of State",
         "url": "https://media.sos.ca.gov/media/status_GG.json",
         "certified": false,
         "county_file": "official/CA.json",
         "precincts_reporting": "100% (23,860 of 23,860)",
-        "note": "Unofficial. Statewide row November 27, 2026, 12:37 p.m.: 13,523,171 ballots, 23,273,590 registered, 58.1%. Replaces the prior official figure of 13,522,931. Precincts 23,860 of 23,860. The Secretary of State certifies the election on December 11, 2026.",
+        "note": "Unofficial. Statewide row December 1, 2026, 8:07 a.m.: 13,529,347 ballots, 23,273,590 registered, 58.1%. Replaces the prior official figure of 13,523,171. Precincts 23,860 of 23,860. The Secretary of State certifies the election on December 11, 2026.",
         "registered_official": 23273590,
         "turnout_pct": 58.1
       }
@@ -28465,37 +28466,37 @@
           "winner": "Hannah Pingree",
           "party": "D",
           "margin": "+18.1 pts",
-          "source": "AP, AP live blog declared winner 11:29 PM EST (~8:29 PM PT) https://apnews.com/live/midterm-election-2026 | votes AP via NBC News, ~11:46 PM PT | Latest count, not certified. AP via NBC News, 2:49 PM ET, Nov. 6, 2026. https://www.nbcnews.com/politics/2026-elections/governor-results | Latest count, not certified. AP via NBC News, 12:08 PM ET Nov. 9. | Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12.",
+          "source": "AP, AP live blog declared winner 11:29 PM EST (~8:29 PM PT) https://apnews.com/live/midterm-election-2026 | votes AP via NBC News, ~11:46 PM PT | Latest count, not certified. AP via NBC News, 2:49 PM ET, Nov. 6, 2026. https://www.nbcnews.com/politics/2026-elections/governor-results | Latest count, not certified. AP via NBC News, 12:08 PM ET Nov. 9. | Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | AP election-results file, Dec. 1, 2026, 9:15 AM PT. Every candidate total in this contest is marked certified. Where the certified figure was lower, it replaced the earlier count.",
           "candidates": [
             {
               "name": "Hannah Pingree",
               "party": "D",
               "incumbent": null,
-              "votes": 388721,
-              "pct": 54.5
+              "votes": 391364,
+              "pct": 54.2
             },
             {
               "name": "Bobby Charles",
               "party": "R",
               "incumbent": null,
-              "votes": 267346,
-              "pct": 37.5
+              "votes": 272710,
+              "pct": 37.8
             },
             {
               "name": "Rick Bennett",
               "party": "I",
               "incumbent": null,
-              "votes": 57707,
+              "votes": 58241,
               "pct": 8.1
             }
           ],
-          "reporting_pct": 97.4,
+          "reporting_pct": 100.0,
           "win_probability": {
             "status": "results pending",
             "values": null,
             "source": null
           },
-          "votes_as_of": "Nov. 12, 2026, 8:57 AM PT"
+          "votes_as_of": "Dec. 1, 2026, 9:15 AM PT"
         },
         {
           "race": "U.S. Senate",
@@ -28503,30 +28504,30 @@
           "winner": "Troy Jackson",
           "party": "D",
           "margin": "+7.4 pts",
-          "source": "AP, ~10:02 PM PT https://apnews.com/article/maine-senate-susan-collins-troy-jackson-election-ac895e873f373e5560c4a6c137b2ac19 (AP race call; also NPR 1:02 AM ET) | votes AP via NBC News, ~11:46 PM PT | Latest count, not certified. AP via NBC News, 2:50 PM ET, Nov. 6, 2026. https://www.nbcnews.com/politics/2026-elections/senate-results | Latest count, not certified. AP via NBC News, 12:08 PM ET Nov. 9. | Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12.",
+          "source": "AP, ~10:02 PM PT https://apnews.com/article/maine-senate-susan-collins-troy-jackson-election-ac895e873f373e5560c4a6c137b2ac19 (AP race call; also NPR 1:02 AM ET) | votes AP via NBC News, ~11:46 PM PT | Latest count, not certified. AP via NBC News, 2:50 PM ET, Nov. 6, 2026. https://www.nbcnews.com/politics/2026-elections/senate-results | Latest count, not certified. AP via NBC News, 12:08 PM ET Nov. 9. | Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | AP election-results file, Dec. 1, 2026, 9:15 AM PT. Every candidate total in this contest is marked certified. Where the certified figure was lower, it replaced the earlier count.",
           "candidates": [
             {
               "name": "Susan Collins",
               "party": "R",
               "incumbent": null,
-              "votes": 332918,
-              "pct": 46.9
+              "votes": 338596,
+              "pct": 47.1
             },
             {
               "name": "Troy Jackson",
               "party": "D",
               "incumbent": null,
-              "votes": 376955,
-              "pct": 53.1
+              "votes": 379629,
+              "pct": 52.9
             }
           ],
-          "reporting_pct": 97.4,
+          "reporting_pct": 100.0,
           "win_probability": {
             "status": "results pending",
             "values": null,
             "source": null
           },
-          "votes_as_of": "Nov. 12, 2026, 8:57 AM PT"
+          "votes_as_of": "Dec. 1, 2026, 9:15 AM PT"
         }
       ],
       "feeds": [
@@ -37957,8 +37958,8 @@
     }
   },
   "national": {
-    "as_of_label": "Nov. 29, 2026, 9:15 AM PT",
-    "source": "Associated Press election-results file, checked Nov. 29, 2026, 9:15 AM PT. https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
+    "as_of_label": "Dec. 1, 2026, 9:15 AM PT",
+    "source": "Associated Press election-results file, checked Dec. 1, 2026, 9:15 AM PT. https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
     "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
     "senate": {
       "dem_caucus": 56,
@@ -37977,7 +37978,7 @@
       "unresolved": 3,
       "net_dem": 45,
       "majority": 218,
-      "note": "259+173+3=435. AP election-results file at Nov. 29, 2026, 9:15 AM PT: still 259 Democratic and 173 Republican House seats called. No new call. Still uncalled: Louisiana 5 and Louisiana 6 (runoffs Dec. 12) and Minnesota 1. Called flips remain 48 Democratic and 3 Republican. Net Democratic seats from those flips: 45."
+      "note": "259+173+3=435. AP election-results file at Dec. 1, 2026, 9:15 AM PT: still 259 Democratic and 173 Republican House seats called. No new call. Still uncalled: Louisiana 5 and Louisiana 6 (runoffs Dec. 12) and Minnesota 1. Called flips remain 48 Democratic and 3 Republican. Net Democratic seats from those flips: 45."
     },
     "cbs_secondary": {
       "as_of_label": "CBS News live blog, updated Nov. 6, 2026, 1:22 PM EST",
@@ -38030,7 +38031,7 @@
         "house": -45,
         "senate": -9,
         "partial": true,
-        "note": "AP election-results file, Nov. 29, 2026, 9:15 AM PT: called House seats are still 259 Democratic and 173 Republican, with 3 uncalled. Called flips remain 48 Democratic and 3 Republican, so the president's party is minus 45 House seats on called flips. Senate minus 9. Not comparable to the final historical rows."
+        "note": "AP election-results file, Dec. 1, 2026, 9:15 AM PT: called House seats are still 259 Democratic and 173 Republican, with 3 uncalled. Called flips remain 48 Democratic and 3 Republican, so the president's party is minus 45 House seats on called flips. Senate minus 9. Not comparable to the final historical rows."
       }
     ],
     "house_popular_vote_note": "FEC general-election votes cast for U.S. House candidates, the total row in each year's Federal Elections report, which includes D.C. and the territories as the FEC adds them. The same measure is used for every year below. A 2026 FEC report does not exist yet.",

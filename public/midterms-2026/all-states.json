@@ -9,7 +9,7 @@
     "2018": "https://www.fec.gov/resources/cms-content/documents/federalelections2018.pdf",
     "2022": "https://www.fec.gov/resources/cms-content/documents/federalelections2022.pdf"
   },
-  "house_2026_gap": "2026 House votes are the AP election-results file at Nov. 29, 2026, 9:15 AM PT, summed by party. Counts were not lowered unless every House district in the state is marked certified. Called seats are unchanged: 259 Democratic and 173 Republican, with 3 uncalled. Louisiana's 5th and 6th districts are Dec. 12 runoffs. D.C. has no voting House seat. Official ballots are a separate measure.",
+  "house_2026_gap": "2026 House votes are the AP election-results file at Dec. 1, 2026, 9:15 AM PT, summed by party. Counts were not lowered unless every House district in the state is marked certified. Called seats are unchanged: 259 Democratic and 173 Republican, with 3 uncalled. Louisiana's 5th and 6th districts are Dec. 12 runoffs. D.C. has no voting House seat. Official ballots are a separate measure.",
   "states": [
     {
       "code": "AL",
@@ -402,17 +402,17 @@
         }
       },
       "house_2026": {
-        "dem": 8934682,
-        "rep": 3814408,
-        "other": 114569,
+        "dem": 8938431,
+        "rep": 3816815,
+        "other": 114581,
         "districts": 52,
         "zero_districts": [],
         "percent_in": 99.0,
-        "percent_min": 98.74,
+        "percent_min": 99.0,
         "label": "Latest count, not certified",
-        "source": "AP election-results file, Nov. 27, 2026, 9:14 AM PT, summed by party. A party total was not lowered unless every House district in the state is marked certified.",
+        "source": "AP election-results file, Dec. 1, 2026, 9:15 AM PT, summed by party. Not certified. A party total was not lowered.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 27, 2026, 9:14 AM PT"
+        "as_of": "Dec. 1, 2026, 9:15 AM PT"
       },
       "top_2026": {
         "office": "Governor",
@@ -475,17 +475,17 @@
         }
       },
       "house_2026": {
-        "dem": 1608646,
-        "rep": 969096,
-        "other": 97817,
+        "dem": 1608744,
+        "rep": 969169,
+        "other": 98135,
         "districts": 8,
         "zero_districts": [],
-        "percent_in": 99.0,
-        "percent_min": 94.9,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:01 AM PT Nov. 14, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "percent_in": 100.0,
+        "percent_min": 100,
+        "label": "Certified",
+        "source": "AP election-results file, Dec. 1, 2026, 9:15 AM PT, summed by party. Every U.S. House district in this state is marked certified. A certified total replaced the earlier count where it was lower.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 14, 2026, 9:01 AM PT"
+        "as_of": "Dec. 1, 2026, 9:15 AM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
@@ -1177,17 +1177,17 @@
         }
       },
       "house_2026": {
-        "dem": 996768,
-        "rep": 926490,
-        "other": 15890,
+        "dem": 996981,
+        "rep": 926535,
+        "other": 16548,
         "districts": 9,
         "zero_districts": [],
-        "percent_in": 99.0,
-        "percent_min": 99,
-        "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "percent_in": 100.0,
+        "percent_min": 100,
+        "label": "Certified",
+        "source": "AP election-results file, Dec. 1, 2026, 9:15 AM PT, summed by party. Every U.S. House district in this state is marked certified. A certified total replaced the earlier count where it was lower.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 1, 2026, 9:15 AM PT"
       },
       "top_2026": {
         "office": "Secretary of State",
@@ -1542,17 +1542,17 @@
         }
       },
       "house_2026": {
-        "dem": 415297,
-        "rep": 299882,
-        "other": 6146,
+        "dem": 417083,
+        "rep": 300574,
+        "other": 6218,
         "districts": 2,
         "zero_districts": [],
-        "percent_in": 99.0,
-        "percent_min": 99.0,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, Nov. 28, 2026, 9:21 AM PT, summed by party. Not certified. Expected vote is 99.0%, up from 98.4%. Party totals were not changed.",
+        "percent_in": 100.0,
+        "percent_min": 100,
+        "label": "Certified",
+        "source": "AP election-results file, Dec. 1, 2026, 9:15 AM PT, summed by party. Every U.S. House district in this state is marked certified. A certified total replaced the earlier count where it was lower.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 28, 2026, 9:21 AM PT"
+        "as_of": "Dec. 1, 2026, 9:15 AM PT"
       },
       "top_2026": {
         "office": "Governor",
@@ -1785,17 +1785,17 @@
         }
       },
       "house_2026": {
-        "dem": 2533206,
-        "rep": 2108972,
-        "other": 102616,
+        "dem": 2534125,
+        "rep": 2108297,
+        "other": 102744,
         "districts": 13,
         "zero_districts": [],
-        "percent_in": 99.0,
-        "percent_min": 99.0,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, Nov. 26, 2026, 9:22 AM PT, summed by party. Not certified. Expected vote is 99.0%, up from 96.3%. Party totals were not raised and were not lowered.",
+        "percent_in": 100.0,
+        "percent_min": 100,
+        "label": "Certified",
+        "source": "AP election-results file, Dec. 1, 2026, 9:15 AM PT, summed by party. Every U.S. House district in this state is marked certified. A certified total replaced the earlier count where it was lower.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 26, 2026, 9:22 AM PT"
+        "as_of": "Dec. 1, 2026, 9:15 AM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
@@ -2104,17 +2104,17 @@
         }
       },
       "house_2026": {
-        "dem": 206266,
-        "rep": 252895,
-        "other": 28960,
+        "dem": 206311,
+        "rep": 253026,
+        "other": 28966,
         "districts": 2,
         "zero_districts": [],
-        "percent_in": 98.7,
-        "percent_min": 98.4,
-        "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "percent_in": 100.0,
+        "percent_min": 100,
+        "label": "Certified",
+        "source": "AP election-results file, Dec. 1, 2026, 9:15 AM PT, summed by party. Every U.S. House district in this state is marked certified. A certified total replaced the earlier count where it was lower.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 1, 2026, 9:15 AM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
@@ -2195,17 +2195,17 @@
         }
       },
       "house_2026": {
-        "dem": 318197,
-        "rep": 408900,
-        "other": 38238,
+        "dem": 318224,
+        "rep": 408924,
+        "other": 38256,
         "districts": 3,
         "zero_districts": [],
-        "percent_in": 99.0,
-        "percent_min": 96.8,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:20 AM PT Nov. 17, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "percent_in": 100.0,
+        "percent_min": 100,
+        "label": "Certified",
+        "source": "AP election-results file, Dec. 1, 2026, 9:15 AM PT, summed by party. Every U.S. House district in this state is marked certified. A certified total replaced the earlier count where it was lower.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 17, 2026, 9:20 AM PT"
+        "as_of": "Dec. 1, 2026, 9:15 AM PT"
       },
       "top_2026": {
         "office": "Governor",
@@ -3070,15 +3070,15 @@
       },
       "top_2022": null,
       "official_ballots": {
-        "ballots": 2010140,
+        "ballots": 2012211,
         "registered": 3109199,
-        "turnout_pct": 64.65,
+        "turnout_pct": 64.72,
         "certified": false,
         "certification_date": null,
-        "as_of": "Nov. 28, 2026, 9:15 AM PT",
+        "as_of": "Dec. 1, 2026, 9:00 AM PT",
         "source": "Oregon Secretary of State",
         "url": "https://results.oregonvotes.gov/",
-        "measure": "Ballots counted on the state results page. Results last updated 11/28/2026, 9:15 AM PT. The page prints 3,104,929 active registered voters. The stored count of 3,109,199 was kept because it is higher. Turnout here is 2,010,140 divided by 3,109,199. The page does not say certified."
+        "measure": "Ballots counted on the state results page. Results last updated 12/1/2026, 9:00 AM PT. The page prints 3,093,038 active registered voters. The stored count of 3,109,199 was kept because it is higher. Turnout here is 2,012,211 divided by 3,109,199. The page does not say certified."
       }
     },
     {
@@ -3892,17 +3892,17 @@
         }
       },
       "house_2026": {
-        "dem": 2013782,
-        "rep": 1159952,
+        "dem": 2013805,
+        "rep": 1159963,
         "other": 13981,
         "districts": 10,
         "zero_districts": [],
         "percent_in": 99.0,
-        "percent_min": 94.2,
+        "percent_min": 99.0,
         "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:21 AM PT Nov. 25, 2026, summed by party. A party total was not lowered unless every House district in the state is marked certified.",
+        "source": "AP election-results file, Dec. 1, 2026, 9:15 AM PT, summed by party. Not certified. A party total was not lowered.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 25, 2026, 9:21 AM PT"
+        "as_of": "Dec. 1, 2026, 9:15 AM PT"
       },
       "top_2026": {
         "office": "Measure: Repeal millionaire tax",
@@ -4720,6 +4720,6 @@
     "label": "Latest count, not certified",
     "source": "Associated Press election-results file",
     "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-    "as_of": "Nov. 29, 2026, 9:15 AM PT"
+    "as_of": "Dec. 1, 2026, 9:15 AM PT"
   }
 }
