@@ -1,7 +1,8 @@
 {
-  "lastUpdated": "2026-12-01T09:15:00-08:00",
-  "lastUpdatedLabel": "Tue Dec 1, 2026, 9:15 AM PT",
+  "lastUpdated": "2026-12-02T09:18:00-08:00",
+  "lastUpdatedLabel": "Wed Dec 2, 2026, 9:18 AM PT",
   "notes": [
+    "Dec. 2, 9:18 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. Kansas certified Dec. 1: 1,119,629 ballots cast, approximately 55 percent of 2,037,588 registered voters. House vote totals were not changed. Washington's results site shows final results updated Dec. 1 at 6:36 p.m. PT: 3,258,747 ballots counted, 63.00% of 5,172,363 registered. Not marked certified; the Secretary of State certification is scheduled for Dec. 3. Wisconsin's Elections Commission certified the election on Nov. 30. The governor contest total of 2,673,809 is a contest proxy, not ballots cast. Iowa's certified total of 1,382,511 ballots, 62.35% turnout, from the Nov. 24 canvass, is now also in the all-states file. Georgia (Nov. 20), Alaska (Nov. 23), Nevada (Nov. 24, Supreme Court canvass), and Pennsylvania (all 67 counties by Nov. 24) are marked certified. None of those reports published a statewide ballots-cast total. Florida remains certified from the Election Watch page headed Official Election Results.",
     "Dec. 1, 9:15 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is D 66,975,771, R 50,234,143, Other 1,790,380. California official ballots are 13,529,347 (SOS 8:07 a.m. Dec. 1), up from 13,523,171, not certified. Governor Xavier Becerra is 8,744,520 and Steve Hilton is 4,573,675, the higher AP figures from 8:01 a.m. PT. Oregon ballots counted are 2,012,211 as of 9:00 AM PT, up from 2,010,140. The page prints 3,093,038 active registered voters; 3,109,199 was kept because it is higher. The AP file marks House districts certified in Colorado, Indiana, Maine, Michigan, Montana, and Nebraska, and those vote totals were updated. Maine governor and Senate, and Michigan governor and Senate, are marked certified in the AP file. Certified replacements that lowered a count: MI House rep 2,108,972 to 2,108,297; MI John James 2,095,233 to 2,094,566; MI Anthony Hudson 44,504 to 44,497; MI Donna Brandenburg 20,146 to 20,140; MI Mike Rogers 2,181,111 to 2,180,444; MI Lydia Christensen 49,707 to 49,699; MI Tim Long 26,550 to 26,535; MI Douglas P. Marsh 12,564 to 12,554; MI Walter P. Kristy 7,262 to 7,253.",
     "Nov. 29, 9:15 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is unchanged at D 66,968,911, R 50,231,435, Other 1,789,168. Colorado certified the election on Nov. 27: 2,738,648 ballots cast, 66.68% of 4,106,918 active voters. That certified total replaces 2,765,912 ballots returned as of Nov. 12, which was not certified. California official ballots remain 13,523,171 and Oregon ballots counted remain 2,010,140.",
     "Nov. 28, 9:21 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is unchanged at D 66,968,911, R 50,231,435, Other 1,789,168. California official ballots are 13,523,171 (SOS 12:37 p.m. Nov. 27), up from 13,522,931, not certified. Governor Xavier Becerra is 8,740,865 and Steve Hilton is 4,571,086, from that same SOS report. Oregon ballots counted are 2,010,140 as of 9:15 AM PT, up from 2,009,313. The page prints 3,104,929 active registered voters; 3,109,199 was kept because it is higher. Maine's expected House vote is 99.0%, up from 98.4%. The vote totals were not changed.",
@@ -2830,14 +2831,16 @@
         "Wyandotte": 43120
       },
       "official_results": {
-        "ballots_cast": null,
-        "ballots_is_proxy": true,
-        "ballots_measure": "On Nov. 6, 2026 this state's election-office results site did not return a machine-readable statewide ballots-cast total or a candidate count higher than the figures already stored. The race votes below are the Nov. 4 AP/NBC counts and were not lowered. They are votes in the contest, not ballots cast.",
-        "as_of_label": "No newer official file retrieved Nov. 6, 2026",
-        "source": "Statewide results",
-        "url": "https://sos.ks.gov/elections/election-results.html",
-        "certified": false,
-        "note": "On Nov. 6, 2026 this state's election-office results site did not return a machine-readable statewide ballots-cast total or a candidate count higher than the figures already stored. The race votes below are the Nov. 4 AP/NBC counts and were not lowered. They are votes in the contest, not ballots cast."
+        "ballots_cast": 1119629,
+        "ballots_is_proxy": false,
+        "ballots_measure": "Certified ballots cast, 1,119,629. The release says that is approximately 55 percent of 2,037,588 registered voters and does not print an exact percentage. Advance voting was 516,506. House vote totals were not changed.",
+        "as_of_label": "Certified Dec. 1, 2026. The release does not print a clock.",
+        "source": "Kansas Secretary of State. The State Board of Canvassers certified the Nov. 3, 2026 general election on Dec. 1, 2026.",
+        "url": "https://www.sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html",
+        "certified": true,
+        "note": "Certified Dec. 1, 2026. Ballots cast 1,119,629. Registered voters 2,037,588. Approximately 55 percent turnout. This replaces the contest-vote proxy.",
+        "registered_official": 2037588,
+        "turnout_pct": null
       }
     },
     {
@@ -10681,12 +10684,12 @@
       "official_results": {
         "ballots_cast": null,
         "ballots_is_proxy": true,
-        "ballots_measure": "On Nov. 6, 2026 this state's election-office results site did not return a machine-readable statewide ballots-cast total or a candidate count higher than the figures already stored. The race votes below are the Nov. 4 AP/NBC counts and were not lowered. They are votes in the contest, not ballots cast.",
-        "as_of_label": "No newer official file retrieved Nov. 6, 2026",
-        "source": "Statewide results",
-        "url": "https://silverstateelection.nv.gov/",
-        "certified": false,
-        "note": "On Nov. 6, 2026 this state's election-office results site did not return a machine-readable statewide ballots-cast total or a candidate count higher than the figures already stored. The race votes below are the Nov. 4 AP/NBC counts and were not lowered. They are votes in the contest, not ballots cast."
+        "ballots_measure": "Certified Nov. 24, 2026 by the Nevada Supreme Court canvass. No statewide ballots-cast total was published. The votes shown are a contest proxy, not ballots cast.",
+        "as_of_label": "Certified Nov. 24, 2026. No statewide ballots-cast total was published.",
+        "source": "Nevada Secretary of State and the Nevada Supreme Court canvassed statewide, federal, and multicounty results on Nov. 24, 2026. The Secretary of State's election FAQ sets that canvass for Nov. 24. Telemundo Las Vegas reported the court certified the count that day. No ballots-cast total was published.",
+        "url": "https://www.nvsos.gov/sos/sos-information/office-facts/faqs-all-division/elections",
+        "certified": true,
+        "note": "Certified Nov. 24, 2026 by the Nevada Supreme Court canvass. No statewide ballots-cast total was published. The votes shown are a contest proxy, not ballots cast."
       }
     },
     {
@@ -14544,12 +14547,12 @@
       "official_results": {
         "ballots_cast": null,
         "ballots_is_proxy": true,
-        "ballots_measure": "On Nov. 6, 2026 this state's election-office results site did not return a machine-readable statewide ballots-cast total or a candidate count higher than the figures already stored. The race votes below are the Nov. 4 AP/NBC counts and were not lowered. They are votes in the contest, not ballots cast.",
-        "as_of_label": "No newer official file retrieved Nov. 6, 2026",
-        "source": "Statewide results",
-        "url": "https://www.electionreturns.pa.gov/",
-        "certified": false,
-        "note": "On Nov. 6, 2026 this state's election-office results site did not return a machine-readable statewide ballots-cast total or a candidate count higher than the figures already stored. The race votes below are the Nov. 4 AP/NBC counts and were not lowered. They are votes in the contest, not ballots cast."
+        "ballots_measure": "All 67 counties certified by Nov. 24, 2026. No statewide ballots-cast total was published. The votes shown are a contest proxy, not ballots cast.",
+        "as_of_label": "Counties certified by Nov. 24, 2026. No statewide ballots-cast total was published.",
+        "source": "Pennsylvania Department of State, via WITF: all 67 counties had certified their results by the afternoon of Nov. 24, 2026.",
+        "url": "https://www.witf.org/2026/11/25/midterms-are-officially-over-as-pennsylvania-certifies-results/",
+        "certified": true,
+        "note": "All 67 counties certified by Nov. 24, 2026. No statewide ballots-cast total was published. The votes shown are a contest proxy, not ballots cast."
       }
     },
     {
@@ -25592,12 +25595,12 @@
       "official_results": {
         "ballots_cast": null,
         "ballots_is_proxy": true,
-        "ballots_measure": "On Nov. 6, 2026 this state's election-office results site did not return a machine-readable statewide ballots-cast total or a candidate count higher than the figures already stored. The race votes below are the Nov. 4 AP/NBC counts and were not lowered. They are votes in the contest, not ballots cast.",
-        "as_of_label": "No newer official file retrieved Nov. 6, 2026",
-        "source": "Statewide results",
-        "url": "https://www.elections.alaska.gov/",
-        "certified": false,
-        "note": "On Nov. 6, 2026 this state's election-office results site did not return a machine-readable statewide ballots-cast total or a candidate count higher than the figures already stored. The race votes below are the Nov. 4 AP/NBC counts and were not lowered. They are votes in the contest, not ballots cast."
+        "ballots_measure": "Certified Nov. 23, 2026. No statewide ballots-cast total was published. The votes shown are a contest proxy, not ballots cast.",
+        "as_of_label": "Certified Nov. 23, 2026. The report does not print a clock or a statewide ballots-cast total.",
+        "source": "Alaska Division of Elections certified the 2026 general election on Monday, Nov. 23, 2026, as reported by the Alaska Beacon.",
+        "url": "https://alaskabeacon.com/2026/11/24/alaska-division-of-elections-certifies-2026-election-results/",
+        "certified": true,
+        "note": "Certified Nov. 23, 2026. No statewide ballots-cast total was published. The votes shown are a contest proxy, not ballots cast."
       }
     },
     {
@@ -28427,14 +28430,14 @@
       "official_results": {
         "ballots_cast": null,
         "ballots_is_proxy": true,
-        "ballots_measure": "The export has no statewide ballots-cast total. Governor contest votes (4,181,542) are a proxy.",
-        "as_of_label": "Export created 2026-11-09T13:50:41Z (5:50 AM PT)",
-        "source": "Georgia Secretary of State",
-        "url": "https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
-        "certified": false,
+        "ballots_measure": "Certified Nov. 20, 2026. No statewide ballots-cast total was published. The votes shown are a contest proxy, not ballots cast.",
+        "as_of_label": "Certified Nov. 20, 2026. The report does not print a clock or a statewide ballots-cast total.",
+        "source": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3, 2026 election on Nov. 20, 2026, as reported by Capitol Beat.",
+        "url": "https://capitol-beat.org/2026/11/its-official-raffensperger-certifies-nov-3-election-results/",
+        "certified": true,
         "county_file": "official/GA.json",
         "precincts_reporting": "2,581/2,581 counties' governor precincts",
-        "note": "Vote-method reporting statuses in the export are still 'Not Reported'. The governor and Senate candidate totals in this export are higher than the Nov. 6 file and higher than the NBC/AP pull at 8:58 AM PT Nov. 7, so the export totals are the ones stored. Expected-vote share is 99 from that NBC pull."
+        "note": "Certified Nov. 20, 2026. No statewide ballots-cast total was published. The votes shown are a contest proxy, not ballots cast."
       }
     },
     {
@@ -37958,7 +37961,7 @@
     }
   },
   "national": {
-    "as_of_label": "Dec. 1, 2026, 9:15 AM PT",
+    "as_of_label": "Dec. 2, 2026, 9:18 AM PT",
     "source": "Associated Press election-results file, checked Dec. 1, 2026, 9:15 AM PT. https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
     "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
     "senate": {
@@ -37978,7 +37981,7 @@
       "unresolved": 3,
       "net_dem": 45,
       "majority": 218,
-      "note": "259+173+3=435. AP election-results file at Dec. 1, 2026, 9:15 AM PT: still 259 Democratic and 173 Republican House seats called. No new call. Still uncalled: Louisiana 5 and Louisiana 6 (runoffs Dec. 12) and Minnesota 1. Called flips remain 48 Democratic and 3 Republican. Net Democratic seats from those flips: 45."
+      "note": "259+173+3=435. No new AP call as of Dec. 2, 2026, 9:18 AM PT. Still 259 Democratic and 173 Republican House seats called. Still uncalled: Louisiana 5 and Louisiana 6 (runoffs Dec. 12) and Minnesota 1. Senate stays 56-44."
     },
     "cbs_secondary": {
       "as_of_label": "CBS News live blog, updated Nov. 6, 2026, 1:22 PM EST",

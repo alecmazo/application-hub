@@ -1285,6 +1285,17 @@
       "top_2022": {
         "office": "Governor",
         "total": 1221864
+      },
+      "official_ballots": {
+        "ballots": 1382511,
+        "registered": null,
+        "turnout_pct": 62.35,
+        "certified": true,
+        "certification_date": "2026-11-24",
+        "as_of": "Nov. 24, 2026",
+        "source": "Iowa Secretary of State. The State Board of Canvassers certified the 2026 general election on Nov. 24, 2026. The announcement does not print a clock or the registered-voter count.",
+        "url": "https://sos.iowa.gov/news-resources/iowa-state-board-of-canvassers-certifies-2026-midterm-election-results",
+        "measure": "Certified ballots cast, 1,382,511. The announcement says 62.35% of registered voters. The governor race is certified later by the legislature, on Jan. 12, 2027."
       }
     },
     {
@@ -1363,6 +1374,17 @@
       "top_2022": {
         "office": "U.S. Senate",
         "total": 1004948
+      },
+      "official_ballots": {
+        "ballots": 1119629,
+        "registered": 2037588,
+        "turnout_pct": null,
+        "certified": true,
+        "certification_date": "2026-12-01",
+        "as_of": "Dec. 1, 2026",
+        "source": "Kansas Secretary of State. The State Board of Canvassers certified the Nov. 3, 2026 general election on Dec. 1, 2026. The release does not print a clock.",
+        "url": "https://www.sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html",
+        "measure": "Certified ballots cast, 1,119,629. Approximately 55 percent of 2,037,588 registered voters. The release does not print an exact percentage. Advance voting 516,506. This replaces the contest-vote proxy. House vote totals were not changed."
       }
     },
     {
@@ -3927,7 +3949,18 @@
         ],
         "leader_votes": 1644649
       },
-      "top_2022": null
+      "top_2022": null,
+      "official_ballots": {
+        "ballots": 3258747,
+        "registered": 5172363,
+        "turnout_pct": 63.0,
+        "certified": false,
+        "certification_date": null,
+        "as_of": "Dec. 1, 2026, 6:36 p.m. PT",
+        "source": "Washington state results site, headed FINAL RESULTS. Last updated Dec. 1, 2026, 6:36 p.m. The page does not print a time zone; the state is on Pacific time. The Secretary of State certification is scheduled for Dec. 3, 2026, so this total is not marked certified.",
+        "url": "https://results.votewa.gov/results/public/washington/elections/20261103/voters",
+        "measure": "Ballots counted on the state results site, 3,258,747. Turnout 63.00% of 5,172,363 registered voters. Final results as posted Dec. 1, 2026, 6:36 p.m. PT. Not the Secretary of State's certification."
+      }
     },
     {
       "code": "WV",
@@ -4061,7 +4094,7 @@
       },
       "top_2026": {
         "office": "Governor",
-        "total": 2668670,
+        "total": 2673809,
         "percent_in": 99,
         "call": "P",
         "leader": "David Crowley",
@@ -4079,9 +4112,9 @@
             "votes": 1227677
           }
         ],
-        "source": "Latest count, not certified. AP via NBC News, 12:08 PM ET Nov. 9. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13.",
-        "url": "https://www.nbcnews.com/politics/2026-elections/governor-results",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "source": "Wisconsin Elections Commission certified the Nov. 3, 2026 general election on Nov. 30, 2026. https://elections.wi.gov/election-result/november-3-2026-general-election-results. The 2,673,809 figure is votes in the governor contest, not ballots cast. The two major-party totals already stored sum to 2,668,670.",
+        "url": "https://elections.wi.gov/election-result/november-3-2026-general-election-results",
+        "as_of": "Nov. 30, 2026"
       },
       "top_2022": null
     },
