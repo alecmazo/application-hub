@@ -1,7 +1,8 @@
 {
-  "lastUpdated": "2026-12-02T09:18:00-08:00",
-  "lastUpdatedLabel": "Wed Dec 2, 2026, 9:18 AM PT",
+  "lastUpdated": "2026-12-03T09:19:00-08:00",
+  "lastUpdatedLabel": "Thu Dec 3, 2026, 9:19 AM PT",
   "notes": [
+    "Dec. 3, 9:19 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is D 66,981,486, R 50,236,525, Other 1,800,909. California official ballots are 13,532,519 (SOS 4:15 p.m. Dec. 2), up from 13,529,347, not certified. Governor Xavier Becerra is 8,746,845 and Steve Hilton is 4,574,402. Ohio governor and Senate votes rose, and Ohio's House vote rose. They are not certified. Nevada's governor contest and House totals are marked certified in the AP file and were higher. Connecticut, Mississippi, Tennessee, Washington, and Wisconsin House districts are marked certified in the AP file. Washington's results site, updated Dec. 2 at 6:26 p.m. PT, still shows 3,258,747 ballots counted. The Secretary of State has not posted the Dec. 3 certification, so that ballot total is not marked certified. Oregon's count is still 2,012,211 as of 9:15 AM PT. Certified replacements that lowered a count: CT House dem 808,516 to 806,354; CT House rep 460,821 to 460,270; WA House other 13,981 to 13,849; WI House dem 1,454,885 to 1,454,670.",
     "Dec. 2, 9:18 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. Kansas certified Dec. 1: 1,119,629 ballots cast, approximately 55 percent of 2,037,588 registered voters. House vote totals were not changed. Washington's results site shows final results updated Dec. 1 at 6:36 p.m. PT: 3,258,747 ballots counted, 63.00% of 5,172,363 registered. Not marked certified; the Secretary of State certification is scheduled for Dec. 3. Wisconsin's Elections Commission certified the election on Nov. 30. The governor contest total of 2,673,809 is a contest proxy, not ballots cast. Iowa's certified total of 1,382,511 ballots, 62.35% turnout, from the Nov. 24 canvass, is now also in the all-states file. Georgia (Nov. 20), Alaska (Nov. 23), Nevada (Nov. 24, Supreme Court canvass), and Pennsylvania (all 67 counties by Nov. 24) are marked certified. None of those reports published a statewide ballots-cast total. Florida remains certified from the Election Watch page headed Official Election Results.",
     "Dec. 1, 9:15 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is D 66,975,771, R 50,234,143, Other 1,790,380. California official ballots are 13,529,347 (SOS 8:07 a.m. Dec. 1), up from 13,523,171, not certified. Governor Xavier Becerra is 8,744,520 and Steve Hilton is 4,573,675, the higher AP figures from 8:01 a.m. PT. Oregon ballots counted are 2,012,211 as of 9:00 AM PT, up from 2,010,140. The page prints 3,093,038 active registered voters; 3,109,199 was kept because it is higher. The AP file marks House districts certified in Colorado, Indiana, Maine, Michigan, Montana, and Nebraska, and those vote totals were updated. Maine governor and Senate, and Michigan governor and Senate, are marked certified in the AP file. Certified replacements that lowered a count: MI House rep 2,108,972 to 2,108,297; MI John James 2,095,233 to 2,094,566; MI Anthony Hudson 44,504 to 44,497; MI Donna Brandenburg 20,146 to 20,140; MI Mike Rogers 2,181,111 to 2,180,444; MI Lydia Christensen 49,707 to 49,699; MI Tim Long 26,550 to 26,535; MI Douglas P. Marsh 12,564 to 12,554; MI Walter P. Kristy 7,262 to 7,253.",
     "Nov. 29, 9:15 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is unchanged at D 66,968,911, R 50,231,435, Other 1,789,168. Colorado certified the election on Nov. 27: 2,738,648 ballots cast, 66.68% of 4,106,918 active voters. That certified total replaces 2,765,912 ballots returned as of Nov. 12, which was not certified. California official ballots remain 13,523,171 and Oregon ballots counted remain 2,010,140.",
@@ -5420,21 +5421,21 @@
               "name": "Amy Acton",
               "party": "D",
               "incumbent": null,
-              "votes": 2439487,
+              "votes": 2441612,
               "pct": 52.5
             },
             {
               "name": "Vivek Ramaswamy",
               "party": "R",
               "incumbent": null,
-              "votes": 2055514,
+              "votes": 2055928,
               "pct": 44.2
             },
             {
               "name": "Don Kissick",
               "party": "L",
               "incumbent": null,
-              "votes": 153546,
+              "votes": 153583,
               "pct": 3.3
             }
           ],
@@ -5444,7 +5445,7 @@
             "values": null,
             "source": null
           },
-          "votes_as_of": "Nov. 25, 2026, 9:21 AM PT"
+          "votes_as_of": "Dec. 3, 2026, 9:19 AM PT"
         },
         {
           "race": "U.S. Senate (special)",
@@ -5458,28 +5459,28 @@
               "name": "Sherrod Brown",
               "party": "D",
               "incumbent": null,
-              "votes": 2334442,
+              "votes": 2336547,
               "pct": 50.2
             },
             {
               "name": "Jon Husted",
               "party": "R",
               "incumbent": null,
-              "votes": 2094366,
+              "votes": 2094784,
               "pct": 45.0
             },
             {
               "name": "William B. Redpath",
               "party": "L",
               "incumbent": null,
-              "votes": 129906,
+              "votes": 129928,
               "pct": 2.8
             },
             {
               "name": "Greg Levy",
               "party": "Other",
               "incumbent": null,
-              "votes": 95468,
+              "votes": 95483,
               "pct": 2.1
             }
           ],
@@ -5489,7 +5490,7 @@
             "values": null,
             "source": null
           },
-          "votes_as_of": "Nov. 25, 2026, 9:21 AM PT"
+          "votes_as_of": "Dec. 3, 2026, 9:19 AM PT"
         }
       ],
       "feeds": [
@@ -9871,37 +9872,37 @@
           "winner": "Aaron Ford",
           "party": "D",
           "margin": "+7.7 pts",
-          "source": "AP, AP race-call story ~1:54 AM PT Nov 4 (https://www.washingtonpost.com/politics/2026/11/04/race-call-ford-wins-nevada-governor/acc93508-d835-11f1-930a-e08f8086f5ac_story.html) | votes AP via NBC News, ~7:11 AM PT Nov 4; pct excl. None of These Candidates 13,997 in denominator | Latest count, not certified. AP via NBC News, 2:49 PM ET, Nov. 6, 2026. https://www.nbcnews.com/politics/2026-elections/governor-results | Latest count, not certified. AP via NBC News, 12:03 PM ET (9:03 AM PT), Nov. 8, 2026. https://www.nbcnews.com/politics/2026-elections/governor-results | Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13. | Latest count, not certified. AP election-results file, 9:01 AM PT Nov. 14. | Latest count, not certified. AP election-results file, 9:20 AM PT Nov. 17.",
+          "source": "AP, AP race-call story ~1:54 AM PT Nov 4 (https://www.washingtonpost.com/politics/2026/11/04/race-call-ford-wins-nevada-governor/acc93508-d835-11f1-930a-e08f8086f5ac_story.html) | votes AP via NBC News, ~7:11 AM PT Nov 4; pct excl. None of These Candidates 13,997 in denominator | Latest count, not certified. AP via NBC News, 2:49 PM ET, Nov. 6, 2026. https://www.nbcnews.com/politics/2026-elections/governor-results | Latest count, not certified. AP via NBC News, 12:03 PM ET (9:03 AM PT), Nov. 8, 2026. https://www.nbcnews.com/politics/2026-elections/governor-results | Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13. | Latest count, not certified. AP election-results file, 9:01 AM PT Nov. 14. | Latest count, not certified. AP election-results file, 9:20 AM PT Nov. 17. | AP election-results file, Dec. 3, 2026, 9:19 AM PT. This contest is marked certified.",
           "candidates": [
             {
               "name": "Joe Lombardo",
               "party": "R",
               "incumbent": null,
-              "votes": 480595,
-              "pct": 44.7
+              "votes": 482325,
+              "pct": 44.5
             },
             {
               "name": "Aaron Ford",
               "party": "D",
               "incumbent": null,
-              "votes": 563151,
-              "pct": 52.4
+              "votes": 568433,
+              "pct": 52.5
             },
             {
               "name": "Danielle Ford",
               "party": "No party",
               "incumbent": null,
-              "votes": 31765,
+              "votes": 32028,
               "pct": 3.0
             }
           ],
-          "reporting_pct": 98.5,
+          "reporting_pct": 100.0,
           "win_probability": {
             "status": "results pending",
             "values": null,
             "source": null
           },
-          "votes_as_of": "Nov. 17, 2026, 9:20 AM PT"
+          "votes_as_of": "Dec. 3, 2026, 9:19 AM PT"
         }
       ],
       "feeds": [
@@ -23580,20 +23581,20 @@
           "winner": "Xavier Becerra",
           "party": "D",
           "margin": "+31.3 pts",
-          "source": "AP, AP race-call article ~8:01 PM PT https://apnews.com/article/california-governor-election-becerra-hilton-newsom-aae9829ede7e3f0c5e4512d5732d4df3 | votes AP via NBC News, ~11:46 PM PT | California Secretary of State, November 6, 2026, 9:27 a.m., 100% of precincts (23,860 of 23,860) https://api.sos.ca.gov/returns/governor | California Secretary of State governor.json, November 7, 2026, 5:48 p.m. PT: Becerra 6,773,781, Hilton 3,575,025. https://media.sos.ca.gov/media/governor.json. Same totals on NBC/AP at 9:03 AM PT Nov. 8. Expected vote on that NBC pull is 75%. Not certified. | California Secretary of State, November 9, 2026, 7:43 a.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 12, 2026, 7:53 a.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13. | California Secretary of State, November 13, 2026, 7:09 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | Latest count, not certified. AP election-results file, 9:20 AM PT Nov. 17. | Latest count, not certified. AP election-results file, 9:25 AM PT Nov. 18. | Latest count, not certified. AP election-results file, 9:22 AM PT Nov. 19. | Latest count, not certified. AP election-results file, 9:13 AM PT Nov. 20. | California Secretary of State, November 20, 2026, 6:26 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State statewide returns, November 21, 2026, 4:37 p.m. Becerra 8,715,921, Hilton 4,561,512. Not certified. | California Secretary of State, November 23, 2026, 8:47 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 24, 2026, 5:13 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 25, 2026, 6:54 p.m., 100% of precincts. Becerra 8,740,676, Hilton 4,571,042. https://api.sos.ca.gov/returns/governor | AP election-results file, 7:46 AM PT Nov. 27. Becerra 8,740,760, Hilton 4,571,085. Higher than the California Secretary of State report of Nov. 25, 6:54 p.m. (8,740,676 and 4,571,042). Not certified. | California Secretary of State, November 27, 2026, 12:37 p.m., 100% of precincts. Becerra 8,740,865, Hilton 4,571,086. https://api.sos.ca.gov/returns/governor | California Secretary of State, December 1, 2026, 8:07 a.m.: Becerra 8,744,481, Hilton 4,573,645. AP election-results file, 8:01 a.m. PT Dec. 1, is higher: Becerra 8,744,520, Hilton 4,573,675. Not certified.",
+          "source": "AP, AP race-call article ~8:01 PM PT https://apnews.com/article/california-governor-election-becerra-hilton-newsom-aae9829ede7e3f0c5e4512d5732d4df3 | votes AP via NBC News, ~11:46 PM PT | California Secretary of State, November 6, 2026, 9:27 a.m., 100% of precincts (23,860 of 23,860) https://api.sos.ca.gov/returns/governor | California Secretary of State governor.json, November 7, 2026, 5:48 p.m. PT: Becerra 6,773,781, Hilton 3,575,025. https://media.sos.ca.gov/media/governor.json. Same totals on NBC/AP at 9:03 AM PT Nov. 8. Expected vote on that NBC pull is 75%. Not certified. | California Secretary of State, November 9, 2026, 7:43 a.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 12, 2026, 7:53 a.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13. | California Secretary of State, November 13, 2026, 7:09 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | Latest count, not certified. AP election-results file, 9:20 AM PT Nov. 17. | Latest count, not certified. AP election-results file, 9:25 AM PT Nov. 18. | Latest count, not certified. AP election-results file, 9:22 AM PT Nov. 19. | Latest count, not certified. AP election-results file, 9:13 AM PT Nov. 20. | California Secretary of State, November 20, 2026, 6:26 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State statewide returns, November 21, 2026, 4:37 p.m. Becerra 8,715,921, Hilton 4,561,512. Not certified. | California Secretary of State, November 23, 2026, 8:47 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 24, 2026, 5:13 p.m., 100% of precincts. https://api.sos.ca.gov/returns/governor | California Secretary of State, November 25, 2026, 6:54 p.m., 100% of precincts. Becerra 8,740,676, Hilton 4,571,042. https://api.sos.ca.gov/returns/governor | AP election-results file, 7:46 AM PT Nov. 27. Becerra 8,740,760, Hilton 4,571,085. Higher than the California Secretary of State report of Nov. 25, 6:54 p.m. (8,740,676 and 4,571,042). Not certified. | California Secretary of State, November 27, 2026, 12:37 p.m., 100% of precincts. Becerra 8,740,865, Hilton 4,571,086. https://api.sos.ca.gov/returns/governor | California Secretary of State, December 1, 2026, 8:07 a.m.: Becerra 8,744,481, Hilton 4,573,645. AP election-results file, 8:01 a.m. PT Dec. 1, is higher: Becerra 8,744,520, Hilton 4,573,675. Not certified. | California Secretary of State, December 2, 2026, 4:15 p.m., 100% of precincts. Becerra 8,746,845, Hilton 4,574,402. https://api.sos.ca.gov/returns/governor. Not certified.",
           "candidates": [
             {
               "name": "Xavier Becerra",
               "party": "D",
               "incumbent": null,
-              "votes": 8744520,
+              "votes": 8746845,
               "pct": 65.7
             },
             {
               "name": "Steve Hilton",
               "party": "R",
               "incumbent": null,
-              "votes": 4573675,
+              "votes": 4574402,
               "pct": 34.3
             }
           ],
@@ -23603,7 +23604,7 @@
             "values": null,
             "source": null
           },
-          "votes_as_of": "Dec. 1, 2026, 8:07 a.m. PT"
+          "votes_as_of": "Dec. 2, 2026, 4:15 p.m. PT"
         }
       ],
       "feeds": [
@@ -24887,16 +24888,16 @@
         "Yuba": 8912
       },
       "official_results": {
-        "ballots_cast": 13529347,
+        "ballots_cast": 13532519,
         "ballots_is_proxy": false,
         "ballots_measure": "Statewide voter turnout on the California Secretary of State reporting-status file (report type SF). Not the sum of one contest. County rows sum to this statewide row.",
-        "as_of_label": "December 1, 2026, 8:07 a.m. (as printed by the California Secretary of State)",
+        "as_of_label": "December 2, 2026, 4:15 p.m. (as printed by the California Secretary of State)",
         "source": "California Secretary of State",
         "url": "https://media.sos.ca.gov/media/status_GG.json",
         "certified": false,
         "county_file": "official/CA.json",
         "precincts_reporting": "100% (23,860 of 23,860)",
-        "note": "Unofficial. Statewide row December 1, 2026, 8:07 a.m.: 13,529,347 ballots, 23,273,590 registered, 58.1%. Replaces the prior official figure of 13,523,171. Precincts 23,860 of 23,860. The Secretary of State certifies the election on December 11, 2026.",
+        "note": "Unofficial. Statewide row December 2, 2026, 4:15 p.m.: 13,532,519 ballots, 23,273,590 registered, 58.1%. Replaces the prior official figure of 13,529,347. Precincts 23,860 of 23,860. The Secretary of State certifies the election on December 11, 2026.",
         "registered_official": 23273590,
         "turnout_pct": 58.1
       }
@@ -37961,8 +37962,8 @@
     }
   },
   "national": {
-    "as_of_label": "Dec. 2, 2026, 9:18 AM PT",
-    "source": "Associated Press election-results file, checked Dec. 1, 2026, 9:15 AM PT. https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
+    "as_of_label": "Dec. 3, 2026, 9:19 AM PT",
+    "source": "Associated Press election-results file, checked Dec. 3, 2026, 9:19 AM PT. https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
     "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
     "senate": {
       "dem_caucus": 56,
@@ -37981,7 +37982,7 @@
       "unresolved": 3,
       "net_dem": 45,
       "majority": 218,
-      "note": "259+173+3=435. No new AP call as of Dec. 2, 2026, 9:18 AM PT. Still 259 Democratic and 173 Republican House seats called. Still uncalled: Louisiana 5 and Louisiana 6 (runoffs Dec. 12) and Minnesota 1. Senate stays 56-44."
+      "note": "259+173+3=435. AP election-results file at Dec. 3, 2026, 9:19 AM PT: still 259 Democratic and 173 Republican House seats called. No new call. Still uncalled: Louisiana 5 and Louisiana 6 (runoffs Dec. 12) and Minnesota 1. Called flips remain 48 Democratic and 3 Republican. Net Democratic seats from those flips: 45."
     },
     "cbs_secondary": {
       "as_of_label": "CBS News live blog, updated Nov. 6, 2026, 1:22 PM EST",
@@ -38034,7 +38035,7 @@
         "house": -45,
         "senate": -9,
         "partial": true,
-        "note": "AP election-results file, Dec. 1, 2026, 9:15 AM PT: called House seats are still 259 Democratic and 173 Republican, with 3 uncalled. Called flips remain 48 Democratic and 3 Republican, so the president's party is minus 45 House seats on called flips. Senate minus 9. Not comparable to the final historical rows."
+        "note": "AP election-results file, Dec. 3, 2026, 9:19 AM PT: called House seats are still 259 Democratic and 173 Republican, with 3 uncalled. Called flips remain 48 Democratic and 3 Republican, so the president's party is minus 45 House seats on called flips. Senate minus 9. Not comparable to the final historical rows."
       }
     ],
     "house_popular_vote_note": "FEC general-election votes cast for U.S. House candidates, the total row in each year's Federal Elections report, which includes D.C. and the territories as the FEC adds them. The same measure is used for every year below. A 2026 FEC report does not exist yet.",
