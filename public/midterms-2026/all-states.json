@@ -9,7 +9,7 @@
     "2018": "https://www.fec.gov/resources/cms-content/documents/federalelections2018.pdf",
     "2022": "https://www.fec.gov/resources/cms-content/documents/federalelections2022.pdf"
   },
-  "house_2026_gap": "2026 House votes are the AP election-results file at Dec. 3, 2026, 9:19 AM PT, summed by party. Counts were not lowered unless every House district in the state is marked certified. Called seats are unchanged: 259 Democratic and 173 Republican, with 3 uncalled. Louisiana's 5th and 6th districts are Dec. 12 runoffs. D.C. has no voting House seat. Official ballots are a separate measure.",
+  "house_2026_gap": "2026 House votes are the AP election-results file at Dec. 4, 2026, 9:17 AM PT, summed by party. Counts were not lowered unless every House district in the state is marked certified. AP called Minnesota 1 for Jake Johnson (D) at 4:54 PM PT Dec. 3. Called seats are 260 Democratic and 173 Republican, with 2 uncalled. Louisiana's 5th and 6th districts are Dec. 12 runoffs. D.C. has no voting House seat. Official ballots are a separate measure.",
   "states": [
     {
       "code": "AL",
@@ -1897,17 +1897,17 @@
         }
       },
       "house_2026": {
-        "dem": 1574253,
-        "rep": 1214756,
+        "dem": 1574353,
+        "rep": 1214860,
         "other": 27763,
         "districts": 8,
         "zero_districts": [],
         "percent_in": 98.8,
         "percent_min": 98.6,
         "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "source": "AP election-results file, Dec. 4, 2026, 9:17 AM PT, summed by party. Not certified. Democratic and Republican totals rose with the Minnesota 1 recount. The other total in the new file was lower and was not used.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 4, 2026, 9:17 AM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
@@ -4753,6 +4753,6 @@
     "label": "Latest count, not certified",
     "source": "Associated Press election-results file",
     "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-    "as_of": "Dec. 3, 2026, 9:19 AM PT"
+    "as_of": "Dec. 4, 2026, 9:17 AM PT"
   }
 }

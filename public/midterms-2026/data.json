@@ -1,7 +1,8 @@
 {
-  "lastUpdated": "2026-12-03T09:19:00-08:00",
-  "lastUpdatedLabel": "Thu Dec 3, 2026, 9:19 AM PT",
+  "lastUpdated": "2026-12-04T09:17:00-08:00",
+  "lastUpdatedLabel": "Fri Dec 4, 2026, 9:17 AM PT",
   "notes": [
+    "Dec. 4, 9:17 AM PT: AP called Minnesota 1 for Jake Johnson (D) at 4:54 PM PT Dec. 3, a flip, after the recount. The file's calledAt is 2026-12-04T00:54:52Z. Johnson 163,154, Brad Finstad 162,837. Those match the Minnesota Secretary of State recount tracker at 5:21 PM CT Dec. 3, all 750 precincts. Not certified. The State Canvassing Board meets Dec. 8. The prior AP count for Johnson was 163,054, so the recount total is higher. House called seats are 260 Democratic and 173 Republican. The previous 259 did not include Minnesota 1. Still uncalled: Louisiana 5 and 6 (Dec. 12 runoffs). Senate stays 56-44. The 50-state House vote is D 66,981,586, R 50,236,629, Other 1,800,909. Minnesota's Democratic and Republican House totals rose by 100 and 104. The other total in the AP file was lower and was not used.",
     "Dec. 3, 9:19 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is D 66,981,486, R 50,236,525, Other 1,800,909. California official ballots are 13,532,519 (SOS 4:15 p.m. Dec. 2), up from 13,529,347, not certified. Governor Xavier Becerra is 8,746,845 and Steve Hilton is 4,574,402. Ohio governor and Senate votes rose, and Ohio's House vote rose. They are not certified. Nevada's governor contest and House totals are marked certified in the AP file and were higher. Connecticut, Mississippi, Tennessee, Washington, and Wisconsin House districts are marked certified in the AP file. Washington's results site, updated Dec. 2 at 6:26 p.m. PT, still shows 3,258,747 ballots counted. The Secretary of State has not posted the Dec. 3 certification, so that ballot total is not marked certified. Oregon's count is still 2,012,211 as of 9:15 AM PT. Certified replacements that lowered a count: CT House dem 808,516 to 806,354; CT House rep 460,821 to 460,270; WA House other 13,981 to 13,849; WI House dem 1,454,885 to 1,454,670.",
     "Dec. 2, 9:18 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. Kansas certified Dec. 1: 1,119,629 ballots cast, approximately 55 percent of 2,037,588 registered voters. House vote totals were not changed. Washington's results site shows final results updated Dec. 1 at 6:36 p.m. PT: 3,258,747 ballots counted, 63.00% of 5,172,363 registered. Not marked certified; the Secretary of State certification is scheduled for Dec. 3. Wisconsin's Elections Commission certified the election on Nov. 30. The governor contest total of 2,673,809 is a contest proxy, not ballots cast. Iowa's certified total of 1,382,511 ballots, 62.35% turnout, from the Nov. 24 canvass, is now also in the all-states file. Georgia (Nov. 20), Alaska (Nov. 23), Nevada (Nov. 24, Supreme Court canvass), and Pennsylvania (all 67 counties by Nov. 24) are marked certified. None of those reports published a statewide ballots-cast total. Florida remains certified from the Election Watch page headed Official Election Results.",
     "Dec. 1, 9:15 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is D 66,975,771, R 50,234,143, Other 1,790,380. California official ballots are 13,529,347 (SOS 8:07 a.m. Dec. 1), up from 13,523,171, not certified. Governor Xavier Becerra is 8,744,520 and Steve Hilton is 4,573,675, the higher AP figures from 8:01 a.m. PT. Oregon ballots counted are 2,012,211 as of 9:00 AM PT, up from 2,010,140. The page prints 3,093,038 active registered voters; 3,109,199 was kept because it is higher. The AP file marks House districts certified in Colorado, Indiana, Maine, Michigan, Montana, and Nebraska, and those vote totals were updated. Maine governor and Senate, and Michigan governor and Senate, are marked certified in the AP file. Certified replacements that lowered a count: MI House rep 2,108,972 to 2,108,297; MI John James 2,095,233 to 2,094,566; MI Anthony Hudson 44,504 to 44,497; MI Donna Brandenburg 20,146 to 20,140; MI Mike Rogers 2,181,111 to 2,180,444; MI Lydia Christensen 49,707 to 49,699; MI Tim Long 26,550 to 26,535; MI Douglas P. Marsh 12,564 to 12,554; MI Walter P. Kristy 7,262 to 7,253.",
@@ -9841,7 +9842,7 @@
         "url": "https://www.house.mn.gov/SessionDaily/Story/19215",
         "certified": true,
         "certification_date": "2026-11-19",
-        "note": "Certified Nov. 19, 2026. 2,851,615 votes cast. Replaces the contest-vote proxy. The U.S. House 1st District recount requested by Brad Finstad is still pending, so that race is not an AP call. A state House recount in District 32A was scheduled for Nov. 23."
+        "note": "Statewide ballots were certified Nov. 19, 2026: 2,851,615 votes cast. AP called U.S. House District 1 for Jake Johnson (D) at 4:54 PM PT Dec. 3, after the recount: Johnson 163,154, Brad Finstad 162,837. Those recount totals are unofficial. The Secretary of State recount tracker was current at 5:21 PM CT Dec. 3 (3:21 PM PT), with all 750 precincts reported. The district is not certified. The State Canvassing Board meets Dec. 8."
       }
     },
     {
@@ -37962,8 +37963,8 @@
     }
   },
   "national": {
-    "as_of_label": "Dec. 3, 2026, 9:19 AM PT",
-    "source": "Associated Press election-results file, checked Dec. 3, 2026, 9:19 AM PT. https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
+    "as_of_label": "Dec. 4, 2026, 9:17 AM PT",
+    "source": "Associated Press election-results file, checked Dec. 4, 2026, 9:17 AM PT. https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
     "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
     "senate": {
       "dem_caucus": 56,
@@ -37977,12 +37978,12 @@
       "unresolved_note": "Senate stays 56 Democratic caucus and 44 Republican, with no seat uncalled. AP called the Alaska Senate for Mary Peltola at 7:19 PM PT Nov. 17. AP called the Alaska at-large House seat for Nick Begich at 6:27 PM PT Nov. 18."
     },
     "house": {
-      "dem": 259,
+      "dem": 260,
       "rep": 173,
-      "unresolved": 3,
-      "net_dem": 45,
+      "unresolved": 2,
+      "net_dem": 46,
       "majority": 218,
-      "note": "259+173+3=435. AP election-results file at Dec. 3, 2026, 9:19 AM PT: still 259 Democratic and 173 Republican House seats called. No new call. Still uncalled: Louisiana 5 and Louisiana 6 (runoffs Dec. 12) and Minnesota 1. Called flips remain 48 Democratic and 3 Republican. Net Democratic seats from those flips: 45."
+      "note": "260+173+2=435. AP called Minnesota 1 for Jake Johnson (D) at 4:54 PM PT Dec. 3 (calledAt 2026-12-04T00:54:52Z). A flip. House called seats are 260 Democratic and 173 Republican. Still uncalled: Louisiana 5 and Louisiana 6 (runoffs Dec. 12). Called flips are 49 Democratic and 3 Republican. Net Democratic seats from those flips: 46. The race is not certified. The State Canvassing Board meets Dec. 8."
     },
     "cbs_secondary": {
       "as_of_label": "CBS News live blog, updated Nov. 6, 2026, 1:22 PM EST",
@@ -38032,10 +38033,10 @@
         "year": 2026,
         "president": "Donald J. Trump",
         "party": "R",
-        "house": -45,
+        "house": -46,
         "senate": -9,
         "partial": true,
-        "note": "AP election-results file, Dec. 3, 2026, 9:19 AM PT: called House seats are still 259 Democratic and 173 Republican, with 3 uncalled. Called flips remain 48 Democratic and 3 Republican, so the president's party is minus 45 House seats on called flips. Senate minus 9. Not comparable to the final historical rows."
+        "note": "AP election-results file, Dec. 4, 2026, 9:17 AM PT: called House seats are 260 Democratic and 173 Republican, with 2 uncalled. AP called Minnesota 1 for Jake Johnson (D) at 4:54 PM PT Dec. 3, a flip. Called flips are 49 Democratic and 3 Republican, so the president's party is minus 46 House seats on called flips. Senate minus 9. Not comparable to the final historical rows."
       }
     ],
     "house_popular_vote_note": "FEC general-election votes cast for U.S. House candidates, the total row in each year's Federal Elections report, which includes D.C. and the territories as the FEC adds them. The same measure is used for every year below. A 2026 FEC report does not exist yet.",
