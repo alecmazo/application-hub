@@ -3954,12 +3954,12 @@
         "ballots": 3258747,
         "registered": 5172363,
         "turnout_pct": 63.0,
-        "certified": false,
-        "certification_date": null,
-        "as_of": "Dec. 2, 2026, 6:26 p.m. PT",
-        "source": "Washington state results site, headed FINAL RESULTS. Last updated Dec. 2, 2026, 6:26 p.m. The page does not print a time zone; the state is on Pacific time. The Secretary of State news page still describes certification as scheduled for Dec. 3, 2026, and no certification release was posted at this check, so this total is not marked certified.",
-        "url": "https://results.votewa.gov/results/public/washington/elections/20261103/voters",
-        "measure": "Ballots counted on the state results site, still 3,258,747. Turnout 63.00% of 5,172,363 registered voters. Final results as posted Dec. 2, 2026, 6:26 p.m. PT. Not the Secretary of State's certification."
+        "certified": true,
+        "certification_date": "2026-12-03",
+        "as_of": "Dec. 4, 2026, 12:00 p.m. PT",
+        "source": "Washington Secretary of State certified the Nov. 3, 2026 general election on Dec. 3, 2026. The release says more than 3.2 million, or 62.98% of registered voters, cast ballots, and it does not print an exact total. The exact count kept here is 3,258,747 ballots counted on the state results site, final results last updated Dec. 4, 2026, 12:00 p.m. PT, with 5,172,363 registered and 63.00% turnout.",
+        "url": "https://www.sos.wa.gov/about-office/news/2026/secretary-state-certifies-nov-3-general-election-results",
+        "measure": "Certified ballots counted, 3,258,747, from the state results site (FINAL RESULTS, last updated Dec. 4, 2026, 12:00 p.m. PT): 5,172,363 registered, 63.00%. The Dec. 3 Secretary of State release prints 62.98% and 'more than 3.2 million' without an exact total, so that release is not used as a different count. https://results.votewa.gov/results/public/washington/elections/20261103/voters"
       }
     },
     {

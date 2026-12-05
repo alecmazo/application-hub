@@ -1,7 +1,8 @@
 {
-  "lastUpdated": "2026-12-04T09:17:00-08:00",
-  "lastUpdatedLabel": "Fri Dec 4, 2026, 9:17 AM PT",
+  "lastUpdated": "2026-12-05T09:30:00-08:00",
+  "lastUpdatedLabel": "Sat Dec 5, 2026, 9:30 AM PT",
   "notes": [
+    "Dec. 5, 9:30 AM PT: No new AP call. House stays 260 Democratic and 173 Republican, with 2 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs). Senate stays 56-44. California official ballots are 13,532,555 (Secretary of State county reporting status, statewide row, 5:07 p.m. Dec. 3), up from 13,532,519, not certified. Counties' deadline was Dec. 3. The Secretary of State certifies on Dec. 11. Washington certified statewide results on Dec. 3. The release says more than 3.2 million, or 62.98% of registered voters, and does not print an exact total. The results site, updated Dec. 4 at 12:00 p.m. PT, still shows 3,258,747 ballots counted, 5,172,363 registered, 63.00%, so that count is kept and marked certified. House vote totals were not changed. Minnesota 1 remains uncertified: Johnson 163,154, Finstad 162,837. The State Canvassing Board meets Dec. 8. Oregon is unchanged at 2,012,211 ballots. The results page was updated Dec. 4 at 8:00 p.m. PT. Certification deadline is Dec. 10. Not certified.",
     "Dec. 4, 9:17 AM PT: AP called Minnesota 1 for Jake Johnson (D) at 4:54 PM PT Dec. 3, a flip, after the recount. The file's calledAt is 2026-12-04T00:54:52Z. Johnson 163,154, Brad Finstad 162,837. Those match the Minnesota Secretary of State recount tracker at 5:21 PM CT Dec. 3, all 750 precincts. Not certified. The State Canvassing Board meets Dec. 8. The prior AP count for Johnson was 163,054, so the recount total is higher. House called seats are 260 Democratic and 173 Republican. The previous 259 did not include Minnesota 1. Still uncalled: Louisiana 5 and 6 (Dec. 12 runoffs). Senate stays 56-44. The 50-state House vote is D 66,981,586, R 50,236,629, Other 1,800,909. Minnesota's Democratic and Republican House totals rose by 100 and 104. The other total in the AP file was lower and was not used.",
     "Dec. 3, 9:19 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. The 50-state House vote is D 66,981,486, R 50,236,525, Other 1,800,909. California official ballots are 13,532,519 (SOS 4:15 p.m. Dec. 2), up from 13,529,347, not certified. Governor Xavier Becerra is 8,746,845 and Steve Hilton is 4,574,402. Ohio governor and Senate votes rose, and Ohio's House vote rose. They are not certified. Nevada's governor contest and House totals are marked certified in the AP file and were higher. Connecticut, Mississippi, Tennessee, Washington, and Wisconsin House districts are marked certified in the AP file. Washington's results site, updated Dec. 2 at 6:26 p.m. PT, still shows 3,258,747 ballots counted. The Secretary of State has not posted the Dec. 3 certification, so that ballot total is not marked certified. Oregon's count is still 2,012,211 as of 9:15 AM PT. Certified replacements that lowered a count: CT House dem 808,516 to 806,354; CT House rep 460,821 to 460,270; WA House other 13,981 to 13,849; WI House dem 1,454,885 to 1,454,670.",
     "Dec. 2, 9:18 AM PT: No new AP call. House stays 259 Democratic and 173 Republican, with 3 uncalled: Louisiana 5 and 6 (Dec. 12 runoffs) and Minnesota 1. Senate stays 56-44. Kansas certified Dec. 1: 1,119,629 ballots cast, approximately 55 percent of 2,037,588 registered voters. House vote totals were not changed. Washington's results site shows final results updated Dec. 1 at 6:36 p.m. PT: 3,258,747 ballots counted, 63.00% of 5,172,363 registered. Not marked certified; the Secretary of State certification is scheduled for Dec. 3. Wisconsin's Elections Commission certified the election on Nov. 30. The governor contest total of 2,673,809 is a contest proxy, not ballots cast. Iowa's certified total of 1,382,511 ballots, 62.35% turnout, from the Nov. 24 canvass, is now also in the all-states file. Georgia (Nov. 20), Alaska (Nov. 23), Nevada (Nov. 24, Supreme Court canvass), and Pennsylvania (all 67 counties by Nov. 24) are marked certified. None of those reports published a statewide ballots-cast total. Florida remains certified from the Election Watch page headed Official Election Results.",
@@ -24889,16 +24890,16 @@
         "Yuba": 8912
       },
       "official_results": {
-        "ballots_cast": 13532519,
+        "ballots_cast": 13532555,
         "ballots_is_proxy": false,
         "ballots_measure": "Statewide voter turnout on the California Secretary of State reporting-status file (report type SF). Not the sum of one contest. County rows sum to this statewide row.",
-        "as_of_label": "December 2, 2026, 4:15 p.m. (as printed by the California Secretary of State)",
-        "source": "California Secretary of State",
-        "url": "https://media.sos.ca.gov/media/status_GG.json",
+        "as_of_label": "December 3, 2026, 5:07 p.m. (as printed by the California Secretary of State)",
+        "source": "California Secretary of State, County Reporting Status, statewide row.",
+        "url": "https://electionresults.sos.ca.gov/returns/status",
         "certified": false,
         "county_file": "official/CA.json",
         "precincts_reporting": "100% (23,860 of 23,860)",
-        "note": "Unofficial. Statewide row December 2, 2026, 4:15 p.m.: 13,532,519 ballots, 23,273,590 registered, 58.1%. Replaces the prior official figure of 13,529,347. Precincts 23,860 of 23,860. The Secretary of State certifies the election on December 11, 2026.",
+        "note": "Unofficial. Statewide row December 3, 2026, 5:07 p.m.: 13,532,555 ballots, 23,273,590 registered, 58.1%. Replaces 13,532,519. The same statewide row is in the Secretary of State's reporting-status file. Counties' reporting deadline was December 3. The Secretary of State certifies the election on December 11, 2026. Not certified.",
         "registered_official": 23273590,
         "turnout_pct": 58.1
       }
