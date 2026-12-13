@@ -12,6 +12,7 @@ export const PROTECTED_SLUGS = new Set([
   "player-cards-season-cc2378ad382d",
   "player-cards-latest-d2130e467695",
   "player-cards-newark-7cee276873b1",
+  "player-cards-mustang-e8a3fac4efa8",
   "pro-analytics-6feface8946d",
 ]);
 
