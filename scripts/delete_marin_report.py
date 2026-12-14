@@ -22,6 +22,7 @@ PROTECTED_SLUGS = frozenset({
     "player-cards-latest-d2130e467695",
     "player-cards-newark-7cee276873b1",
   "player-cards-mustang-e8a3fac4efa8",
+  "player-cards-republic-d2a3e6a23baf",
     "pro-analytics-6feface8946d",
 })
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")

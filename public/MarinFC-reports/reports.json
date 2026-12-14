@@ -19,45 +19,57 @@
       "description": "Per-game report with team stats by half, goal timeline, pass locations, player passing with weighted turnovers, and observations for the next game."
     },
     {
+      "slug": "game-sacramento-republic-2026-12-13-93449047c303",
+      "title": "Game Report: Marin 1-0 Sacramento Republic FC (Dec 13, 2026)",
+      "date": "2026-12-13",
+      "description": "Per-game report with team stats by half, goal and attempt timeline, pass locations, player passing with weighted turnovers, and observations for the next game."
+    },
+    {
       "slug": "season-trend-ab0e5977a9e9",
       "title": "Season Trend Report (YTD)",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "description": "Aggregate team and player trends across all games, updated after each game."
     },
     {
       "slug": "player-cards-latest-d2130e467695",
       "title": "Player Cards (Latest Game)",
-      "date": "2026-12-12",
-      "description": "FC-style cards from only the most recent game (currently Association FC, Dec 12), with a priority note on each card. PAC uses that game's top speed. Players under 20 minutes are listed without an overall. Formula and coverage are on the page."
+      "date": "2026-12-13",
+      "description": "FC-style cards from only the most recent game (currently Sacramento Republic FC, Dec 13), with a priority note on each card. PAC uses that game's top speed. Players under 20 minutes are listed without an overall. Formula and coverage are on the page."
     },
     {
       "slug": "player-cards-newark-7cee276873b1",
       "title": "Player Cards (Newark)",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "description": "FC-style cards from the Newark FC game only (Nov 1, 2026, 1\u20131), with a priority note on each card. PAC uses that game's top speed. Players under 20 minutes are listed without an overall. This page stays on Newark when a newer match is added. Formula and coverage are on the page."
     },
     {
       "slug": "player-cards-mustang-e8a3fac4efa8",
       "title": "Player Cards (Mustang)",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "description": "FC-style cards from the Mustang FC game only (Dec 12, 2026, 2\u20130 W), with a priority note on each card. PAC uses that game's top speed. Players under 20 minutes are listed without an overall. This page stays on Mustang when a newer match is added. Formula and coverage are on the page."
+    },
+    {
+      "slug": "player-cards-republic-d2a3e6a23baf",
+      "title": "Player Cards (Sacramento Republic FC)",
+      "date": "2026-12-13",
+      "description": "FC-style cards from the Sacramento Republic FC game only (Dec 13, 2026, 1\u20130 W), with a priority note on each card. PAC uses that game's top speed. Players under 20 minutes are listed without an overall. This page stays on this game when a newer match is added. Formula and coverage are on the page."
     },
     {
       "slug": "player-cards-4333cd65c796",
       "title": "Player Cards (Last 5 Games)",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "description": "FC-style cards for every rostered player, rated as squad percentiles from the most recent 5 games, with a priority note on each card. Formula and coverage are on the page."
     },
     {
       "slug": "player-cards-season-cc2378ad382d",
       "title": "Player Cards (Full Season)",
-      "date": "2026-12-12",
-      "description": "The same FC-style cards and improvement notes, rated from all 13 games this season. Passing, dribbles, interceptions, duels and loose-ball recoveries use the 12 games that recorded those columns. Formula and coverage are on the page."
+      "date": "2026-12-13",
+      "description": "The same FC-style cards and improvement notes, rated from all 14 games this season. Passing, dribbles, interceptions, duels and loose-ball recoveries use the 13 games that recorded those columns. Formula and coverage are on the page."
     },
     {
       "slug": "pro-analytics-6feface8946d",
       "title": "Pro-Style Analytics (YTD)",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "description": "UEFA-, FIFA- and pro-analytics-style measures our Veo data supports, using every season game that has each statistic: team metrics, opponent profiles, shape options, per-70 player evaluation and methodology."
     }
   ]
