@@ -51,9 +51,9 @@ Default **layout** is **Matchday Cards** (view B). Split Command stays on the La
 
 ### California-only league tables (CA Tables)
 
-The composite ranking list is **not** a conference table. Official standings live in `mls-next-public.json` and `ecnl-public.json`, then a live **Refresh** overlays those files in memory. The app **must** read those files (and the overlay) for CA Tables (and to hydrate GF–GA / conference W–D–L onto matching ranked sides). Leaving them unused is how a live SPA can look like it “ignored” the PR #8 ingest.
+The composite ranking list is **not** a conference table. Official standings live in `mls-next-public.json` and `ecnl-public.json`, then a live overlay replaces those files in memory. The app **must** read those files (and the overlay) for CA Tables (and to hydrate GF–GA / conference W–D–L onto matching ranked sides). Leaving them unused is how a live SPA can look like it “ignored” the PR #8 ingest.
 
-In-browser **Refresh** re-fetches **only the table on screen** (one pathway + tier + conference + age, such as ECNL Northern Cal BU13 or MLS NEXT Homegrown Northwest U13). It does not walk every California conference or age.
+Opening Soccer Rankings live-loads the default California tables for the current age: ECNL Northern Cal (Pre-ECNL Northern Cal at U12), MLS NEXT Homegrown Northwest, and MLS NEXT Academy Northern California Coast. Changing the CA table on screen live-loads that table if this session has not pulled it yet. **Refresh** re-fetches **only the table on screen** (one pathway + tier + conference + age, such as ECNL Northern Cal BU13 or MLS NEXT Homegrown Northwest U13). It does not walk every California conference or age.
 
 - MLS NEXT: that division’s League Viewer standings JSON, filtered to teams in the open conference and age. Version 2 of that file embeds the current results. W–D–L / GF–GA are **completed League / Academy games only** (Flex is a different competition and is not counted). The separate schedule JSON can lag that embed, so it is only a fallback when the standings file has no events.
 - ECNL: one AthleteOne `get-conference-standings` call for that conference and age (Referer/Origin `https://theecnl.com`). HTML is W–L–D; the app stores W–D–L. Then `get-individual-team-info` for teams on that table only. Published RESULTS overlay the expand list; unpublished stays N/A.
