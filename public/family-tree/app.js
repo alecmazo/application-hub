@@ -8,6 +8,10 @@ const GEN_RANK = {
   "Great-aunt": 2,
   "Grandfather's later spouse": 2,
   "Edyta's grandmother": 2,
+  "Edyta's grandfather (paternal)": 2,
+  "Edyta's grandmother (paternal)": 2,
+  "Edyta's grandfather (maternal)": 2,
+  "Edyta's grandmother (maternal)": 2,
   "Father": 3,
   "Mother": 3,
   "Uncle": 3,
@@ -40,8 +44,9 @@ const BRANCH_IDS = {
     "valeriy_nisenbaum", "anatoly_mazo", "alec_mazo", "eugene_brother",
   ],
   polish: [
-    "edyta_grandma", "leszek_sliwinski", "krystyna_sliwinska", "edyta",
-    "renata_pas", "magda", "sibling3", "cousins_pl",
+    "tadeusz_sliwinski", "janina_sliwinska", "jozef_gulik", "janina_gulik",
+    "leszek_sliwinski", "krystyna_sliwinska", "edyta",
+    "renata_pas", "magda", "sibling3",
   ],
 };
 
@@ -383,8 +388,11 @@ function renderDna() {
 
 function renderResearch() {
   const cluster = state.data.borisov_mazo_cluster;
+  const file = state.data.case_file;
   document.getElementById("research-body").innerHTML = `
     <p>Searched Dec 23, 2026 in free public sources. Alec confirmed that the Borisov Mikhail is his grandfather and that Mikhail’s father Leizer was executed in 1937.</p>
+    <h3>${esc(file.title)}</h3>
+    <article class="source-item"><p>${esc(file.summary)}</p><p>${esc(file.date_conflict)}</p><p>${esc(file.unknown)}</p><p>${esc(file.request)}</p><p class="meta">${file.sources.map(esc).join(" · ")}</p></article>
     <div class="table-wrap"><table>
       <thead><tr><th>Finding</th><th>Source</th><th>Confidence</th></tr></thead>
       <tbody>
@@ -436,7 +444,7 @@ function openPerson(id) {
         <p>${esc(f.fact)}</p>
         <p class="meta">Source: ${esc(f.source)}</p>
       </article>`).join("")}</div>
-    <div class="bio-slot">${person.biography ? esc(person.biography) : "Longer biography: to be added."}</div>
+    <div class="bio-slot">${person.biography ? `<h3>Biography</h3><p>${esc(person.biography)}</p>` : (person.living ? "Living — name and relationships only." : "Longer biography: to be added.")}</div>
     <div class="photo-slot">${photos.length ? photos.map((src) => `<img src="${esc(src)}" alt="">`).join("") : "Photographs: to be added."}</div>
   `;
   document.getElementById("person-panel").hidden = false;

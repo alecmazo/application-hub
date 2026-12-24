@@ -26,11 +26,9 @@ LIVING_IDS = {
     "eugene_uncle",
     "leszek_sliwinski",
     "krystyna_sliwinska",
-    "edyta_grandma",
     "renata_pas",
     "magda",
     "sibling3",
-    "cousins_pl",
     "alec_mazo",
     "eugene_brother",
     "sabina",
@@ -42,6 +40,9 @@ LIVING_IDS = {
     "valeriy_nisenbaum",
     "lyubov_stelmach",
 }
+
+# Journal-only people are omitted from the public site.
+OMIT_IDS = {"edyta_grandma", "cousins_pl"}
 
 # Relationship-only facts for living people. No dates, places of residence,
 # occupations, health, or contact details.
@@ -83,9 +84,9 @@ LIVING_FACTS = {
     ],
     "edyta": [
         {
-            "fact": "Spouse of Alec Mazo. Parent of Michael Alexander Mazo and Leia Renata Mazo. Likely daughter of Leszek Śliwiński and Krystyna Śliwińska. Sister of Renata (née Śliwińska), married name Pas.",
-            "source": "Alec biography draft; Edyta's journal; LOT booking forwarded by Edyta, Jun 10 2017",
-            "confidence": "confirmed for Alec's household; parents and sister likely",
+            "fact": "Spouse of Alec Mazo. Parent of Michael Alexander Mazo and Leia Renata Mazo. Daughter of Leszek Śliwiński and Krystyna Śliwińska (née Gulik). Sister of Renata (née Śliwińska), married name Pas.",
+            "source": "Alec, oral, Dec 23 2026",
+            "confidence": "confirmed",
         }
     ],
     "michael": [
@@ -139,51 +140,37 @@ LIVING_FACTS = {
     ],
     "leszek_sliwinski": [
         {
-            "fact": "Likely father of Edyta Agata Mazo (née Śliwińska). Likely spouse of Krystyna Śliwińska.",
-            "source": "LOT booking forwarded by Edyta, Jun 10 2017 (Gmail)",
-            "confidence": "likely",
+            "fact": "Father of Edyta Agata Mazo (née Śliwińska). Son of Tadeusz Śliwiński and Janina Śliwińska. Spouse of Krystyna Śliwińska.",
+            "source": "Alec, oral, Dec 23 2026",
+            "confidence": "confirmed",
         }
     ],
     "krystyna_sliwinska": [
         {
-            "fact": "Likely mother of Edyta Agata Mazo (née Śliwińska). Likely spouse of Leszek Śliwiński.",
-            "source": "LOT booking forwarded by Edyta, Jun 10 2017 (Gmail)",
-            "confidence": "likely",
-        }
-    ],
-    "edyta_grandma": [
-        {
-            "fact": "Edyta's grandmother. Name and which side of the family she belongs to are unknown.",
-            "source": "Edyta's journal 'Pmietnik Edyta.docx'",
-            "confidence": "confirmed that she existed; name and side unknown",
+            "fact": "Mother of Edyta Agata Mazo (née Śliwińska). Maiden name Gulik. Daughter of Józef Gulik and Janina Gulik (née Godlewska). Spouse of Leszek Śliwiński.",
+            "source": "Alec, oral, Dec 23 2026",
+            "confidence": "confirmed",
         }
     ],
     "renata_pas": [
         {
-            "fact": "Edyta's sister, married name Pas. Referred to as 'ciocia Renatka' among Michael's aunts in Poland.",
-            "source": "Edyta's journal; LOT booking forwarded by Edyta, Jun 10 2017",
+            "fact": "Sister of Edyta Agata Mazo. Married name Pas.",
+            "source": "family relationship",
             "confidence": "likely",
         }
     ],
     "magda": [
         {
-            "fact": "Likely a sibling of Edyta. Surname unknown.",
-            "source": "Edyta's journal 'Pmietnik Edyta.docx'",
-            "confidence": "likely a sister",
+            "fact": "Sibling of Edyta Agata Mazo. Surname unknown.",
+            "source": "family relationship",
+            "confidence": "likely",
         }
     ],
     "sibling3": [
         {
-            "fact": "Edyta has three siblings. This sibling's name is unknown.",
-            "source": "Edyta's journal 'Pmietnik Edyta.docx'",
-            "confidence": "confirmed that a third sibling exists; name unknown",
-        }
-    ],
-    "cousins_pl": [
-        {
-            "fact": "Jula and Zosia, named with Polish cousins and aunts. Parents unknown.",
-            "source": "Edyta's journal 'Pmietnik Edyta.docx'",
-            "confidence": "likely cousins; parents unknown",
+            "fact": "Sibling of Edyta Agata Mazo. Name unknown.",
+            "source": "family relationship",
+            "confidence": "confirmed that a sibling exists; name unknown",
         }
     ],
 }
@@ -206,8 +193,7 @@ SOURCE_PUBLIC = {
     "wikiA": "Wikipedia: Alec Mazo",
     "wikiE": "Wikipedia (EN/PL): Edyta Śliwińska",
     "docs": "Death certificates emailed by Anatoly to Alec, Nov 11 2020 (family papers; images not published)",
-    "diary": "Edyta's journal 'Pmietnik Edyta.docx'",
-    "lot": "LOT booking forwarded by Edyta, Jun 10 2017",
+    "lot": "Family relationship notes, Dec 23 2026",
     "dna": "23andMe account emails",
     "dna23": "23andMe, Alec's kit pulled Dec 23 2026",
     "rosenbloom": "Alexander Rosenbloom, rosenbloom.info (Borisov local history)",
@@ -234,11 +220,37 @@ def scrub_text(text: str) -> str:
     return text
 
 
+BIOGRAPHIES = {
+    "shmuil_mazo": "Known only from his son Leizer's patronymic, Shmuyilovich, which means Leizer's father was named Shmuil (Samuel). Inferred from the patronymic. No record naming him has been found. He is not on the transcribed part of the 1906 Borisov district voters' list; the only Mazo named Samuil there is Samuil Zalmanovich of Borisov, and nothing identifies him as Shmuil. Source: JewishGen Belarus SIG, 1906 Borisov Uyezd Duma List. Confidence: inferred from patronymic; otherwise unknown.",
+    "lazar_mazo": "Leizer (Lazar) Shmuyilovich Mazo was Mikhail's father and Alec's great-grandfather. He was head of supply at the Borisov bread factory. Open List records him as Jewish, from a white-collar family, with primary education, born in Novo-Borisov. Rosenbloom gives birth year 1893 and says he was shot on Dec 27, 1937. Open List gives birth year 1894, arrest on Aug 15, 1937, sentence on Jan 8, 1938, and shooting in Minsk on Feb 3, 1938. Both accounts agree that he was rehabilitated; Open List dates the rehabilitation to Oct 31, 1959, case KGB RB 14980-s. The same case number also covers Izrail Yankelevich Zeltser, sentenced and shot on the Open List dates, which supports those dates but does not prove them. His wife, Mikhail's mother, is unknown. Alec remembers the execution in 1937. Sources: Open List; Alexander Rosenbloom; Alec, Dec 23 2026. Confidence: identity confirmed; dates in conflict.",
+    "mikhail_mazo": "Mikhail Lazarevich (Michael) Mazo was born in 1920 in Borisov. His patronymic shows his father was Leizer. He was a Soviet Army medical-service major and a physician. Rosenbloom lists him among Borisov-born front-line doctors and among decorated Borisov natives who returned from the front. Specific awards, units, and medical school were not found. The family, including his wife Valentina, also a physician, moved between cities with his postings and later lived in Gomel. He died in the USSR in 1988 or earlier; that year is Alec's recollection. His mother's name is unknown. Sources: Rosenbloom; Alec, Dec 23 2026. Confidence: confirmed, except the death year.",
+    "alexander_golubov": "Father of Lyusiena Povolotskaya, born in Ukraine. Lyusiena's patronymic Alexandrovna confirms he was her father. No other details were found. Source: Lyusiena's death certificate; Alec, Dec 23 2026. Confidence: confirmed.",
+    "berta_golubenko": "Mother of Lyusiena Povolotskaya, born in Ukraine. No other details were found. Source: Lyusiena's death certificate. Confidence: confirmed.",
+    "yefim_povolovsky": "Father of Valentina Mazo and Inna Povolotskaya, husband of Lyusiena, born in Ukraine. Named YEFIM POVOLOTSKY on their death certificates. No dates, town, or occupation were found. A Kyiv-born pilot named Povolotsky is a different person. Alec's oral spelling Pavolotsky is an alternate only. Source: death certificates. Confidence: confirmed.",
+    "lyusiena_povolotskaya": "Lyusiena Povolotskaya, née Golubova, was born Feb 17, 1904 in Ukraine and died Sep 9, 2001 in San Francisco, aged 97. She was widowed and buried at Home of Peace Cemetery, Colma. The certificate lists her occupation as homemaker. Her parents were Alexander Golubov and Berta Golubenko. Her maiden name is written Golubov on Valentina's certificate and Golubova on Inna's. Alec's oral spelling Luciena is an alternate only. The patronymic Alexandrovna comes from Alec and is not on the certificate. Source: death certificate; Alec, Dec 23 2026. Confidence: confirmed.",
+    "valentina_mazo": "Valentina Mazo, née Povolotskaya, was born Mar 2, 1924 in Ukraine and died Jul 30, 2019 in San Francisco, aged 95. She was a physician, with a doctorate, and the certificate records 50 years in the profession. She moved between cities with her husband Mikhail's army postings and immigrated after the family's 1991 arrival. The certificate also says she had been in the US since 1944; that date is treated as unreliable. She lived in San Francisco 27 years and was buried at Home of Peace Cemetery, Colma, on Aug 2, 2019. Parents: Yefim Povolotsky and Lyusiena Golubov. WWII service, medical school, and awards were not found. The patronymic Efimovna comes from Alec and is not on the certificate. Source: death certificate; Alec, Dec 23 2026. Confidence: confirmed, except the 1944 date.",
+    "inna_povolotskaya": "Inna Povolotskaya was born Sep 12, 1933 in Ukraine and died May 30, 2015 in San Francisco, aged 81. She was a design engineer in electronics, with a bachelor's degree and 40 years in the profession. She was divorced and buried at Home of Peace. Parents: Yefim Povolotsky and Lyusiena Golubova, so she was Valentina's sister. Source: death certificate. Confidence: confirmed.",
+    "boris_nisenbaum": "Father of Yakov B. Nisenbaum, born in Belarus. Yakov's patronymic Borisovich confirms he was Yakov's father. No other details were found. Source: Yakov's death certificate; Alec, Dec 23 2026. Confidence: confirmed.",
+    "faina_katsnelson": "Mother of Yakov B. Nisenbaum, born in Belarus. No other details were found. Source: Yakov's death certificate. Confidence: confirmed.",
+    "alexander_savelev": "Father of Svetlana Nisenbaum, born in Russia. The certificate spelling is SAVELEV. Alec's oral form Savelyev is an alternate only. No other details were found. Source: Svetlana's death certificate. Confidence: confirmed.",
+    "fekla": "Mother of Svetlana Nisenbaum, born in Ukraine. Her maiden name was recorded as unknown. No other details were found. Source: Svetlana's death certificate. Confidence: confirmed.",
+    "yakov_nisenbaum": "Yakov B. Nisenbaum was born Feb 6, 1929 in Belarus; one biography note says Feb 8. He died Dec 1, 2018 in San Francisco, aged 89, and was buried at Home of Peace Cemetery, Colma, on Dec 4, 2018. He was a transportation engineer, with a bachelor's degree and 40 years in the profession, and had been in the US 25 years. Parents: Boris Nisenbaum and Faina Katsnelson. After Svetlana died in 2014 he married Lyubov I. Stelmach. WWII or childhood wartime experience was not found. The patronymic Borisovich comes from Alec; the certificate gives only the middle initial B. Source: death certificate. Confidence: confirmed.",
+    "svetlana_nisenbaum": "Svetlana Nisenbaum was born Feb 28, 1931 in Ukraine and died Dec 27, 2014 in San Francisco, aged 83. She was buried at Home of Peace Cemetery, Colma, on Dec 30, 2014. She was a mechanical engineer in electronics, with 55 years in the profession, and had been in the US 21 years. Parents: Alexander Savelev, born in Russia, and Fekla, born in Ukraine. The patronymic Alexandrovna comes from Alec and is not on the certificate. Alec's oral form Savelyeva is an alternate only. Source: death certificate. Confidence: confirmed.",
+    "tadeusz_sliwinski": "Tadeusz Śliwiński was named by Alec as Edyta's paternal grandfather, husband of Janina Śliwińska and father of Leszek. No dates or records tied to him were found. The surname Śliwiński is very common in Poland, so name matches alone do not identify him. Source: Alec, oral, Dec 23 2026. Confidence: confirmed as a name and relationship; other details unknown.",
+    "janina_sliwinska": "Janina Śliwińska was named by Alec as Edyta's paternal grandmother and wife of Tadeusz Śliwiński. Her maiden name was not given. No dates or records tied to her were found. Source: Alec, oral, Dec 23 2026. Confidence: confirmed as a name and relationship; other details unknown.",
+    "jozef_gulik": "Józef Gulik was named by Alec as Edyta's maternal grandfather, husband of Janina Gulik née Godlewska. No dates were given by the family. A Zuzela parish cemetery list, grave D78, records a Józef Gulik who died 31 Aug 1999 aged 79, buried with a Janina Gulik who died 21 Dec 2009 aged 89. The same grave also lists a Józef Gulik and a Stanisława Gulik with no dates. The names and shared grave fit, but no record yet ties that grave to this family. Confidence: relationship confirmed; grave match likely, unconfirmed.",
+    "janina_gulik": "Janina Gulik, née Godlewska, was named by Alec as Edyta's maternal grandmother and wife of Józef Gulik. No dates were given by the family. Grave D78 in the Zuzela parish cemetery lists a Janina Gulik who died 21 Dec 2009 aged 89, with Józef Gulik. The list does not give a maiden name, so it does not show that this Janina was born Godlewska. The cemetery also lists many other Godlewski and Godlewska burials. Confidence: relationship confirmed; grave match likely, unconfirmed.",
+}
+
+
 def living_person(src: dict) -> dict:
     pid = src["id"]
+    name = src["name"]
+    if pid == "krystyna_sliwinska":
+        name = "Krystyna Śliwińska (née Gulik)"
     out = {
         "id": pid,
-        "name": src["name"],
+        "name": name,
         "generation": src.get("generation"),
         "branch": src.get("branch"),
         "living": True,
@@ -275,8 +287,11 @@ def deceased_person(src: dict) -> dict:
     if src.get("note"):
         out["note"] = scrub_text(src["note"])
     for fact in src.get("facts") or []:
+        fact_text = scrub_text(fact["fact"]).replace("Luciena's patronymic", "Lyusiena's patronymic")
+        fact_text = fact_text.replace(" (she was born about 1954)", "")
+        fact_text = fact_text.replace("she was born about 1954", "the family relationship")
         cleaned = {
-            "fact": scrub_text(fact["fact"]).replace("Luciena's patronymic", "Lyusiena's patronymic"),
+            "fact": fact_text,
             "source": scrub_text(fact.get("source") or ""),
             "confidence": fact.get("confidence") or "",
         }
@@ -284,6 +299,7 @@ def deceased_person(src: dict) -> dict:
         if cleaned["fact"].lower().startswith("informant"):
             continue
         out["facts"].append(cleaned)
+    out["biography"] = BIOGRAPHIES.get(src["id"], "")
     return out
 
 
@@ -511,6 +527,13 @@ def build_places() -> list[dict]:
                 "valentina_mazo",
             ],
         },
+        {
+            "id": "zuzela",
+            "name": "Zuzela",
+            "also": "Village in gmina Nur, powiat ostrowski, Masovian voivodeship, Poland",
+            "summary": "Zuzela is a small village on the Pukawka stream, a tributary of the Bug. The parish cemetery list, grave D78, records a Józef Gulik who died 31 Aug 1999 aged 79 and a Janina Gulik who died 21 Dec 2009 aged 89. Matching that grave to Józef Gulik and Janina Gulik née Godlewska is likely, unconfirmed: the names match and they share a grave, but the list gives no maiden name and no family record yet confirms the identification.",
+            "people": ["jozef_gulik", "janina_gulik"],
+        },
     ]
 
 
@@ -557,6 +580,8 @@ def sanitize_open_questions(questions: list[str]) -> list[str]:
     )
     for q in questions:
         if any(n.lower() in q.lower() for n in skip_needles):
+            continue
+        if "journal" in q.lower() or "grandma's village" in q.lower():
             continue
         rewritten.append(q)
     rewritten.extend(
@@ -663,16 +688,26 @@ def main() -> None:
     src = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     people = []
     for person in src["people"]:
+        if person["id"] in OMIT_IDS:
+            continue
         if person["id"] in LIVING_IDS:
             people.append(living_person(person))
         else:
             people.append(deceased_person(person))
 
+    kept = {p["id"] for p in people}
+    relationships = [
+        rel for rel in src["relationships"]
+        if rel["from"] in kept and rel["to"] in kept
+    ]
+
     findings = []
     for row in src.get("research_findings") or []:
+        finding = scrub_text(row["finding"])
+        finding = finding.replace(" Zuzela is Krystyna's home village (Alec).", "")
         findings.append(
             {
-                "finding": scrub_text(row["finding"]),
+                "finding": finding,
                 "source": scrub_text(row["source"]),
                 "confidence": row.get("confidence") or "",
             }
@@ -697,7 +732,19 @@ def main() -> None:
         "naming_rule": src.get("naming_rule"),
         "privacy": "This is a public site. Living people are shown by name and relationship only. Birth dates, health information, street addresses, phone numbers, and emails for living people are omitted. Death-certificate images and informant street addresses are not published.",
         "people": people,
-        "relationships": src["relationships"],
+        "relationships": relationships,
+        "case_file": {
+            "title": "Leizer Mazo case file",
+            "summary": "Leizer Shmuyilovich Mazo's repression file is KGB RB 14980-s. It is a group case. The same number also covers Izrail Yankelevich Zeltser, born 1898 in Novo-Borisov, a locksmith. Zeltser was arrested Aug 16, 1937, sentenced Jan 8, 1938 by a troika on the same charge, shot in Minsk on Feb 3, 1938, and his case was reviewed Oct 31, 1959.",
+            "date_conflict": "Rosenbloom gives born 1893 and shot Dec 27, 1937. Open List gives born 1894, sentenced Jan 8, 1938, and shot Feb 3, 1938. Zeltser's matching sentence, shooting, and review dates support the Open List dates, but they do not prove them. Only the case file can settle the conflict.",
+            "unknown": "No public source names Leizer's wife, other children, home address, or burial place. Kurapaty is a possible burial area for people shot in Minsk in those years, but no source places Leizer there.",
+            "request": "A foreign citizen who does not live in Belarus applies to the Central Archive of the KGB of Belarus through the Belarusian diplomatic mission in the country where the applicant lives. For an applicant in the United States, that is the Embassy of Belarus in Washington. The official 2019 wording says a written application needs the applicant's name and address, the request or a notarized translation into Russian or Belarusian, a signature, and notarized copies of identity documents and of documents proving kinship. Information on rehabilitated people repressed in the 1920s–1950s from districts now in Minsk oblast is listed as free; copying may still cost money. Kinship for a grandson or great-grandson would rest on birth records naming Mikhail and Leizer. Nothing has been requested.",
+            "sources": [
+                "Open List, Мазо Лейзер Шмуйлович (1894) and Зельцер Израиль Янкелевич (1898)",
+                "Alexander Rosenbloom, Мученики ГУЛАГа and Память на крови",
+                "KGB RB Central Archive, Порядок обращения в архив, 2019 Wayback snapshot",
+            ],
+        },
         "timeline": build_timeline(),
         "places": build_places(),
         "open_questions": sanitize_open_questions(src.get("open_questions") or []),
@@ -708,8 +755,8 @@ def main() -> None:
         "dna": sanitize_dna(src["dna_23andme"]),
         "gedcom": "tree.ged",
         "summary": {
-            "lead": "A family history of Alec Mazo's paternal Mazo, Povolotsky and Golubov lines and maternal Nisenbaum, Katsnelson and Savelev lines. Edyta's Polish Śliwiński side is a placeholder for later research.",
-            "depth": "The paternal grandmother's line reaches five generations, to Alexander Golubov and Berta Golubenko. The maternal line reaches four generations, to the parents of Yakov and Svetlana Nisenbaum. On the direct Mazo surname line, the deepest documented point is Leizer Shmuyilovich Mazo of Borisov. His father Shmuylo (Shmuil) is inferred from Leizer's patronymic.",
+            "lead": "A family history of Alec Mazo's paternal Mazo, Povolotsky and Golubov lines and maternal Nisenbaum, Katsnelson and Savelev lines, with Edyta's Polish Śliwiński and Gulik side.",
+            "depth": "The paternal grandmother's line reaches five generations, to Alexander Golubov and Berta Golubenko. The maternal line reaches four generations, to the parents of Yakov and Svetlana Nisenbaum. On the direct Mazo surname line, the deepest documented point is Leizer Shmuyilovich Mazo of Borisov. His father Shmuylo (Shmuil) is inferred from Leizer's patronymic. Edyta's side now includes her parents and four grandparents.",
             "certificates": "A Nov 2020 email from Anatoly to Alec with five death certificates named parents, birth countries and dates. They give republics (Belarus, Ukraine, Russia) but not towns. Certificate images are not published here.",
             "patronymics": "A Russian patronymic is formed from the father's given name: a son of Lazar (Leizer) is Lazarevich, a daughter of Yefim is Efimovna, and a daughter of Alexander is Alexandrovna. Patronymics confirm fathers already named on the certificates and brought Leizer into the tree.",
         },

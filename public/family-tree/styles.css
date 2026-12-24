@@ -205,8 +205,10 @@ th { color: var(--muted); font-weight: 600; }
   padding: 12px;
   border: 1px dashed var(--line);
   border-radius: 12px;
-  color: var(--muted);
+  color: var(--ink);
 }
+.bio-slot h3 { margin-top: 0; }
+.photo-slot { color: var(--muted); }
 .site-footer { padding: 28px 0 40px; color: var(--muted); }
 code { font-size: 0.9em; }
 @media (max-width: 720px) {
