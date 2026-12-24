@@ -753,6 +753,7 @@ def main() -> None:
         "borisov_mazo_cluster": src.get("borisov_mazo_cluster"),
         "where_to_look_next": next_steps,
         "dna": sanitize_dna(src["dna_23andme"]),
+        "jewishgen_leads": json.loads((OUT_DIR / "data.json").read_text(encoding="utf-8")).get("jewishgen_leads") if (OUT_DIR / "data.json").exists() else None,
         "gedcom": "tree.ged",
         "summary": {
             "lead": "A family history of Alec Mazo's paternal Mazo, Povolotsky and Golubov lines and maternal Nisenbaum, Katsnelson and Savelev lines, with Edyta's Polish Śliwiński and Gulik side.",

@@ -386,6 +386,23 @@ function renderDna() {
   `;
 }
 
+function renderLeadGroups(leads) {
+  if (!leads) return "";
+  return `<h3 id="jewishgen-leads">${esc(leads.title)}</h3>
+    <p class="muted">${esc(leads.note)}</p>
+    ${leads.groups.map((group) => `<article class="source-item">
+      <b>${esc(group.heading)}</b>
+      <ul>${group.items.map((item) => `<li>${esc(item)}</li>`).join("")}</ul>
+      <p class="meta">${esc(leads.source)} · unproven lead</p>
+    </article>`).join("")}`;
+}
+
+function leadsFor(id) {
+  const leads = state.data.jewishgen_leads;
+  if (!leads) return [];
+  return leads.groups.filter((group) => (group.people || []).includes(id));
+}
+
 function renderResearch() {
   const cluster = state.data.borisov_mazo_cluster;
   const file = state.data.case_file;
@@ -399,6 +416,7 @@ function renderResearch() {
         ${state.data.research_findings.map((f) => `<tr><td>${esc(f.finding)}</td><td>${esc(f.source)}</td><td>${esc(f.confidence)}</td></tr>`).join("")}
       </tbody>
     </table></div>
+    ${renderLeadGroups(state.data.jewishgen_leads)}
     <h3>Other Mazos of Borisov</h3>
     <p class="muted">${esc(cluster.note)}</p>
     ${cluster.people.map((p) => `<article class="source-item"><b>${esc(p.name)}</b><p>${esc(p.detail)}</p><p class="meta">${esc(p.source)} · ${esc(p.confidence)}</p></article>`).join("")}
@@ -444,6 +462,7 @@ function openPerson(id) {
         <p>${esc(f.fact)}</p>
         <p class="meta">Source: ${esc(f.source)}</p>
       </article>`).join("")}</div>
+    ${leadsFor(id).length ? `<h3>Research leads</h3><p class="muted">Unproven leads, not established relatives.</p>${leadsFor(id).map((group) => `<article class="fact"><div class="confidence">unproven lead</div><p><b>${esc(group.heading)}</b></p><ul>${group.items.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></article>`).join("")}` : ""}
     <div class="bio-slot">${person.biography ? `<h3>Biography</h3><p>${esc(person.biography)}</p>` : (person.living ? "Living — name and relationships only." : "Longer biography: to be added.")}</div>
     <div class="photo-slot">${photos.length ? photos.map((src) => `<img src="${esc(src)}" alt="">`).join("") : "Photographs: to be added."}</div>
   `;

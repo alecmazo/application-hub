@@ -1726,5 +1726,69 @@
     "depth": "The paternal grandmother's line reaches five generations, to Alexander Golubov and Berta Golubenko. The maternal line reaches four generations, to the parents of Yakov and Svetlana Nisenbaum. On the direct Mazo surname line, the deepest documented point is Leizer Shmuyilovich Mazo of Borisov. His father Shmuylo (Shmuil) is inferred from Leizer's patronymic. Edyta's side now includes her parents and four grandparents.",
     "certificates": "A Nov 2020 email from Anatoly to Alec with five death certificates named parents, birth countries and dates. They give republics (Belarus, Ukraine, Russia) but not towns. Certificate images are not published here.",
     "patronymics": "A Russian patronymic is formed from the father's given name: a son of Lazar (Leizer) is Lazarevich, a daughter of Yefim is Efimovna, and a daughter of Alexander is Alexandrovna. Patronymics confirm fathers already named on the certificates and brought Leizer into the tree."
+  },
+  "jewishgen_leads": {
+    "title": "Research leads (JewishGen, Dec 24 2026)",
+    "note": "These are unproven leads from a JewishGen search on Dec 24, 2026. None of them is an established relative of this family. No Leizer Mazo born 1893–1894 was found, and no Yakov Nisenbaum born 1929 or Boris Nisenbaum was found by those names.",
+    "source": "JewishGen Belarus databases, searched Dec 24 2026",
+    "groups": [
+      {
+        "heading": "Borisov Mazo leads",
+        "people": [
+          "lazar_mazo",
+          "shmuil_mazo"
+        ],
+        "items": [
+          "Birth, Bobruysk, 14 Dec 1888: Genia Mazo, daughter of Gdalia son of Shmuilo, 'from Borisov', and Haia daughter of Abram. This is the only Shmuil link found. It does not show that this Shmuilo was Leizer's father.",
+          "Birth, Minsk, 13 Jun 1906: Sheyna Mazo, daughter of Ayzik son of Gdalya, a petty bourgeois of Borisov, and Leya daughter of Aron-Berka.",
+          "Marriage, Minsk, 30 Oct 1921: Bentsian son of David Maze, Borisov, 24, and Blyuma Lungen.",
+          "Marriage, Gomel, 29 Nov 1911: Mordukh son of Srol Mazo, Borisov petty bourgeois, 32, and Leya Goldman, 22. A Borisov Mazo was already marrying in Gomel by 1911. That does not place this family in Gomel then.",
+          "Marriage, Mogilev, 20 Sep 1895: Abram son of Yankel Mazo, Borisov, 26, reserve corporal, and Dysia Krichev, 23.",
+          "Marriage, Mogilev, 5 Aug 1905: Afroim son of Shimon Mazo, Borisov, 32, and Pesia, daughter of Itska Esel.",
+          "Marriage, Mogilev, 19 Sep 1914: Elia son of Shimon Mazo, Borisov, 35, divorced, and Malka Keilin.",
+          "Marriage, Gorki, 13 Sep 1913: Gilya son of David Mazo, Borisov, 32, and Mera Levitin.",
+          "Marriage, Orsha, 2 Sep 1914: Shmeer son of Shai Mazo, 34, widower, and Gita Mazo daughter of Abram, 20, of Velyatichi volost, Borisov district.",
+          "Marriage, Bobruysk, 1909: bride Rakhil daughter of Leyzer Mazo, 24. The groom was from Moscow. This is not shown to be Alec's great-grandfather.",
+          "Death, Minsk, 20 Jul 1889: Zalman son of Leiba Mazo, Borisov resident, aged 56.",
+          "Minsk births from 1882 to 1917 with fathers from Smolevichi, Borisov uyezd, are likely a separate branch."
+        ]
+      },
+      {
+        "heading": "Mazo graves in the Borisov (Barysaw) Jewish cemetery",
+        "people": [
+          "lazar_mazo",
+          "mikhail_mazo"
+        ],
+        "items": [
+          "JewishGen burial records list Mazo graves in the Borisov (Barysaw) Jewish cemetery: Rabbi Dovid Mazoh; Fajtel Rafailovich, 1904–1982; Hava Vulfovna, 1905–1970; Ljubov Markovna, 1916–1983; Marija Solomonovna, 1896–1986; Meer Zalmanovich, 1910–1993; Samuil Evseevich, 1883–1951. None is linked to Leizer or Mikhail."
+        ]
+      },
+      {
+        "heading": "Borisov Mazo partisans",
+        "people": [
+          "mikhail_mazo",
+          "lazar_mazo"
+        ],
+        "items": [
+          "Holocaust records list Bella Issacovna Mazo, born 1905, Borisov, in partisan brigade 106, and Meer Sholomovich Mazo, born 1910, Smolevichi, also in brigade 106. These are leads only, not established relatives."
+        ]
+      },
+      {
+        "heading": "Nisenbaum and Katsnelson leads",
+        "people": [
+          "yakov_nisenbaum",
+          "boris_nisenbaum",
+          "faina_katsnelson"
+        ],
+        "items": [
+          "Marriage, Bobruysk, 24 Dec 1908: Yankel Yosel Katsnelson, 28, son of Leyvik, and Basya Nisenbaum, 24, daughter of Abram. This is a Nisenbaum–Katsnelson marriage in Bobruysk. It is not shown to be Yakov's parents.",
+          "Birth, Bobruysk, 12 May 1901: Ber Leyba Nisenbaum, son of Yankel son of Iosel, a farmer registered in Shchedrin, and Khiena. This is a possible lead for a Boris born about 1901, but the record does not say Boris, and the link is unproven.",
+          "Birth, Gomel, 23 Jan 1916: Khaim Nisenbaum, son of Shmuil Vulf son of Gershko, petty bourgeois of Lomazy, and Estra.",
+          "Marriage witness, Bobruysk, 8 Oct 1918: Yosel Nisenbaum, at the marriage of Rubin and Minya Katsnelson of Lyubonichi.",
+          "Death, Brest, 19 Nov 1897: Yankel Borukh Nisinbaum of Lomazy, aged 32.",
+          "Katsnelson marriages read in this search were almost all from the Bobruysk area, including Lyubonichi, Shchedrin, and Parichi. No Faina or Fania was found."
+        ]
+      }
+    ]
   }
 }
