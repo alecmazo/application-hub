@@ -1,0 +1,1606 @@
+{
+  "title": "Mazo family history",
+  "compiled": "2026-12-23",
+  "updated": "2026-12-23",
+  "subject": "Alec Mazo",
+  "naming_rule": "Document spellings are the main form; Alec's oral spellings (which he said were guesses) are alternates. Patronymics Alexandrovna, Efimovna and Borisovich come from Alec and are not on the death certificates, so they are kept as alternates.",
+  "privacy": "This is a public site. Living people are shown by name and relationship only. Birth dates, health information, street addresses, phone numbers, and emails for living people are omitted. Death-certificate images and informant street addresses are not published.",
+  "people": [
+    {
+      "id": "alexander_golubov",
+      "name": "Alexander Golubov",
+      "generation": "Great-great-grandfather",
+      "branch": "Paternal grandmother's line",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Father of Lyusiena Povolotskaya; born in Ukraine",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Lyusiena's patronymic Alexandrovna confirms he was her father",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth_place": "Ukraine"
+    },
+    {
+      "id": "berta_golubenko",
+      "name": "Berta Golubenko",
+      "generation": "Great-great-grandmother",
+      "branch": "Paternal grandmother's line",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Mother of Lyusiena Povolotskaya; born in Ukraine",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth_place": "Ukraine"
+    },
+    {
+      "id": "yefim_povolovsky",
+      "name": "Yefim Povolotsky",
+      "generation": "Great-grandfather",
+      "branch": "Paternal grandmother's line",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Father of Valentina Mazo and Inna Povolotskaya; born in Ukraine",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Named as father YEFIM POVOLOTSKY on the death certificates of Valentina Mazo and Inna Povolotskaya; husband of Lyusiena",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth_place": "Ukraine",
+      "alternate_spellings": [
+        "Pavolotsky / Pavolotskiy (Alec's oral spelling, a guess)"
+      ]
+    },
+    {
+      "id": "lyusiena_povolotskaya",
+      "name": "Lyusiena Povolotskaya (née Golubova)",
+      "generation": "Great-grandmother",
+      "branch": "Paternal grandmother's line",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Born Feb 17, 1904, Ukraine; died Sep 9, 2001, San Francisco, aged 97; widowed; buried Home of Peace Cemetery, Colma",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Mother of Valentina Mazo (and of Inna, the informant on her certificate)",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Parents: Alexander Golubov and Berta Golubenko",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Her own death certificate reads Lyusiena Povolotskaya; parents Alexander Golubov and Berta Golubenko",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Full name with patronymic Lyusiena Alexandrovna, née Golubova; Alexandrovna confirms her father Alexander",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth": "1904-02-17",
+      "death": "2001-09-09",
+      "birth_place": "Ukraine",
+      "alternate_spellings": [
+        "Mother's maiden name written GOLUBOV on Valentina's certificate and GOLUBOVA on Inna's certificate",
+        "Luciena Alexandrovna Pavolotskaya, Golubova (Alec's oral spelling, a guess)",
+        "Lyusiena Alexandrovna (patronymic from Alec, not on the certificate)"
+      ]
+    },
+    {
+      "id": "boris_nisenbaum",
+      "name": "Boris Nisenbaum",
+      "generation": "Great-grandfather",
+      "branch": "Maternal line (Nisenbaum)",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Father of Yakov B. Nisenbaum; born in Belarus. Yakov's middle initial B. fits the patronymic Borisovich",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Yakov's patronymic Borisovich confirms he was Yakov's father",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth_place": "Belarus"
+    },
+    {
+      "id": "faina_katsnelson",
+      "name": "Faina Katsnelson",
+      "generation": "Great-grandmother",
+      "branch": "Maternal line (Nisenbaum)",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Mother of Yakov B. Nisenbaum; born in Belarus",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth_place": "Belarus"
+    },
+    {
+      "id": "alexander_savelev",
+      "name": "Alexander Savelev",
+      "generation": "Great-grandfather",
+      "branch": "Maternal line (Nisenbaum)",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Father of Svetlana Nisenbaum; born in Russia",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth_place": "Russia",
+      "alternate_spellings": [
+        "Savelyev (Alec's oral spelling, a guess)"
+      ]
+    },
+    {
+      "id": "fekla",
+      "name": "Fekla (surname unknown)",
+      "generation": "Great-grandmother",
+      "branch": "Maternal line (Nisenbaum)",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Mother of Svetlana Nisenbaum; born in Ukraine; maiden name recorded as unknown",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth_place": "Ukraine"
+    },
+    {
+      "id": "mikhail_mazo",
+      "name": "Mikhail Lazarevich (Michael) Mazo",
+      "generation": "Grandfather",
+      "branch": "Paternal line (Mazo)",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Born 1920 in Borisov (Barysaw), Belarus; Soviet Army medical-service major (майор медслужбы). Alec confirmed this is his paternal grandfather.",
+          "source": "Alec, Dec 23 2026; Alexander Rosenbloom, 'Врачи-фронтовики из города Борисова' (rosenbloom.info/doctors/doctors.html) and 'Мазо из города Борисова' (rosenbloom.info/mazo/mazo.html)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Full name Mikhail Lazarevich Mazo (document form Лазаревич). The patronymic means his father was named Leizer/Lazar.",
+          "source": "Alexander Rosenbloom, 'Врачи-фронтовики из города Борисова' (rosenbloom.info/doctors/doctors.html) and 'Мазо из города Борисова' (rosenbloom.info/mazo/mazo.html); Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Listed among WWII front-line doctors born in Borisov, and among decorated Borisov natives who returned from the front",
+          "source": "Alexander Rosenbloom, 'Врачи-фронтовики из города Борисова' (rosenbloom.info/doctors/doctors.html) and 'Мазо из города Борисова' (rosenbloom.info/mazo/mazo.html)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Son of Leizer (Lazar) Shmuyilovich Mazo of Borisov",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Paternal grandfather; died in the USSR in 1988 or earlier",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed (year is Alec's recollection)"
+        },
+        {
+          "fact": "Physician in the Soviet Army; the family moved between cities with his army postings, together with his wife Valentina, also a physician",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Michael was named for Alec's paternal grandfather",
+          "source": "Alec biography draft (Alec biography draft, from Alec's journals and his Oct 2026 answers)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Mother's name (Leizer's wife) unknown",
+          "source": "not found",
+          "confidence": "unknown"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth": "1920",
+      "death": "1988 or earlier",
+      "birth_place": "Borisov (Barysaw), Belarus",
+      "occupation": "Physician; Soviet Army medical-service major",
+      "alternate_spellings": [
+        "Mikhail Lazorevich Mazo (Alec's oral spelling, a guess)"
+      ],
+      "father": "lazar_mazo"
+    },
+    {
+      "id": "valentina_mazo",
+      "name": "Valentina Mazo (née Povolotskaya)",
+      "generation": "Grandmother",
+      "branch": "Paternal line (Mazo)",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Paternal grandmother; immigrated to the US after the family did",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Born Mar 2, 1924, Ukraine; died Jul 30, 2019, San Francisco, aged 95; widowed; physician (doctorate); lived in San Francisco 27 years; buried Home of Peace Cemetery, Colma Aug 2, 2019",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Parents: Yefim Povolotsky and Lyusiena Golubov",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "The Mar 2, 2019 journal entry 'my grandmother's 95th birthday' matches her birth date",
+          "source": "Alec biography draft (Alec biography draft, from Alec's journals and his Oct 2026 answers)",
+          "confidence": "likely"
+        },
+        {
+          "fact": "Moved between cities with her husband Mikhail's Soviet Army postings; she was also a physician",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Full name with patronymic Valentina Efimovna; née Povolotskaya (maiden surname from her father's and sister's certificate surname; her own certificate lists no maiden name). Efimovna confirms her father Yefim.",
+          "source": "Alec, Dec 23 2026; Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth": "1924-03-02",
+      "death": "2019-07-30",
+      "birth_place": "Ukraine",
+      "alternate_spellings": [
+        "Valentina Efimovna Pavolotskaya (Alec's oral spelling, a guess)",
+        "Valentina Efimovna (patronymic from Alec, not on the certificate)"
+      ]
+    },
+    {
+      "id": "inna_povolotskaya",
+      "name": "Inna Povolotskaya",
+      "generation": "Great-aunt",
+      "branch": "Paternal grandmother's line",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Born Sep 12, 1933, Ukraine; died May 30, 2015, San Francisco, aged 81; design engineer; divorced",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Parents Yefim Povolotsky and Lyusiena Golubova, so Valentina's sister",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth": "1933-09-12",
+      "death": "2015-05-30",
+      "birth_place": "Ukraine"
+    },
+    {
+      "id": "yakov_nisenbaum",
+      "name": "Yakov B. Nisenbaum",
+      "generation": "Grandfather",
+      "branch": "Maternal line (Nisenbaum)",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Maternal grandfather, father of Natalia Yakovlevna",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Born Feb 6, 1929 (certificate; one biography note says Feb 8), Belarus; died Dec 1, 2018, San Francisco, aged 89; engineer, transportation; buried Home of Peace Cemetery, Colma Dec 4, 2018",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Parents: Boris Nisenbaum and Faina Katsnelson, both born in Belarus",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "'Granpa died on Saturday and burial is on Tuesday, Dec 4th' (journal, Dec 3, 2018)",
+          "source": "Alec biography draft (Alec biography draft, from Alec's journals and his Oct 2026 answers)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Full name Yakov Borisovich Nisenbaum. The patronymic Borisovich confirms his father Boris Nisenbaum.",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Certificate reads YAKOV B. NISENBAUM; patronymic Borisovich confirms his father Boris",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail); Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth": "1929-02-06",
+      "death": "2018-12-01",
+      "birth_place": "Belarus",
+      "alternate_spellings": [
+        "Yakov Borisovich Nisenbaum (patronymic from Alec; certificate gives only middle initial B.)"
+      ]
+    },
+    {
+      "id": "svetlana_nisenbaum",
+      "name": "Svetlana Nisenbaum",
+      "generation": "Grandmother",
+      "branch": "Maternal line (Nisenbaum)",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Maternal grandmother, wife of Yakov",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Born Feb 28, 1931, Ukraine; died Dec 27, 2014, San Francisco, aged 83; mechanical engineer; buried Home of Peace Cemetery, Colma Dec 30, 2014",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Parents: Alexander Savelev (Russia) and Fekla (Ukraine)",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Full name with patronymic Svetlana Alexandrovna; Alexandrovna confirms her father Alexander Savelev",
+          "source": "Alec, Dec 23 2026; Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth": "1931-02-28",
+      "death": "2014-12-27",
+      "birth_place": "Ukraine",
+      "alternate_spellings": [
+        "Maiden name: father recorded as Alexander SAVELEV on her certificate, so Savelev(a); Savelyeva (Alec's oral spelling, a guess)",
+        "Svetlana Alexandrovna (patronymic from Alec, not on the certificate)"
+      ]
+    },
+    {
+      "id": "lyubov_stelmach",
+      "name": "Lyubov I. Stelmach",
+      "generation": "Grandfather's later spouse",
+      "branch": "Maternal line (Nisenbaum)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Named as Yakov B. Nisenbaum's later spouse on his 2018 death certificate. Not a blood relative of Alec as far as the records show.",
+          "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "note": "Not a blood relative of Alec as far as the records show"
+    },
+    {
+      "id": "anatoly_mazo",
+      "name": "Anatoly Mikhailovich Mazo",
+      "generation": "Father",
+      "branch": "Paternal line (Mazo)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Father of Alec Mazo and Eugene (Yevgeny) Mazo. Son of Mikhail Lazarevich Mazo and Valentina Mazo. Spouse of Natalia Yakovlevna Mazo.",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "natalia_mazo",
+      "name": "Natalia Yakovlevna Mazo (née Nisenbaum)",
+      "generation": "Mother",
+      "branch": "Maternal line (Nisenbaum)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Mother of Alec Mazo and Eugene (Yevgeny) Mazo. Daughter of Yakov B. Nisenbaum and Svetlana Nisenbaum. Spouse of Anatoly Mikhailovich Mazo. Sister of Valeriy Nisenbaum.",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "eugene_uncle",
+      "name": "Eugene (Yevgeny) Mazo, uncle",
+      "generation": "Uncle",
+      "branch": "Paternal line (Mazo)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Brother of Anatoly Mikhailovich Mazo. Son of Mikhail Lazarevich Mazo and Valentina Mazo.",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "leszek_sliwinski",
+      "name": "Leszek Śliwiński",
+      "generation": "Edyta's father",
+      "branch": "Edyta's Polish side (Śliwiński)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Likely father of Edyta Agata Mazo (née Śliwińska). Likely spouse of Krystyna Śliwińska.",
+          "source": "LOT booking forwarded by Edyta, Jun 10 2017 (Gmail)",
+          "confidence": "likely"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "krystyna_sliwinska",
+      "name": "Krystyna Śliwińska",
+      "generation": "Edyta's mother",
+      "branch": "Edyta's Polish side (Śliwiński)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Likely mother of Edyta Agata Mazo (née Śliwińska). Likely spouse of Leszek Śliwiński.",
+          "source": "LOT booking forwarded by Edyta, Jun 10 2017 (Gmail)",
+          "confidence": "likely"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "edyta_grandma",
+      "name": "Edyta's grandmother (name unknown)",
+      "generation": "Edyta's grandmother",
+      "branch": "Edyta's Polish side (Śliwiński)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Edyta's grandmother. Name and which side of the family she belongs to are unknown.",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx'",
+          "confidence": "confirmed that she existed; name and side unknown"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "renata_pas",
+      "name": "Renata (née Śliwińska), married name Pas",
+      "generation": "Edyta's sister",
+      "branch": "Edyta's Polish side (Śliwiński)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Edyta's sister, married name Pas. Referred to as 'ciocia Renatka' among Michael's aunts in Poland.",
+          "source": "Edyta's journal; LOT booking forwarded by Edyta, Jun 10 2017",
+          "confidence": "likely"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "magda",
+      "name": "Magda / Madzia (surname unknown, possibly Wojewódzka)",
+      "generation": "Edyta's sibling",
+      "branch": "Edyta's Polish side (Śliwiński)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Likely a sibling of Edyta. Surname unknown.",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx'",
+          "confidence": "likely a sister"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "sibling3",
+      "name": "Edyta's third sibling (name unknown)",
+      "generation": "Edyta's sibling",
+      "branch": "Edyta's Polish side (Śliwiński)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Edyta has three siblings. This sibling's name is unknown.",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx'",
+          "confidence": "confirmed that a third sibling exists; name unknown"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "cousins_pl",
+      "name": "Jula and Zosia (cousins in Poland)",
+      "generation": "Edyta's nieces or cousins",
+      "branch": "Edyta's Polish side (Śliwiński)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Jula and Zosia, named with Polish cousins and aunts. Parents unknown.",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx'",
+          "confidence": "likely cousins; parents unknown"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "alec_mazo",
+      "name": "Alec Mazo",
+      "generation": "Self",
+      "branch": "Alec",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Subject of this family history. Son of Anatoly Mikhailovich Mazo and Natalia Yakovlevna Mazo (née Nisenbaum). Brother of Eugene (Yevgeny, 'Genya') Mazo. Spouse of Edyta Agata Mazo (née Śliwińska). Parent of Michael Alexander Mazo and Leia Renata Mazo.",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "eugene_brother",
+      "name": "Eugene (Yevgeny, 'Genya') Mazo, brother",
+      "generation": "Brother",
+      "branch": "Alec",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Younger brother of Alec Mazo. Son of Anatoly Mikhailovich Mazo and Natalia Yakovlevna Mazo. Spouse of Sabina. Parent of Ariana Mazo and Aiden Mazo.",
+          "source": "Alec biography draft; Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "sabina",
+      "name": "Sabina (married Mazo)",
+      "generation": "Sister-in-law",
+      "branch": "Alec",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Spouse of Eugene (Yevgeny, 'Genya') Mazo. Parent of Ariana Mazo and Aiden Mazo.",
+          "source": "Alec biography draft",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "edyta",
+      "name": "Edyta Agata Mazo (née Śliwińska)",
+      "generation": "Wife",
+      "branch": "Edyta's Polish side (Śliwiński)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Spouse of Alec Mazo. Parent of Michael Alexander Mazo and Leia Renata Mazo. Likely daughter of Leszek Śliwiński and Krystyna Śliwińska. Sister of Renata (née Śliwińska), married name Pas.",
+          "source": "Alec biography draft; Edyta's journal; LOT booking forwarded by Edyta, Jun 10 2017",
+          "confidence": "confirmed for Alec's household; parents and sister likely"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "michael",
+      "name": "Michael Alexander Mazo",
+      "generation": "Son",
+      "branch": "Alec",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Son of Alec Mazo and Edyta Agata Mazo. Named for Alec's paternal grandfather, Mikhail Lazarevich (Michael) Mazo.",
+          "source": "Alec biography draft",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "leia",
+      "name": "Leia Renata Mazo",
+      "generation": "Daughter",
+      "branch": "Alec",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Daughter of Alec Mazo and Edyta Agata Mazo. Middle name Renata; possibly after Edyta's sister Renata.",
+          "source": "Alec biography draft; Leia's birth certificate (namesake note only)",
+          "confidence": "confirmed parentage; namesake speculative"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "ariana",
+      "name": "Ariana Mazo",
+      "generation": "Niece",
+      "branch": "Alec",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Daughter of Eugene (Yevgeny) Mazo and Sabina. Cousin of Michael and Leia.",
+          "source": "Alec biography draft",
+          "confidence": "likely"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "aiden",
+      "name": "Aiden Mazo",
+      "generation": "Nephew",
+      "branch": "Alec",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Son of Eugene (Yevgeny) Mazo and Sabina.",
+          "source": "Alec biography draft",
+          "confidence": "likely"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "valeriy_nisenbaum",
+      "name": "Valeriy Nisenbaum",
+      "generation": "Uncle (maternal)",
+      "branch": "Maternal line (Nisenbaum)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Younger brother of Natalia Yakovlevna Mazo. Son of Yakov B. Nisenbaum and Svetlana Nisenbaum. Alec's maternal uncle.",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        }
+      ],
+      "biography": "",
+      "photos": []
+    },
+    {
+      "id": "lazar_mazo",
+      "name": "Leizer Shmuyilovich Mazo",
+      "generation": "Great-grandfather",
+      "branch": "Paternal line (Mazo)",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Mikhail's father; Alec confirmed: 'Mikhail's father was executed in 1937... His father was Leizer.'",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Born 1893 in Borisov; head of the supply department of the Borisov bread factory (начальник отдела снабжения Борисовского хлебозавода)",
+          "source": "Alexander Rosenbloom, 'Мученики ГУЛАГа' (rosenbloom.info/gulag/gulag.html) and 'Память на крови' (rosenbloom.info/pamiat/pamiat4.html, pamiat11a.html)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Accused of anti-Soviet activity and shot on Dec 27, 1937 by decision of a special troika ('особой тройки'); rehabilitated after Stalin's death",
+          "source": "Alexander Rosenbloom, 'Мученики ГУЛАГа' (rosenbloom.info/gulag/gulag.html) and 'Память на крови' (rosenbloom.info/pamiat/pamiat4.html, pamiat11a.html); Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Open List record: born 1894, birthplace and residence Novo-Borisov; Jewish; from white-collar employees (из служащих); primary education; head of supply, Borisov bread factory. Arrested Aug 15, 1937; charged as member of a counter-revolutionary group and anti-Soviet agitation; sentenced Jan 8, 1938 by a troika to death with confiscation of property; shot Feb 3, 1938 in Minsk; rehabilitated Oct 31, 1959 by the Presidium of the Minsk oblast court; case KGB RB 14980-s.",
+          "source": "Open List (ru.openlist.wiki), 'Мазо Лейзер Шмуйлович (1894)', Belarus data, case KGB RB 14980-s",
+          "confidence": "record confirmed as the same man by name, job and town; dates differ from Rosenbloom"
+        },
+        {
+          "fact": "The 1906 Borisov district voters' list has a 'Leizer Shmuyilovich Mazo' of Krucha, Mogilev province. Born about 1893, Leizer would have been about 13 in 1906, too young to be a voter, so that entry is probably a different, older man.",
+          "source": "JewishGen Belarus SIG, 1906 Borisov Uyezd Duma List",
+          "confidence": "speculative (likely not the same person)"
+        },
+        {
+          "fact": "His patronymic Shmuyilovich means his father was named Shmuil (Samuel)",
+          "source": "patronymic",
+          "confidence": "inferred from patronymic"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "birth": "1893 (Rosenbloom) / 1894 (Open List)",
+      "death": "1937-12-27 (Rosenbloom; confirmed by Alec) / shot 1938-02-03 in Minsk (Open List)",
+      "birth_place": "Borisov, Belarus (Open List: Novo-Borisov)",
+      "occupation": "Head of the supply department, Borisov bread factory",
+      "alternate_spellings": [
+        "Лейзер Шмуйлович Мазо (Cyrillic)",
+        "Leizer Shmuilovich Mazo (other transliteration)",
+        "Lazar (Russian form; Alec's oral form)",
+        "Open List gives birth year 1894"
+      ]
+    },
+    {
+      "id": "shmuil_mazo",
+      "name": "Shmuylo (Shmuil) Mazo",
+      "generation": "Great-great-grandfather",
+      "branch": "Paternal line (Mazo)",
+      "living": false,
+      "facts": [
+        {
+          "fact": "Father of Leizer Shmuyilovich Mazo, inferred from Leizer's patronymic Shmuyilovich. No record naming him found.",
+          "source": "patronymic",
+          "confidence": "inferred from patronymic"
+        },
+        {
+          "fact": "Not found on the transcribed part of the 1906 Borisov district voters' list; the only Mazo named Samuil there is Samuil Zalmanovich of Borisov, not identified as him.",
+          "source": "JewishGen Belarus SIG, 1906 Borisov Uyezd Duma List",
+          "confidence": "not found"
+        }
+      ],
+      "biography": "",
+      "photos": [],
+      "alternate_spellings": [
+        "Shmuil",
+        "Samuel"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": "alexander_golubov",
+      "to": "lyusiena_povolotskaya",
+      "type": "parent"
+    },
+    {
+      "from": "berta_golubenko",
+      "to": "lyusiena_povolotskaya",
+      "type": "parent"
+    },
+    {
+      "from": "yefim_povolovsky",
+      "to": "valentina_mazo",
+      "type": "parent"
+    },
+    {
+      "from": "lyusiena_povolotskaya",
+      "to": "valentina_mazo",
+      "type": "parent"
+    },
+    {
+      "from": "yefim_povolovsky",
+      "to": "inna_povolotskaya",
+      "type": "parent"
+    },
+    {
+      "from": "lyusiena_povolotskaya",
+      "to": "inna_povolotskaya",
+      "type": "parent"
+    },
+    {
+      "from": "mikhail_mazo",
+      "to": "anatoly_mazo",
+      "type": "parent"
+    },
+    {
+      "from": "valentina_mazo",
+      "to": "anatoly_mazo",
+      "type": "parent"
+    },
+    {
+      "from": "mikhail_mazo",
+      "to": "eugene_uncle",
+      "type": "parent"
+    },
+    {
+      "from": "valentina_mazo",
+      "to": "eugene_uncle",
+      "type": "parent"
+    },
+    {
+      "from": "boris_nisenbaum",
+      "to": "yakov_nisenbaum",
+      "type": "parent"
+    },
+    {
+      "from": "faina_katsnelson",
+      "to": "yakov_nisenbaum",
+      "type": "parent"
+    },
+    {
+      "from": "alexander_savelev",
+      "to": "svetlana_nisenbaum",
+      "type": "parent"
+    },
+    {
+      "from": "fekla",
+      "to": "svetlana_nisenbaum",
+      "type": "parent"
+    },
+    {
+      "from": "yakov_nisenbaum",
+      "to": "natalia_mazo",
+      "type": "parent"
+    },
+    {
+      "from": "svetlana_nisenbaum",
+      "to": "natalia_mazo",
+      "type": "parent"
+    },
+    {
+      "from": "anatoly_mazo",
+      "to": "alec_mazo",
+      "type": "parent"
+    },
+    {
+      "from": "natalia_mazo",
+      "to": "alec_mazo",
+      "type": "parent"
+    },
+    {
+      "from": "anatoly_mazo",
+      "to": "eugene_brother",
+      "type": "parent"
+    },
+    {
+      "from": "natalia_mazo",
+      "to": "eugene_brother",
+      "type": "parent"
+    },
+    {
+      "from": "eugene_brother",
+      "to": "ariana",
+      "type": "parent"
+    },
+    {
+      "from": "sabina",
+      "to": "ariana",
+      "type": "parent"
+    },
+    {
+      "from": "eugene_brother",
+      "to": "aiden",
+      "type": "parent"
+    },
+    {
+      "from": "sabina",
+      "to": "aiden",
+      "type": "parent"
+    },
+    {
+      "from": "alec_mazo",
+      "to": "michael",
+      "type": "parent"
+    },
+    {
+      "from": "edyta",
+      "to": "michael",
+      "type": "parent"
+    },
+    {
+      "from": "alec_mazo",
+      "to": "leia",
+      "type": "parent"
+    },
+    {
+      "from": "edyta",
+      "to": "leia",
+      "type": "parent"
+    },
+    {
+      "from": "leszek_sliwinski",
+      "to": "edyta",
+      "type": "parent (likely)"
+    },
+    {
+      "from": "krystyna_sliwinska",
+      "to": "edyta",
+      "type": "parent (likely)"
+    },
+    {
+      "from": "leszek_sliwinski",
+      "to": "renata_pas",
+      "type": "parent (likely)"
+    },
+    {
+      "from": "krystyna_sliwinska",
+      "to": "renata_pas",
+      "type": "parent (likely)"
+    },
+    {
+      "from": "leszek_sliwinski",
+      "to": "magda",
+      "type": "parent (speculative)"
+    },
+    {
+      "from": "krystyna_sliwinska",
+      "to": "magda",
+      "type": "parent (speculative)"
+    },
+    {
+      "from": "mikhail_mazo",
+      "to": "valentina_mazo",
+      "type": "spouse"
+    },
+    {
+      "from": "yakov_nisenbaum",
+      "to": "svetlana_nisenbaum",
+      "type": "spouse"
+    },
+    {
+      "from": "yakov_nisenbaum",
+      "to": "lyubov_stelmach",
+      "type": "later spouse"
+    },
+    {
+      "from": "anatoly_mazo",
+      "to": "natalia_mazo",
+      "type": "spouse"
+    },
+    {
+      "from": "alec_mazo",
+      "to": "edyta",
+      "type": "spouse"
+    },
+    {
+      "from": "eugene_brother",
+      "to": "sabina",
+      "type": "spouse"
+    },
+    {
+      "from": "yefim_povolovsky",
+      "to": "lyusiena_povolotskaya",
+      "type": "spouse (inferred)"
+    },
+    {
+      "from": "alexander_golubov",
+      "to": "berta_golubenko",
+      "type": "spouse (inferred)"
+    },
+    {
+      "from": "boris_nisenbaum",
+      "to": "faina_katsnelson",
+      "type": "spouse (inferred)"
+    },
+    {
+      "from": "alexander_savelev",
+      "to": "fekla",
+      "type": "spouse (inferred)"
+    },
+    {
+      "from": "leszek_sliwinski",
+      "to": "krystyna_sliwinska",
+      "type": "spouse (likely)"
+    },
+    {
+      "from": "yakov_nisenbaum",
+      "to": "valeriy_nisenbaum",
+      "type": "parent"
+    },
+    {
+      "from": "svetlana_nisenbaum",
+      "to": "valeriy_nisenbaum",
+      "type": "parent"
+    },
+    {
+      "from": "lazar_mazo",
+      "to": "mikhail_mazo",
+      "type": "parent"
+    },
+    {
+      "from": "shmuil_mazo",
+      "to": "lazar_mazo",
+      "type": "parent (inferred from patronymic)"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1893 (Rosenbloom) / 1894 (Open List)",
+      "sort": "1893",
+      "event": "Leizer Shmuyilovich Mazo born, Borisov (Open List: Novo-Borisov)",
+      "people": [
+        "lazar_mazo"
+      ],
+      "source": "Rosenbloom; Open List",
+      "confidence": "conflict noted"
+    },
+    {
+      "date": "Feb 17, 1904",
+      "sort": "1904-02-17",
+      "event": "Lyusiena (née Golubova) Povolotskaya born, Ukraine",
+      "people": [
+        "lyusiena_povolotskaya"
+      ],
+      "source": "Death certificate",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "1920",
+      "sort": "1920",
+      "event": "Mikhail Lazarevich Mazo born, Borisov",
+      "people": [
+        "mikhail_mazo"
+      ],
+      "source": "Rosenbloom; Alec, Dec 23 2026",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Mar 2, 1924",
+      "sort": "1924-03-02",
+      "event": "Valentina (née Povolotskaya) Mazo born, Ukraine",
+      "people": [
+        "valentina_mazo"
+      ],
+      "source": "Death certificate",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Feb 6, 1929",
+      "sort": "1929-02-06",
+      "event": "Yakov B. Nisenbaum born, Belarus (certificate; one biography note says Feb 8)",
+      "people": [
+        "yakov_nisenbaum"
+      ],
+      "source": "Death certificate",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Feb 28, 1931",
+      "sort": "1931-02-28",
+      "event": "Svetlana Nisenbaum born, Ukraine",
+      "people": [
+        "svetlana_nisenbaum"
+      ],
+      "source": "Death certificate",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Sep 12, 1933",
+      "sort": "1933-09-12",
+      "event": "Inna Povolotskaya born, Ukraine",
+      "people": [
+        "inna_povolotskaya"
+      ],
+      "source": "Death certificate",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Aug 15, 1937",
+      "sort": "1937-08-15",
+      "event": "Open List: Leizer Shmuyilovich Mazo arrested",
+      "people": [
+        "lazar_mazo"
+      ],
+      "source": "Open List, case KGB RB 14980-s",
+      "confidence": "conflict noted"
+    },
+    {
+      "date": "Dec 27, 1937",
+      "sort": "1937-12-27",
+      "event": "Rosenbloom: Leizer Shmuyilovich Mazo shot by decision of a special troika. Alec confirmed the execution in 1937. Open List instead gives a later sentence and shooting date.",
+      "people": [
+        "lazar_mazo"
+      ],
+      "source": "Rosenbloom; Alec, Dec 23 2026; Open List",
+      "confidence": "conflict noted"
+    },
+    {
+      "date": "Jan 8, 1938",
+      "sort": "1938-01-08",
+      "event": "Open List: Leizer sentenced by a troika to death with confiscation of property",
+      "people": [
+        "lazar_mazo"
+      ],
+      "source": "Open List, case KGB RB 14980-s",
+      "confidence": "conflict noted"
+    },
+    {
+      "date": "Feb 3, 1938",
+      "sort": "1938-02-03",
+      "event": "Open List: Leizer Shmuyilovich Mazo shot in Minsk",
+      "people": [
+        "lazar_mazo"
+      ],
+      "source": "Open List, case KGB RB 14980-s",
+      "confidence": "conflict noted"
+    },
+    {
+      "date": "Oct 31, 1959",
+      "sort": "1959-10-31",
+      "event": "Open List: Leizer Shmuyilovich Mazo rehabilitated by the Presidium of the Minsk oblast court, case KGB RB 14980-s. Rosenbloom says he was rehabilitated after Stalin's death.",
+      "people": [
+        "lazar_mazo"
+      ],
+      "source": "Open List; Rosenbloom",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "1988 or earlier",
+      "sort": "1988",
+      "event": "Mikhail Lazarevich Mazo dies in the USSR (year is Alec's recollection)",
+      "people": [
+        "mikhail_mazo"
+      ],
+      "source": "Alec, Dec 23 2026",
+      "confidence": "confirmed (year is Alec's recollection)"
+    },
+    {
+      "date": "Mar 1991",
+      "sort": "1991-03",
+      "event": "Anatoly, Natalia, Alec and Eugene (Yevgeny) emigrate to the United States",
+      "people": [
+        "anatoly_mazo",
+        "natalia_mazo",
+        "alec_mazo",
+        "eugene_brother"
+      ],
+      "source": "Alec, Dec 23 2026; biography draft",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Sep 9, 2001",
+      "sort": "2001-09-09",
+      "event": "Lyusiena Povolotskaya dies, San Francisco; buried Home of Peace Cemetery, Colma",
+      "people": [
+        "lyusiena_povolotskaya"
+      ],
+      "source": "Death certificate",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Sep 1, 2007",
+      "sort": "2007-09-01",
+      "event": "Alec Mazo and Edyta marry, San Francisco",
+      "people": [
+        "alec_mazo",
+        "edyta"
+      ],
+      "source": "Biography draft; Wikipedia",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Dec 27, 2014",
+      "sort": "2014-12-27",
+      "event": "Svetlana Nisenbaum dies, San Francisco; buried Home of Peace Cemetery, Colma",
+      "people": [
+        "svetlana_nisenbaum"
+      ],
+      "source": "Death certificate",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "May 30, 2015",
+      "sort": "2015-05-30",
+      "event": "Inna Povolotskaya dies, San Francisco",
+      "people": [
+        "inna_povolotskaya"
+      ],
+      "source": "Death certificate",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Dec 1, 2018",
+      "sort": "2018-12-01",
+      "event": "Yakov B. Nisenbaum dies, San Francisco; buried Home of Peace Cemetery, Colma, Dec 4",
+      "people": [
+        "yakov_nisenbaum"
+      ],
+      "source": "Death certificate; journal",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Jul 30, 2019",
+      "sort": "2019-07-30",
+      "event": "Valentina Mazo dies, San Francisco; buried Home of Peace Cemetery, Colma, Aug 2",
+      "people": [
+        "valentina_mazo"
+      ],
+      "source": "Death certificate",
+      "confidence": "confirmed"
+    }
+  ],
+  "places": [
+    {
+      "id": "borisov",
+      "name": "Borisov",
+      "also": "Barysaw; Open List also names Novo-Borisov",
+      "summary": "Borisov is the documented home of the Mazo surname line. Mikhail Lazarevich Mazo was born there in 1920. His father, Leizer Shmuyilovich Mazo, was born in Borisov (Open List: Novo-Borisov) and headed the supply department of the Borisov bread factory. Other Borisov Mazos appear in local lists; none is linked to Leizer or Mikhail by any source.",
+      "people": [
+        "lazar_mazo",
+        "mikhail_mazo",
+        "shmuil_mazo"
+      ]
+    },
+    {
+      "id": "gomel",
+      "name": "Gomel",
+      "also": "Byelorussian SSR; passport place of birth recorded as Belarus",
+      "summary": "Gomel is the city where Alec grew up. The family did not live in Gomel for generations; they moved there. Mikhail's Soviet Army postings took the household between cities; which cities, and when they moved to Gomel, are still open questions.",
+      "people": [
+        "alec_mazo",
+        "mikhail_mazo",
+        "valentina_mazo"
+      ]
+    },
+    {
+      "id": "ukraine",
+      "name": "Ukraine",
+      "also": "Certificates give the republic, not towns",
+      "summary": "Death certificates name Ukraine as the birthplace of Alexander Golubov, Berta Golubenko, Yefim Povolotsky, Lyusiena Povolotskaya, Valentina Mazo, Inna Povolotskaya, Fekla, and Svetlana Nisenbaum. The shtetl or town is not given.",
+      "people": [
+        "alexander_golubov",
+        "berta_golubenko",
+        "yefim_povolovsky",
+        "lyusiena_povolotskaya",
+        "valentina_mazo",
+        "inna_povolotskaya",
+        "fekla",
+        "svetlana_nisenbaum"
+      ]
+    },
+    {
+      "id": "belarus",
+      "name": "Belarus",
+      "also": "Certificates give the republic, not towns, except Borisov for the Mazo line",
+      "summary": "Boris Nisenbaum, Faina Katsnelson, and Yakov B. Nisenbaum were born in Belarus. Mikhail and Leizer were born in Borisov, Belarus.",
+      "people": [
+        "boris_nisenbaum",
+        "faina_katsnelson",
+        "yakov_nisenbaum",
+        "mikhail_mazo",
+        "lazar_mazo"
+      ]
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "also": "Certificate gives the republic, not a town",
+      "summary": "Alexander Savelev, father of Svetlana Nisenbaum, was born in Russia.",
+      "people": [
+        "alexander_savelev"
+      ]
+    },
+    {
+      "id": "san-francisco",
+      "name": "San Francisco",
+      "also": "Burials at Home of Peace Cemetery, Colma",
+      "summary": "After the March 1991 emigration, San Francisco became the family's American home. Lyusiena Povolotskaya, Svetlana Nisenbaum, Inna Povolotskaya, Yakov B. Nisenbaum, and Valentina Mazo died in San Francisco. Several were buried at Home of Peace Cemetery in Colma. Street addresses from the certificates are not published.",
+      "people": [
+        "lyusiena_povolotskaya",
+        "svetlana_nisenbaum",
+        "inna_povolotskaya",
+        "yakov_nisenbaum",
+        "valentina_mazo"
+      ]
+    }
+  ],
+  "open_questions": [
+    "Mikhail's mother (Leizer's wife): her name.",
+    "Mikhail's death date and place (Alec thinks 1988 or earlier).",
+    "Which cities did Mikhail's army postings take the family through, and when did they move to Gomel?",
+    "Leizer: resolve the date conflict (shot Dec 27, 1937 per Rosenbloom, or Feb 3, 1938 per Open List) and birth year (1893 or 1894); case file KGB RB 14980-s.",
+    "Leizer's father Shmuil: any dates or records.",
+    "Does the family know of Solomon Samoylovich Mazo or other Borisov Mazos?",
+    "Birth towns (shtetls) of the other grandparents and great-grandparents; the certificates give only the republic (Belarus, Ukraine, Russia).",
+    "When Valentina, Valeriy, Yakov, Svetlana and the Povolotsky family immigrated to the US.",
+    "DNA relatives: does Alec know how Dora Gelfand (half 1st cousin once removed), Yevgeniy Slavin (half 2nd cousin) and S Piller (half 2nd cousin) connect, and on which side?",
+    "Old family photos and any Soviet birth, marriage or emigration papers: Alec will share older pictures later and ask his father Anatoly.",
+    "Valeriy Nisenbaum: whether any public record is the same person. Relationship is confirmed; identity of a possible business listing is not.",
+    "Edyta's 23andMe kit was not on Alec's account, so her side has no DNA summary yet."
+  ],
+  "sources": {
+    "alec": "Alec, Dec 23 2026",
+    "bio": "Alec biography draft, from Alec's journals and his Oct 2026 answers",
+    "tl": "Biography timeline notes",
+    "wikiA": "Wikipedia: Alec Mazo",
+    "wikiE": "Wikipedia (EN/PL): Edyta Śliwińska",
+    "docs": "Death certificates emailed by Anatoly to Alec, Nov 11 2020 (family papers; images not published)",
+    "diary": "Edyta's journal 'Pmietnik Edyta.docx'",
+    "lot": "LOT booking forwarded by Edyta, Jun 10 2017",
+    "dna": "23andMe account emails",
+    "dna23": "23andMe, Alec's kit pulled Dec 23 2026",
+    "rosenbloom": "Alexander Rosenbloom, rosenbloom.info (Borisov local history)",
+    "duma1906": "JewishGen Belarus SIG, 1906 Borisov Uyezd Duma List",
+    "rosenbloom_gulag": "Alexander Rosenbloom, 'Мученики ГУЛАГа' and 'Память на крови'",
+    "openlist": "Open List (ru.openlist.wiki), 'Мазо Лейзер Шмуйлович (1894)', case KGB RB 14980-s",
+    "naming": "Document spellings are the main form; Alec's oral spellings (which he said were guesses) are alternates. Patronymics Alexandrovna, Efimovna and Borisovich come from Alec and are not on the death certificates, so they are kept as alternates."
+  },
+  "research_findings": [
+    {
+      "finding": "Alec confirmed the Borisov leads: Mikhail Lazarevich Mazo (1920, Borisov, medical-service major) is his grandfather, and Mikhail's father Leizer was executed in 1937.",
+      "source": "Alec, Dec 23 2026",
+      "confidence": "confirmed"
+    },
+    {
+      "finding": "Leizer's dates differ between sources: Rosenbloom gives born 1893 and shot Dec 27, 1937; Open List gives born 1894, arrested Aug 15, 1937, sentenced Jan 8, 1938, shot Feb 3, 1938 in Minsk, rehabilitated Oct 31, 1959, case KGB RB 14980-s.",
+      "source": "Alexander Rosenbloom, 'Мученики ГУЛАГа' (rosenbloom.info/gulag/gulag.html) and 'Память на крови' (rosenbloom.info/pamiat/pamiat4.html, pamiat11a.html); Open List (ru.openlist.wiki), 'Мазо Лейзер Шмуйлович (1894)', Belarus data, case KGB RB 14980-s",
+      "confidence": "conflict noted"
+    },
+    {
+      "finding": "Open List has 11 Mazo entries; Borisov-born ones include Leizer, Samuil Nikolaevich (1897), Shaia Yakovlevich (1885) and Isaak Iosifovich (1899).",
+      "source": "ru.openlist.wiki search 'Мазо'",
+      "confidence": "records confirmed; links unknown"
+    },
+    {
+      "finding": "JewishGen Borisov inventory lists revision lists (censuses) for 1834, 1850-51, 1858 and 1870-74 as translated and uploaded; searching them needs a JewishGen login, which was not created.",
+      "source": "JewishGen Belarus Records Inventory (BRIpublic)",
+      "confidence": "n/a"
+    },
+    {
+      "finding": "Pamyat Naroda returned 403, Podvig Naroda did not respond, OBD Memorial shows results only in a browser; WWII service records for Mikhail not searched directly.",
+      "source": "access checks Dec 23 2026",
+      "confidence": "n/a"
+    }
+  ],
+  "borisov_mazo_cluster": {
+    "note": "Other Mazos of Borisov. None is linked to Leizer or Mikhail by any source; all relationships are unknown.",
+    "people": [
+      {
+        "name": "Grigory Isidorovich Mazo (1902)",
+        "detail": "Major of the medical service; Borisov-born front-line doctor",
+        "source": "Alexander Rosenbloom, 'Врачи-фронтовики из города Борисова' (rosenbloom.info/doctors/doctors.html) and 'Мазо из города Борисова' (rosenbloom.info/mazo/mazo.html)",
+        "confidence": "speculative (no known link)"
+      },
+      {
+        "name": "Isaak Isidorovich Mazo (1899)",
+        "detail": "Captain of the medical service; Borisov-born front-line doctor; same patronymic as Grigory, so possibly his brother",
+        "source": "Alexander Rosenbloom, 'Врачи-фронтовики из города Борисова' (rosenbloom.info/doctors/doctors.html) and 'Мазо из города Борисова' (rosenbloom.info/mazo/mazo.html)",
+        "confidence": "speculative (no known link)"
+      },
+      {
+        "name": "Samuil Nikolaevich Mazo (1897-1938)",
+        "detail": "Borisov-born agronomist, deputy director of an Agro-Joint Jewish farming colony; shot Apr 29, 1938; rehabilitated 1959. Different patronymic, so not Leizer's father.",
+        "source": "Alexander Rosenbloom, 'Мученики ГУЛАГа' (rosenbloom.info/gulag/gulag.html) and 'Память на крови' (rosenbloom.info/pamiat/pamiat4.html, pamiat11a.html); Open List",
+        "confidence": "speculative (no known link)"
+      },
+      {
+        "name": "Solomon Samoylovich (Samuilovich) Mazo (1900-1937)",
+        "detail": "NKVD officer born in Dvinsk; Wikipedia says his father was Shmuil Shmerkovich Mazo, from Borisov. Ages could fit a brother of Leizer under a Shmuil of Borisov.",
+        "source": "Russian Wikipedia, 'Мазо, Соломон Самойлович'",
+        "confidence": "speculative brother/cousin lead only; not on the direct tree"
+      },
+      {
+        "name": "Shaia Yakovlevich Mazo (1885-1938)",
+        "detail": "Borisov-born accountant; sentenced to 10 years; died in custody Oct 16, 1938",
+        "source": "Alexander Rosenbloom, 'Мученики ГУЛАГа' (rosenbloom.info/gulag/gulag.html) and 'Память на крови' (rosenbloom.info/pamiat/pamiat4.html, pamiat11a.html); Open List",
+        "confidence": "speculative (no known link)"
+      },
+      {
+        "name": "Leizer Shmuyilovich Mazo of Krucha, and El'ia Shmuyilovich Mazo of Bol-Negnovichi",
+        "detail": "Adjacent entries on the 1906 Borisov district voters' list; possibly brothers, both adult voters",
+        "source": "JewishGen Belarus SIG, 1906 Borisov Uyezd Duma List",
+        "confidence": "speculative"
+      },
+      {
+        "name": "26 Mazo entries on the 1906 Borisov district voters' list",
+        "detail": "Mostly Borisov town; list about 50% transcribed",
+        "source": "JewishGen Belarus SIG, 1906 Borisov Uyezd Duma List",
+        "confidence": "records confirmed; links unknown"
+      }
+    ]
+  },
+  "where_to_look_next": [
+    {
+      "target": "Soviet/Russian military medical service records",
+      "where": "Central Archive of the Ministry of Defense of the Russian Federation (TsAMO), Podolsk; also the Military Medical Museum in St Petersburg for medical officers",
+      "request": "Mikhail Lazarevich Mazo's officer personnel file and service record, which list birth date and place, parents, education, postings and death. His records would carry his patronymic, which could name his mother.",
+      "needs": "Full name with patronymic (now known: Mikhail Lazarevich), approximate birth year (1920, Borisov), and proof that the requester is a descendant. Access from abroad is limited; a researcher in Russia may be needed."
+    },
+    {
+      "target": "Medical institute graduation lists",
+      "where": "Archives of Soviet medical institutes (e.g. Kyiv, Kharkiv, Minsk, Gomel medical institutes) and their published graduate lists",
+      "request": "Graduation records for Mikhail Mazo and Valentina (Povolotskaya) Mazo, ideally in the same year or institute",
+      "needs": "Both were physicians, so they may appear together. Needs approximate graduation years (Valentina born 1924, so likely mid-to-late 1940s)."
+    },
+    {
+      "target": "Belarusian ZAGS civil registry",
+      "where": "ZAGS archive for Gomel city/region, and the Gomel Regional State Archive for older records",
+      "request": "Mikhail's death record (c. 1988 or earlier), Anatoly's and uncle Eugene's birth records (name the parents with patronymics), Mikhail and Valentina's marriage record",
+      "needs": "Names, dates, place; applicant details and proof of relationship. Records under 75 years old are usually released only to relatives."
+    },
+    {
+      "target": "Ukrainian ZAGS civil registry",
+      "where": "Regional ZAGS archives and state archives in Ukraine, for the birth towns once known",
+      "request": "Birth records of Valentina (1924), Svetlana (1931), Inna (1933), Lyusiena (1904), which name parents and town",
+      "needs": "Birth town is unknown; start from towns named in family papers or by Anatoly."
+    },
+    {
+      "target": "JewishGen Belarus and Ukraine databases",
+      "where": "jewishgen.org/databases/belarus and jewishgen.org/ukraine; JewishGen Family Finder; Routes to Roots archive inventories (rtrfoundation.org)",
+      "request": "Searches for Mazo together with the Borisov Mazo families, including Leizer and his father Shmuylo (Shmuil), in Borisov revision lists, voters' lists and vital records",
+      "needs": "Free JewishGen login (required for database searches). Strongest for records before about 1920."
+    },
+    {
+      "target": "US refugee case file, March 1991 arrival",
+      "where": "HIAS archives (case files from about 1940 on) and the USCIS records (FOIA for living persons' files held by the family; Genealogy Program only for deceased)",
+      "request": "The family's HIAS/refugee resettlement file for Anatoly, Natalia, Alec and Yevgeny, which often lists relatives left behind, birthplaces and prior addresses",
+      "needs": "Full names, dates of birth, arrival date (March 1991), alien numbers if known; signed consent. HIAS charges a search fee. Nothing submitted."
+    }
+  ],
+  "dna": {
+    "source": "23andMe, Alec's kit pulled Dec 23 2026",
+    "kit": {
+      "owner": "Alec Mazo",
+      "service": "Ancestry composition",
+      "genotyped": "2019-07-13"
+    },
+    "edyta_kit": {
+      "on_this_account": false,
+      "note": "Edyta's 23andMe kit was not accessible from Alec's login."
+    },
+    "ancestry_composition": {
+      "version": "Ancestry Composition v7",
+      "updated": "2025-09-12",
+      "breakdown": [
+        {
+          "population": "European",
+          "pct": 99.8,
+          "children": [
+            {
+              "population": "Ashkenazi Jewish",
+              "pct": 72.8,
+              "genetic_groups": [
+                "Belarusian Jews",
+                "West Central Ukrainian Jews"
+              ],
+              "match": "Very Close"
+            },
+            {
+              "population": "Central & Eastern European",
+              "pct": 27,
+              "children": [
+                {
+                  "population": "Belarusian, Polish & Ukrainian",
+                  "pct": 24.2,
+                  "genetic_groups": [
+                    "Suwalszczyzna"
+                  ],
+                  "match": "Close"
+                },
+                {
+                  "population": "Lithuanian",
+                  "pct": 2.3
+                },
+                {
+                  "population": "Russian",
+                  "pct": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "population": "Central & South Asian (trace): Bengali & Northeast Indian",
+          "pct": 0.2
+        }
+      ]
+    },
+    "haplogroups": {
+      "maternal_mtdna": "H1c",
+      "paternal_ydna": "J-CTS5368"
+    },
+    "profile_self_report": {
+      "ethnicity": "Russian",
+      "cultural_population": "Jewish"
+    },
+    "dna_relatives": {
+      "total": 1501,
+      "closest": [
+        {
+          "name": "Yevgeny Mazo",
+          "predicted_relationship": "Brother",
+          "dna_shared_pct": 51.01,
+          "segments": 49
+        },
+        {
+          "name": "Yevgeniy Slavin",
+          "predicted_relationship": "Half 2nd Cousin",
+          "dna_shared_pct": 2.98,
+          "segments": 10
+        },
+        {
+          "name": "Dora Gelfand",
+          "predicted_relationship": "Half 1st Cousin, Once Removed",
+          "dna_shared_pct": 2.35,
+          "segments": 10
+        },
+        {
+          "name": "S Piller",
+          "predicted_relationship": "Half 2nd Cousin",
+          "dna_shared_pct": 1.58,
+          "segments": 4
+        },
+        {
+          "name": "Boris Shteynas",
+          "predicted_relationship": "2nd Cousin, Once Removed",
+          "dna_shared_pct": 0.98,
+          "segments": 9
+        },
+        {
+          "name": "Debra Green",
+          "predicted_relationship": "2nd Cousin, Once Removed",
+          "dna_shared_pct": 0.96,
+          "segments": 9
+        },
+        {
+          "name": "Esther Lehmann",
+          "predicted_relationship": "2nd Cousin, Once Removed",
+          "dna_shared_pct": 0.96,
+          "segments": 8
+        },
+        {
+          "name": "Aaron Weber",
+          "predicted_relationship": "2nd Cousin, Once Removed",
+          "dna_shared_pct": 0.93,
+          "segments": 7
+        }
+      ],
+      "note": "Sorted by 23andMe 'strength of relationship'. After the brother, the closest are Yevgeniy Slavin, Dora Gelfand and S Piller, all marked 'half'. Which side of the family they connect through is unknown. The in-app family tree names only Alec and Yevgeny."
+    }
+  },
+  "gedcom": "tree.ged",
+  "summary": {
+    "lead": "A family history of Alec Mazo's paternal Mazo, Povolotsky and Golubov lines and maternal Nisenbaum, Katsnelson and Savelev lines. Edyta's Polish Śliwiński side is a placeholder for later research.",
+    "depth": "The paternal grandmother's line reaches five generations, to Alexander Golubov and Berta Golubenko. The maternal line reaches four generations, to the parents of Yakov and Svetlana Nisenbaum. On the direct Mazo surname line, the deepest documented point is Leizer Shmuyilovich Mazo of Borisov. His father Shmuylo (Shmuil) is inferred from Leizer's patronymic.",
+    "certificates": "A Nov 2020 email from Anatoly to Alec with five death certificates named parents, birth countries and dates. They give republics (Belarus, Ukraine, Russia) but not towns. Certificate images are not published here.",
+    "patronymics": "A Russian patronymic is formed from the father's given name: a son of Lazar (Leizer) is Lazarevich, a daughter of Yefim is Efimovna, and a daughter of Alexander is Alexandrovna. Patronymics confirm fathers already named on the certificates and brought Leizer into the tree."
+  }
+}
