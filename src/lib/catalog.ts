@@ -143,6 +143,23 @@ export const CATALOG: CatalogEntry[] = [
     tags: ["family history", "genealogy", "Mazo", "GitHub Pages"],
   },
   {
+    id: "novato-home-build",
+    repo: "application-hub",
+    title: "Novato Home Build",
+    tagline:
+      "Project manager for the custom Mediterranean home in Novato: land, plans, 3D, permits, bids, schedule",
+    category: "live",
+    status: "live",
+    launchUrl: "https://novato-home-build.vercel.app",
+    alwaysShow: true,
+    preferTagline: true,
+    surfaces: [
+      { label: "Live app", url: "https://novato-home-build.vercel.app" },
+    ],
+    languageHint: "TypeScript",
+    tags: ["Novato", "home build", "construction", "project management", "Vercel"],
+  },
+  {
     id: "turf-pad-builder",
     repo: "turf-pad-builder",
     title: "Turf Pad Builder",
