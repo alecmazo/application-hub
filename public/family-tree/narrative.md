@@ -108,7 +108,7 @@ Mikhail became a doctor. We do not know where he studied. Borisov produced a str
 
 [[PHOTO PLACEHOLDER: Mikhail Mazo in uniform]]
 
-On June 22, 1941, Germany invaded the Soviet Union. German troops entered Borisov on July 2. In August, hundreds of the town's Jews were murdered. About 7,000 were then forced into a closed ghetto. On October 20–21, 1941, more than 7,000 Jews were murdered at the airport outside Borisov. Rosenbloom's list of the Borisov ghetto dead includes about a dozen people named Mazo, among them Mendel, Yosef, Sonia and Grigori. We do not know whether any of them were close relatives of Mikhail. Some Jews escaped to join the partisans; Rosenbloom mentions a David (Daniil) Mazo who did. Whether Mikhail's mother survived the war, and where she was, is unknown.
+On June 22, 1941, Germany invaded the Soviet Union. German troops entered Borisov on July 2. In August, hundreds of the town's Jews were murdered. About 7,000 were then forced into a closed ghetto. On October 20–21, 1941, more than 7,000 Jews were murdered at the airport outside Borisov. Rosenbloom's list of the Borisov ghetto dead includes about a dozen people named Mazo, among them Mendel, Yosef, Sonia and Grigori. We do not know whether any of them were close relatives of Mikhail. Some Jews escaped to join the partisans; Rosenbloom mentions a David (Daniil) Mazo who did. A later JewishGen search also lists Borisov Mazo partisans in brigade 106, but those names are unproven leads, not established relatives. Whether Mikhail's mother survived the war, and where she was, is unknown.
 
 ![A Soviet military doctor examines a wounded soldier in a mobile field hospital, Kursk region, August 1943](story-img/03-military-doctor-field-hospital-1943.jpg)
 
@@ -116,7 +116,7 @@ Mikhail served as a doctor in the Soviet Army. Rosenbloom lists "Мазо Мих
 
 ![A Soviet army surgeon and his team during a blood transfusion operation, 1942](story-img/03-field-surgeon-operation-1942.jpg)
 
-Mikhail married Valentina, who was also a physician. She was born on March 2, 1924, in Ukraine, the daughter of Yefim Povolotsky and Lyusiena Povolotskaya; her story is told in the next chapter. As a Soviet Army medical officer, Mikhail was posted from city to city, and the family moved with him, Valentina practicing medicine alongside him. They had two sons, Anatoly and Eugene. Eventually the family settled in Gomel, in south-eastern Belarus. Alec notes that the family did not live in Gomel for generations; they moved there.
+Mikhail married Valentina, who was also a physician. She was born on March 2, 1924, in Ukraine, the daughter of Yefim Povolotsky and Lyusiena Povolotskaya; her story is told in the next chapter. As a Soviet Army medical officer, Mikhail was posted from city to city, and the family moved with him, Valentina practicing medicine alongside him. They had two sons, Anatoly and Eugene. Eventually the family settled in Gomel, in south-eastern Belarus. Alec notes that the family did not live in Gomel for generations; they moved there. A JewishGen marriage record shows a Borisov Mazo, Mordukh son of Srol, marrying in Gomel in 1911; that is a lead only, and it does not place this family in Gomel then.
 
 Mikhail died in the Soviet Union, in 1988 or earlier, according to Alec's recollection. His exact date and place of death are not yet known. His grandson Michael, Alec's son, was named for him.
 
