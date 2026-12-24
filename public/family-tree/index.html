@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Family history of the Mazo, Povolotsky, Golubov, Nisenbaum, Katsnelson and Savelev lines, with a placeholder for the Śliwiński side.">
+  <title>Mazo Family History</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="hub-link" href="../">← App Hub</a>
+      <p class="kicker">Family history</p>
+      <h1>The Mazo family</h1>
+      <p class="lede" id="lede">Loading the family record…</p>
+      <nav class="nav" aria-label="Sections">
+        <a href="#overview">Overview</a>
+        <a href="#tree">Tree</a>
+        <a href="#people">People</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#places">Places</a>
+        <a href="#dna">DNA</a>
+        <a href="#research">Borisov</a>
+        <a href="#sources">Sources</a>
+        <a href="#questions">Questions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="overview" class="section">
+      <h2>How far back the tree goes</h2>
+      <div id="overview-body"></div>
+    </section>
+
+    <section id="tree" class="section">
+      <h2>Family tree</h2>
+      <p class="muted">Drag to pan, pinch or scroll to zoom, and tap a name to open that person. Dashed lines mark inferred or unconfirmed links.</p>
+      <div class="tree-toolbar">
+        <div class="branch-tabs" role="tablist" aria-label="Tree branches">
+          <button type="button" class="tab active" data-branch="paternal">Paternal</button>
+          <button type="button" class="tab" data-branch="maternal">Maternal</button>
+          <button type="button" class="tab" data-branch="polish">Polish side</button>
+          <button type="button" class="tab" data-branch="all">Whole tree</button>
+        </div>
+        <div class="zoom-btns">
+          <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="zoom-reset">Reset</button>
+        </div>
+      </div>
+      <div id="tree-stage" class="tree-stage" tabindex="0" aria-label="Interactive family tree">
+        <svg id="tree-svg" role="img" aria-label="Family tree diagram"></svg>
+      </div>
+    </section>
+
+    <section id="people" class="section">
+      <h2>People</h2>
+      <p class="muted">Living people are listed by name and relationship only. Open a card for the sourced facts that can be published.</p>
+      <label class="search-label" for="people-search">Find a person</label>
+      <input id="people-search" class="search" type="search" placeholder="Name, branch, or generation" autocomplete="off">
+      <div id="people-grid" class="people-grid"></div>
+    </section>
+
+    <section id="timeline" class="section">
+      <h2>Timeline</h2>
+      <p class="muted">Leizer Shmuyilovich Mazo’s arrest, execution and rehabilitation are shown with the Rosenbloom and Open List dates side by side. Living people’s birth dates are omitted.</p>
+      <ol id="timeline-list" class="timeline"></ol>
+    </section>
+
+    <section id="places" class="section">
+      <h2>Places</h2>
+      <div id="places-grid" class="places-grid"></div>
+    </section>
+
+    <section id="dna" class="section">
+      <h2>DNA and ancestry</h2>
+      <div id="dna-body"></div>
+    </section>
+
+    <section id="research" class="section">
+      <h2>Borisov and the Mazo line</h2>
+      <div id="research-body"></div>
+    </section>
+
+    <section id="sources" class="section">
+      <h2>Sources</h2>
+      <div id="sources-body"></div>
+      <p><a class="download" id="gedcom-link" href="tree.ged" download>Download GEDCOM</a></p>
+    </section>
+
+    <section id="questions" class="section">
+      <h2>Open questions</h2>
+      <ol id="questions-list" class="questions"></ol>
+      <h3>Where to look next</h3>
+      <div id="next-body"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>Compiled from family papers, public Borisov research, and Alec’s notes. Biographies and photographs can be added later in <code>data.json</code>.</p>
+  </footer>
+
+  <div id="person-panel" class="person-panel" hidden>
+    <div class="person-sheet" role="dialog" aria-modal="true" aria-labelledby="person-name">
+      <button type="button" class="close" id="person-close" aria-label="Close person record">Close</button>
+      <div id="person-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

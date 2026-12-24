@@ -125,6 +125,24 @@ export const CATALOG: CatalogEntry[] = [
     tags: ["elections", "midterms", "2026", "GitHub Pages"],
   },
   {
+    id: "family-tree",
+    repo: "application-hub",
+    title: "Mazo Family History",
+    tagline:
+      "Family history of the Mazo, Povolotsky, Golubov, Nisenbaum, Katsnelson and Savelev lines, with an interactive tree, timeline, places, DNA summary, and sources.",
+    category: "live",
+    status: "live",
+    launchUrl: "https://alecmazo.github.io/application-hub/family-tree/",
+    alwaysShow: true,
+    preferTagline: true,
+    surfaces: [
+      { label: "Live site", url: "https://alecmazo.github.io/application-hub/family-tree/" },
+      { label: "Data (JSON)", url: "https://github.com/alecmazo/application-hub/blob/main/public/family-tree/data.json" },
+    ],
+    languageHint: "HTML",
+    tags: ["family history", "genealogy", "Mazo", "GitHub Pages"],
+  },
+  {
     id: "turf-pad-builder",
     repo: "turf-pad-builder",
     title: "Turf Pad Builder",
