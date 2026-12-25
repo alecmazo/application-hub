@@ -4,7 +4,7 @@
   "updated": "Dec 24 2026",
   "subject": "Alec Mazo",
   "naming_rule": "Document spellings are the main form; Alec's oral spellings (which he said were guesses) are alternates. Patronymics Alexandrovna, Efimovna and Borisovich come from Alec and are not on the death certificates, so they are kept as alternates.",
-  "privacy": "This is a public site. Living people are shown by name and relationship only. Birth dates, health information, street addresses, phone numbers, and emails for living people are omitted. Death-certificate images and informant street addresses are not published.",
+  "privacy": "This is a public family history. Living people now have biographies and photographs. The pages are marked noindex.",
   "people": [
     {
       "id": "alexander_golubov",
@@ -29,9 +29,31 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Father of Lyusiena Povolotskaya, born in Ukraine. Lyusiena's patronymic Alexandrovna confirms he was her father. No other details were found. Source: Lyusiena's death certificate; Alec, Dec 23 2026. Confidence: confirmed.",
-      "photos": [],
-      "birth_place": "Ukraine"
+      "biography": "**Alexander Golubov** was the father of Lyusiena Alexandrovna Povolotskaya (née Golubova), Alec's great-grandmother, and so Alec's great-great-grandfather. Lyusiena's death certificate names her parents as Alexander Golubov and Berta Golubenko and says both were born in Ukraine. Lyusiena's patronymic, *Alexandrovna*, confirms that Alexander was her father.\n\nNothing else about him has been found: no dates, no town, no occupation. Lyusiena was born on February 17, 1904, so Alexander was most likely born in the second half of the nineteenth century, but that is only an estimate.\n\nThe one place that ties the Golubov name to a location is **Kherson**. In 1925 Lyusiena and her husband Fima sent photos from Kherson to \"Izya and Sonya Golubov,\" and toddler Valentina addressed the same couple as \"Uncle Iosif and Aunt Sonya.\" Iosif was probably Lyusiena's brother and therefore Alexander's son (**probable**), which would place the Golubov family in or near Kherson. Records don't say.\n\nLike other Jewish families in southern Ukraine, the Golubovs lived in the Pale of Settlement under imperial restrictions, and they would have lived through the pogroms of 1905, the Civil War, and the famine of 1921–22. Kherson suffered a pogrom in October 1905 and a White Army pogrom in April 1919. Whether the family was in Kherson then is unknown. The Golubov records in JewishGen's Ukraine database, more than a thousand of them, have not yet been read and are the best next place to look.",
+      "photos": [
+        {
+          "src": "photos/people/alexander_golubov.jpg",
+          "caption": "No known photo; period image of Ukraine, early 1900s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "birth_place": "Ukraine",
+      "bio_markdown": "**Alexander Golubov** was the father of Lyusiena Alexandrovna Povolotskaya (née Golubova), Alec's great-grandmother, and so Alec's great-great-grandfather. Lyusiena's death certificate names her parents as Alexander Golubov and Berta Golubenko and says both were born in Ukraine. Lyusiena's patronymic, *Alexandrovna*, confirms that Alexander was her father.\n\nNothing else about him has been found: no dates, no town, no occupation. Lyusiena was born on February 17, 1904, so Alexander was most likely born in the second half of the nineteenth century, but that is only an estimate.\n\nThe one place that ties the Golubov name to a location is **Kherson**. In 1925 Lyusiena and her husband Fima sent photos from Kherson to \"Izya and Sonya Golubov,\" and toddler Valentina addressed the same couple as \"Uncle Iosif and Aunt Sonya.\" Iosif was probably Lyusiena's brother and therefore Alexander's son (**probable**), which would place the Golubov family in or near Kherson. Records don't say.\n\nLike other Jewish families in southern Ukraine, the Golubovs lived in the Pale of Settlement under imperial restrictions, and they would have lived through the pogroms of 1905, the Civil War, and the famine of 1921–22. Kherson suffered a pogrom in October 1905 and a White Army pogrom in April 1919. Whether the family was in Kherson then is unknown. The Golubov records in JewishGen's Ukraine database, more than a thousand of them, have not yet been read and are the best next place to look.",
+      "highlights": [
+        "Father of Lyusiena, born in Ukraine",
+        "Confirmed by Lyusiena's patronymic Alexandrovna",
+        "Probably the father of Iosif 'Izya' Golubov of Kherson (probable)",
+        "No dates, town or occupation found"
+      ],
+      "bio_sources": [
+        "Lyusiena Povolotskaya's death certificate (Anatoly email, Nov 11, 2020)",
+        "Alec, Dec 23, 2026",
+        "Album backs 018a and 169a (Anatoly Drive share, Dec 24, 2026)"
+      ]
     },
     {
       "id": "berta_golubenko",
@@ -46,9 +68,30 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Mother of Lyusiena Povolotskaya, born in Ukraine. No other details were found. Source: Lyusiena's death certificate. Confidence: confirmed.",
-      "photos": [],
-      "birth_place": "Ukraine"
+      "biography": "**Berta Golubenko** was the mother of Lyusiena Alexandrovna Povolotskaya and the wife of Alexander Golubov, and so Alec's great-great-grandmother. Lyusiena's death certificate names her and says she was born in Ukraine. Her surname is recorded in its maiden form, Golubenko, which is a Ukrainian-style form of the same root as Golubov.\n\nNo dates, town or occupation have been found for her. Since Lyusiena was born in 1904, Berta was probably born in the later nineteenth century, but that is an estimate only.\n\nIf Iosif \"Izya\" Golubov of Kherson was Lyusiena's brother, as the shared surname and the \"Uncle Iosif\" dedication suggest (**probable**), then Berta was his mother too. The Golubov family photographs from Kherson in 1925 and 1936 are the closest thing we have to her world: a southern port city where Jews had settled in large numbers in the second half of the nineteenth century, and where by 1880 more than half of the artisans were Jewish.\n\nLike many Jewish mothers of her generation in Ukraine, Berta would have raised her children through the upheavals of the early twentieth century: the 1905 revolution and pogroms, the First World War, the Civil War, and the famine of 1921–22. Records don't say where she lived or how she fared. Her name survives because her daughter Lyusiena's family kept it on the paperwork of a life that ended in San Francisco in 2001, at the age of ninety-seven.",
+      "photos": [
+        {
+          "src": "photos/people/berta_golubenko.jpg",
+          "caption": "No known photo; period image of Ukraine, early 1900s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "birth_place": "Ukraine",
+      "bio_markdown": "**Berta Golubenko** was the mother of Lyusiena Alexandrovna Povolotskaya and the wife of Alexander Golubov, and so Alec's great-great-grandmother. Lyusiena's death certificate names her and says she was born in Ukraine. Her surname is recorded in its maiden form, Golubenko, which is a Ukrainian-style form of the same root as Golubov.\n\nNo dates, town or occupation have been found for her. Since Lyusiena was born in 1904, Berta was probably born in the later nineteenth century, but that is an estimate only.\n\nIf Iosif \"Izya\" Golubov of Kherson was Lyusiena's brother, as the shared surname and the \"Uncle Iosif\" dedication suggest (**probable**), then Berta was his mother too. The Golubov family photographs from Kherson in 1925 and 1936 are the closest thing we have to her world: a southern port city where Jews had settled in large numbers in the second half of the nineteenth century, and where by 1880 more than half of the artisans were Jewish.\n\nLike many Jewish mothers of her generation in Ukraine, Berta would have raised her children through the upheavals of the early twentieth century: the 1905 revolution and pogroms, the First World War, the Civil War, and the famine of 1921–22. Records don't say where she lived or how she fared. Her name survives because her daughter Lyusiena's family kept it on the paperwork of a life that ended in San Francisco in 2001, at the age of ninety-seven.",
+      "highlights": [
+        "Mother of Lyusiena, born in Ukraine",
+        "Wife of Alexander Golubov",
+        "Possibly the mother of Iosif Golubov of Kherson (probable)",
+        "No dates, town or occupation found"
+      ],
+      "bio_sources": [
+        "Lyusiena Povolotskaya's death certificate (Anatoly email, Nov 11, 2020)",
+        "Yad Vashem, Untold Stories, Kherson: https://collections.yadvashem.org/en/untold-stories/community/14621541-Kherson"
+      ]
     },
     {
       "id": "yefim_povolovsky",
@@ -113,8 +156,17 @@
           "confidence": "probable"
         }
       ],
-      "biography": "Yefim Povolotsky, named on his daughters' death certificates, was Khaim Abramovich Pavolotsky (Паволоцкий Хаим Абрамович). The certificate spelling Povolotsky remains the main form on this site; Pavolotsky is the spelling on the album back and in a 1937 library record. He was the father of Valentina and Inna and the husband of Lyusiena. A 1925 dedication places him and Lyusiena in Kherson. In 1937 a public-health manual, Лекторий санитарной культуры, was published under his full name. A 1940 Kyiv credential names Kh. A. Pavolotsky as managing editor of the Health Commissariat journal Shlyakh do zdorov'ya and records a trip to Odesa and Kherson in September–October 1940. His father Abram is inferred from the patronymic. His birth date, wartime fate, and death are still unknown. Sources: death certificates; album photo 017; 1937 catalog https://rusist.info/book/7092972; 1940 credential. Confidence: name and 1937–1940 work confirmed; Kharkov residence probable; father's name inferred.",
+      "biography": "**Yefim Povolotsky**, Alec's paternal great-grandfather, is named on his daughters' death certificates as the father of Valentina and Inna and the husband of Lyusiena. Then the back of his portrait in Anatoly's album gave his full name: **Паволоцкий Хаим Абрамович**, *Khaim Abramovich Pavolotsky*. In the family he was Yefim, or affectionately **Fima**. His patronymic tells us his father was named Abram.\n\nThe earliest dated trace of him is a studio portrait from **Kherson**. On August 6, 1925, he and Lyusiena dedicated it \"To dear, good Izya and Sonya Golubov, from the loving and devoted Lyusien and Fima Pavolotsky.\" Their daughter Valentina was a toddler of one year and five months.\n\nBy the 1930s the family had moved on. A childhood photo of Valentina is marked \"taken in Kharkov,\" and Yefim's second daughter, Inna, was born in 1933. Kharkov was then the capital of Soviet Ukraine and the home of the Health Commissariat's popular magazine *Shlyakh do zdorov'ya* (\"Path to Health\"), which taught hygiene, child care and disease prevention to a mass readership. The magazine moved to Kyiv in 1937, and the family was in Kyiv by 1939, so Yefim probably followed his work from Kharkov to Kyiv (**probable**).\n\nIn **1937** a 38-page booklet appeared under his full name: *Лекторий санитарной культуры* (\"The Sanitary Culture Lecture Hall: Organization, Content and Methods of Work\"), compiled from the experience of the Kyiv City Sanitary Culture Inspectorate and published under the Ukrainian Health Commissariat. It is a rare surviving piece of his own writing.\n\n**Travel Credential No. 21**, issued in Kyiv on September 23, 1940, names \"Comrade Kh. A. Pavolotsky\" as **executive secretary (managing editor)** of *Shlyakh do zdorov'ya*, with offices at **22 Reitarska Street**. Stamps on the back of the credential record a business trip to **Odesa** (September 24 – October 10, 1940) and then **Kherson** (October 10–18, 1940), fifteen years after the 1925 portrait.\n\nThen the trail goes cold. Germany invaded in June 1941, Kyiv fell in September, and the magazine closed that year. No military, evacuation or Holocaust record for him has been found online. A photo sent from Moscow on June 25, 1945, is signed \"from papa, grandmother and Innochka,\" which may mean he survived the war, but that is an open question for Anatoly. His birth and death dates are unknown. Lyusiena's 2001 death certificate lists her as widowed.",
       "photos": [
+        {
+          "src": "photos/people/yefim_povolovsky.jpg",
+          "caption": "Yefim (Khaim Abramovich) Povolotsky (album 017 \"Dedushka Yefim\"; back names Pavolotsky Khaim Abramovich)",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        },
         {
           "src": "photos/017-yefim-pavolotsky-portrait.jpg",
           "caption": "Yefim Povolotsky. The back reads “Pavolotsky Khaim Abramovich.”",
@@ -131,6 +183,19 @@
         "Khaim Abramovich Pavolotsky (Паволоцкий Хаим Абрамович), album photo 017 and the 1937 catalog",
         "YEFIM POVOLOTSKY on the death certificates of Valentina and Inna",
         "Fima (familiar form on the 1925 dedication)"
+      ],
+      "bio_markdown": "**Yefim Povolotsky**, Alec's paternal great-grandfather, is named on his daughters' death certificates as the father of Valentina and Inna and the husband of Lyusiena. Then the back of his portrait in Anatoly's album gave his full name: **Паволоцкий Хаим Абрамович**, *Khaim Abramovich Pavolotsky*. In the family he was Yefim, or affectionately **Fima**. His patronymic tells us his father was named Abram.\n\nThe earliest dated trace of him is a studio portrait from **Kherson**. On August 6, 1925, he and Lyusiena dedicated it \"To dear, good Izya and Sonya Golubov, from the loving and devoted Lyusien and Fima Pavolotsky.\" Their daughter Valentina was a toddler of one year and five months.\n\nBy the 1930s the family had moved on. A childhood photo of Valentina is marked \"taken in Kharkov,\" and Yefim's second daughter, Inna, was born in 1933. Kharkov was then the capital of Soviet Ukraine and the home of the Health Commissariat's popular magazine *Shlyakh do zdorov'ya* (\"Path to Health\"), which taught hygiene, child care and disease prevention to a mass readership. The magazine moved to Kyiv in 1937, and the family was in Kyiv by 1939, so Yefim probably followed his work from Kharkov to Kyiv (**probable**).\n\nIn **1937** a 38-page booklet appeared under his full name: *Лекторий санитарной культуры* (\"The Sanitary Culture Lecture Hall: Organization, Content and Methods of Work\"), compiled from the experience of the Kyiv City Sanitary Culture Inspectorate and published under the Ukrainian Health Commissariat. It is a rare surviving piece of his own writing.\n\n**Travel Credential No. 21**, issued in Kyiv on September 23, 1940, names \"Comrade Kh. A. Pavolotsky\" as **executive secretary (managing editor)** of *Shlyakh do zdorov'ya*, with offices at **22 Reitarska Street**. Stamps on the back of the credential record a business trip to **Odesa** (September 24 – October 10, 1940) and then **Kherson** (October 10–18, 1940), fifteen years after the 1925 portrait.\n\nThen the trail goes cold. Germany invaded in June 1941, Kyiv fell in September, and the magazine closed that year. No military, evacuation or Holocaust record for him has been found online. A photo sent from Moscow on June 25, 1945, is signed \"from papa, grandmother and Innochka,\" which may mean he survived the war, but that is an open question for Anatoly. His birth and death dates are unknown. Lyusiena's 2001 death certificate lists her as widowed.",
+      "highlights": [
+        "Full name Khaim Abramovich Pavolotsky, from the back of photo 017",
+        "With Lyusiena in Kherson in August 1925",
+        "Author of a 1937 booklet on public-health lecture programs",
+        "Managing editor of the Kyiv health journal Shlyakh do zdorov'ya in 1940; trip to Odesa and Kherson",
+        "Wartime fate unknown"
+      ],
+      "bio_sources": [
+        "Death certificates of Valentina Mazo and Inna Povolotskaya (Anatoly email, Nov 11, 2020)",
+        "Album backs 017a and 018a; Travel Credential No. 21, Sept 23, 1940 (Anatoly Drive share, Dec 24, 2026)",
+        "1937 book catalog: https://rusist.info/book/7092972"
       ]
     },
     {
@@ -201,8 +266,17 @@
           "confidence": "probable"
         }
       ],
-      "biography": "Lyusiena Povolotskaya, née Golubova, was born Feb 17, 1904 in Ukraine and died Sep 9, 2001 in San Francisco, aged 97. She was buried at Home of Peace Cemetery, Colma. Her parents were Alexander Golubov and Berta Golubenko. A 1925 dedication places her and Yefim in Kherson and is addressed to Iosif and Sonya Golubov; that Iosif was her brother is probable. A note dated 24 June 1942 is signed Lyusya. Photo backs place her in Moscow in October 1944 and, with Inna, on 25 June 1945. Uniform portraits, including one dated January 1948, make wartime service probable; her unit and rank are unknown. Sources: death certificate; album backs. Confidence: identity and dated places confirmed; wartime role probable.",
+      "biography": "**Lyusiena Alexandrovna Povolotskaya (née Golubova)**, Alec's paternal great-grandmother, was born on **February 17, 1904, in Ukraine**, the daughter of Alexander Golubov and Berta Golubenko. She lived ninety-seven years, long enough to hold her great-grandson Alec in 1978 and to die in San Francisco on **September 9, 2001**. She is buried at Home of Peace Cemetery in Colma.\n\nBy the summer of 1925 she was married to **Khaim Abramovich Pavolotsky**, known in the family as Yefim or Fima, and living in **Kherson**. On August 6, 1925, the young couple sent a studio portrait \"To dear, good Izya and Sonya Golubov, from the loving and devoted Lyusien and Fima Pavolotsky.\" Izya was probably her brother (**probable**). Their daughter Valentina was then a year and five months old.\n\nThe family later moved to Kharkov, where a second daughter, **Inna**, was born on September 12, 1933, and then to Kyiv, where Valentina was photographed in 1939 and 1940 and where Yefim edited a health journal. Then came the war. On **June 24, 1942**, a year after the German invasion, Lyusiena wrote on the back of a pre-war photograph: \"For comparison with the good, dear past. Lyusya.\"\n\nSeveral album portraits show Lyusiena in **Soviet military uniform with shoulder boards and medals**, one of them dated January 1948. This strongly suggests she served during the war, perhaps in medical or rear service, but her unit and rank are unknown (**probable**). A photo of a young woman in uniform is dated **October 1944, Moscow**. On **June 25, 1945**, six weeks after Victory Day, a photo of Lyusiena with eleven-year-old Inna was sent from Moscow \"To dear Tolik and Sarochka from papa, grandmother and Innochka.\"\n\nHer death certificate lists her occupation as homemaker. In later years she lived close to her daughters. A back from January 1948 is inscribed \"To the dearest, best, most beloved mommy,\" and a 1967 army photo from her grandson Zhenya reads \"To my beloved grandmother.\" In August 1978 she was photographed with baby Alec. One of her photos carries her name in Latin letters, \"LYUSIENA … POVOLOTSKAYA,\" probably from US immigration paperwork, from the years after the family came to America. She outlived her husband and lived to see her daughters and grandchildren settled in San Francisco.",
       "photos": [
+        {
+          "src": "photos/people/lyusiena_povolotskaya.jpg",
+          "caption": "Lyusiena Povolotskaya, older (album 022 \"Babusya\")",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        },
         {
           "src": "photos/015-lyusiena-pavolotskaya-uniform-medals.jpg",
           "caption": "Lyusiena Povolotskaya in military uniform with medals. War service is suggested; her role is unknown.",
@@ -231,6 +305,19 @@
         "Mother's maiden name written GOLUBOV on Valentina's certificate and GOLUBOVA on Inna's certificate",
         "Luciena Alexandrovna Pavolotskaya, Golubova (Alec's oral spelling, a guess)",
         "Lyusiena Alexandrovna (patronymic from Alec, not on the certificate)"
+      ],
+      "bio_markdown": "**Lyusiena Alexandrovna Povolotskaya (née Golubova)**, Alec's paternal great-grandmother, was born on **February 17, 1904, in Ukraine**, the daughter of Alexander Golubov and Berta Golubenko. She lived ninety-seven years, long enough to hold her great-grandson Alec in 1978 and to die in San Francisco on **September 9, 2001**. She is buried at Home of Peace Cemetery in Colma.\n\nBy the summer of 1925 she was married to **Khaim Abramovich Pavolotsky**, known in the family as Yefim or Fima, and living in **Kherson**. On August 6, 1925, the young couple sent a studio portrait \"To dear, good Izya and Sonya Golubov, from the loving and devoted Lyusien and Fima Pavolotsky.\" Izya was probably her brother (**probable**). Their daughter Valentina was then a year and five months old.\n\nThe family later moved to Kharkov, where a second daughter, **Inna**, was born on September 12, 1933, and then to Kyiv, where Valentina was photographed in 1939 and 1940 and where Yefim edited a health journal. Then came the war. On **June 24, 1942**, a year after the German invasion, Lyusiena wrote on the back of a pre-war photograph: \"For comparison with the good, dear past. Lyusya.\"\n\nSeveral album portraits show Lyusiena in **Soviet military uniform with shoulder boards and medals**, one of them dated January 1948. This strongly suggests she served during the war, perhaps in medical or rear service, but her unit and rank are unknown (**probable**). A photo of a young woman in uniform is dated **October 1944, Moscow**. On **June 25, 1945**, six weeks after Victory Day, a photo of Lyusiena with eleven-year-old Inna was sent from Moscow \"To dear Tolik and Sarochka from papa, grandmother and Innochka.\"\n\nHer death certificate lists her occupation as homemaker. In later years she lived close to her daughters. A back from January 1948 is inscribed \"To the dearest, best, most beloved mommy,\" and a 1967 army photo from her grandson Zhenya reads \"To my beloved grandmother.\" In August 1978 she was photographed with baby Alec. One of her photos carries her name in Latin letters, \"LYUSIENA … POVOLOTSKAYA,\" probably from US immigration paperwork, from the years after the family came to America. She outlived her husband and lived to see her daughters and grandchildren settled in San Francisco.",
+      "highlights": [
+        "Born Feb 17, 1904 in Ukraine; died Sep 9, 2001 in San Francisco, aged 97",
+        "With Yefim ('Fima') in Kherson in 1925; mother of Valentina and Inna",
+        "Wrote in June 1942: 'For comparison with the good, dear past'",
+        "In Moscow in October 1944 and June 1945",
+        "Photographed in military uniform with medals; wartime service probable"
+      ],
+      "bio_sources": [
+        "Lyusiena Povolotskaya's death certificate (Anatoly email, Nov 11, 2020)",
+        "Album backs 018a, 152a, 115a, 122a, 030a, 050a and uniform photos 015, 027, 030, 031 (Anatoly Drive share, Dec 24, 2026)",
+        "Alec, Dec 23, 2026"
       ]
     },
     {
@@ -251,9 +338,31 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Father of Yakov B. Nisenbaum, born in Belarus. Yakov's patronymic Borisovich confirms he was Yakov's father. No other details were found. Source: Yakov's death certificate; Alec, Dec 23 2026. Confidence: confirmed.",
-      "photos": [],
-      "birth_place": "Belarus"
+      "biography": "**Boris Nisenbaum** was the father of Yakov Borisovich Nisenbaum, Alec's maternal grandfather, and so Alec's great-grandfather. Yakov's death certificate names his parents as Boris Nisenbaum and Faina Katsnelson, both born in Belarus. Yakov's patronymic, *Borisovich*, confirms that Boris was his father.\n\nNo dates, town or occupation have been found for Boris. Yakov was born on February 6, 1929, so Boris was probably born around the turn of the twentieth century, but that is an estimate.\n\nThe strongest geographic lead is **Bobruysk**, a city on the Berezina downstream from Borisov. JewishGen's Belarus records show the surnames Nisenbaum and Katsnelson concentrated in Bobruysk and the nearby Jewish farming colonies of Shchedrin and Lyubonichi, and even a marriage between the two families there in 1908. Bobruysk was a timber and railway city that was about 60 percent Jewish in 1897. None of these records has been tied to Boris himself, so Bobruysk is a **possible lead**, not a finding.\n\nBoris was a young man through the First World War, the revolutions and the Polish–Soviet War, and a father in the Soviet 1930s. When Germany invaded in June 1941, Yakov was twelve. Belarus lost a huge share of its population, and its Jewish communities were almost entirely destroyed. Many families escaped by evacuating east. Whether Boris served at the front or left with Faina and Yakov is unknown, and is a question for Natalia.",
+      "photos": [
+        {
+          "src": "photos/people/boris_nisenbaum.jpg",
+          "caption": "No known photo; period image of Belarus, early 1900s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "birth_place": "Belarus",
+      "bio_markdown": "**Boris Nisenbaum** was the father of Yakov Borisovich Nisenbaum, Alec's maternal grandfather, and so Alec's great-grandfather. Yakov's death certificate names his parents as Boris Nisenbaum and Faina Katsnelson, both born in Belarus. Yakov's patronymic, *Borisovich*, confirms that Boris was his father.\n\nNo dates, town or occupation have been found for Boris. Yakov was born on February 6, 1929, so Boris was probably born around the turn of the twentieth century, but that is an estimate.\n\nThe strongest geographic lead is **Bobruysk**, a city on the Berezina downstream from Borisov. JewishGen's Belarus records show the surnames Nisenbaum and Katsnelson concentrated in Bobruysk and the nearby Jewish farming colonies of Shchedrin and Lyubonichi, and even a marriage between the two families there in 1908. Bobruysk was a timber and railway city that was about 60 percent Jewish in 1897. None of these records has been tied to Boris himself, so Bobruysk is a **possible lead**, not a finding.\n\nBoris was a young man through the First World War, the revolutions and the Polish–Soviet War, and a father in the Soviet 1930s. When Germany invaded in June 1941, Yakov was twelve. Belarus lost a huge share of its population, and its Jewish communities were almost entirely destroyed. Many families escaped by evacuating east. Whether Boris served at the front or left with Faina and Yakov is unknown, and is a question for Natalia.",
+      "highlights": [
+        "Father of Yakov Nisenbaum, born in Belarus",
+        "Confirmed by Yakov's patronymic Borisovich",
+        "Bobruysk is the strongest lead for the family's home town (possible lead)",
+        "No dates or occupation found"
+      ],
+      "bio_sources": [
+        "Yakov Nisenbaum's death certificate (Anatoly email, Nov 11, 2020)",
+        "Alec, Dec 23, 2026",
+        "JewishGen Belarus records and YIVO Encyclopedia, Bobruisk (research/jewishgen/deeper-2026-12-24.md)"
+      ]
     },
     {
       "id": "faina_katsnelson",
@@ -268,9 +377,30 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Mother of Yakov B. Nisenbaum, born in Belarus. No other details were found. Source: Yakov's death certificate. Confidence: confirmed.",
-      "photos": [],
-      "birth_place": "Belarus"
+      "biography": "**Faina Katsnelson** was the mother of Yakov Borisovich Nisenbaum and the wife of Boris Nisenbaum, and so Alec's great-grandmother. Yakov's death certificate names her and says she was born in Belarus.\n\nNothing more is recorded about her: no dates, town or occupation. Since Yakov was born in 1929, Faina was probably born in the first decades of the twentieth century, but that is only an estimate.\n\nKatsnelson was a common Jewish surname in eastern Belarus, especially around **Bobruysk**, where JewishGen records show many Katsnelson families in the town and in the nearby farming colonies of Lyubonichi, Shchedrin and Parichi. A 1908 Bobruysk marriage joined a Katsnelson groom and a Nisenbaum bride. That makes Bobruysk a **possible lead** for Faina's home, but no record ties her to it.\n\nFaina's generation of Jewish women in Belarus lived through the end of the empire, the Soviet remaking of daily life, and then the German invasion of 1941. For Jewish families in Belarus, survival often depended on evacuating east before the occupiers arrived. Whether Faina and her son Yakov escaped, and what became of her afterward, are questions for Natalia. Her name survives on her son's death certificate, issued in San Francisco in 2018.",
+      "photos": [
+        {
+          "src": "photos/people/faina_katsnelson.jpg",
+          "caption": "No known photo; period image of Belarus, early 1900s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "birth_place": "Belarus",
+      "bio_markdown": "**Faina Katsnelson** was the mother of Yakov Borisovich Nisenbaum and the wife of Boris Nisenbaum, and so Alec's great-grandmother. Yakov's death certificate names her and says she was born in Belarus.\n\nNothing more is recorded about her: no dates, town or occupation. Since Yakov was born in 1929, Faina was probably born in the first decades of the twentieth century, but that is only an estimate.\n\nKatsnelson was a common Jewish surname in eastern Belarus, especially around **Bobruysk**, where JewishGen records show many Katsnelson families in the town and in the nearby farming colonies of Lyubonichi, Shchedrin and Parichi. A 1908 Bobruysk marriage joined a Katsnelson groom and a Nisenbaum bride. That makes Bobruysk a **possible lead** for Faina's home, but no record ties her to it.\n\nFaina's generation of Jewish women in Belarus lived through the end of the empire, the Soviet remaking of daily life, and then the German invasion of 1941. For Jewish families in Belarus, survival often depended on evacuating east before the occupiers arrived. Whether Faina and her son Yakov escaped, and what became of her afterward, are questions for Natalia. Her name survives on her son's death certificate, issued in San Francisco in 2018.",
+      "highlights": [
+        "Mother of Yakov Nisenbaum, born in Belarus",
+        "Wife of Boris Nisenbaum",
+        "Bobruysk area is a possible lead for the Katsnelson family",
+        "No dates or occupation found"
+      ],
+      "bio_sources": [
+        "Yakov Nisenbaum's death certificate (Anatoly email, Nov 11, 2020)",
+        "JewishGen Belarus records (research/jewishgen/deeper-2026-12-24.md)"
+      ]
     },
     {
       "id": "alexander_savelev",
@@ -285,11 +415,30 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Father of Svetlana Nisenbaum, born in Russia. The certificate spelling is SAVELEV. Alec's oral form Savelyev is an alternate only. No other details were found. Source: Svetlana's death certificate. Confidence: confirmed.",
-      "photos": [],
+      "biography": "**Alexander Savelev** was the father of Svetlana Alexandrovna Nisenbaum (née Saveleva), Alec's maternal grandmother, and so Alec's great-grandfather. Svetlana's death certificate names her father as Alexander Savelev and says he was born in **Russia**. Svetlana's patronymic, *Alexandrovna*, confirms that Alexander was her father. The certificate spelling is Savelev; Alec's oral form Savelyev is an alternate only.\n\nNo dates, town or occupation have been found for him. Svetlana was born on February 28, 1931, so Alexander was probably born around the early twentieth century, but that is an estimate.\n\nThe Savelev line is the Russian thread in Alec's family. Svetlana's mother, Fekla, was born in Ukraine, and the couple's daughter was born in Ukraine according to her certificate. So Alexander may have moved from Russia to Ukraine at some point, but records don't say. Unlike the Mazo, Pavolotsky and Nisenbaum lines, the Savelev name is a common Russian surname and does not point to a Jewish family. This fits Alec's DNA results, which show about 27 percent Central and Eastern European ancestry alongside 72.8 percent Ashkenazi Jewish.\n\nAlexander's generation lived through the First World War, the Revolution, the Civil War and the Soviet 1930s. What happened to him in the Second World War is unknown. His name is preserved on his daughter's death certificate, issued in San Francisco in 2014.",
+      "photos": [
+        {
+          "src": "photos/people/alexander_savelev.jpg",
+          "caption": "No known photo",
+          "credit": "",
+          "placeholder": true,
+          "portrait": true
+        }
+      ],
       "birth_place": "Russia",
       "alternate_spellings": [
         "Savelyev (Alec's oral spelling, a guess)"
+      ],
+      "bio_markdown": "**Alexander Savelev** was the father of Svetlana Alexandrovna Nisenbaum (née Saveleva), Alec's maternal grandmother, and so Alec's great-grandfather. Svetlana's death certificate names her father as Alexander Savelev and says he was born in **Russia**. Svetlana's patronymic, *Alexandrovna*, confirms that Alexander was her father. The certificate spelling is Savelev; Alec's oral form Savelyev is an alternate only.\n\nNo dates, town or occupation have been found for him. Svetlana was born on February 28, 1931, so Alexander was probably born around the early twentieth century, but that is an estimate.\n\nThe Savelev line is the Russian thread in Alec's family. Svetlana's mother, Fekla, was born in Ukraine, and the couple's daughter was born in Ukraine according to her certificate. So Alexander may have moved from Russia to Ukraine at some point, but records don't say. Unlike the Mazo, Pavolotsky and Nisenbaum lines, the Savelev name is a common Russian surname and does not point to a Jewish family. This fits Alec's DNA results, which show about 27 percent Central and Eastern European ancestry alongside 72.8 percent Ashkenazi Jewish.\n\nAlexander's generation lived through the First World War, the Revolution, the Civil War and the Soviet 1930s. What happened to him in the Second World War is unknown. His name is preserved on his daughter's death certificate, issued in San Francisco in 2014.",
+      "highlights": [
+        "Father of Svetlana Nisenbaum, born in Russia",
+        "Confirmed by Svetlana's patronymic Alexandrovna",
+        "The Russian thread in Alec's ancestry",
+        "No dates, town or occupation found"
+      ],
+      "bio_sources": [
+        "Svetlana Nisenbaum's death certificate (Anatoly email, Nov 11, 2020)",
+        "Alec, Dec 23, 2026"
       ]
     },
     {
@@ -305,9 +454,29 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Mother of Svetlana Nisenbaum, born in Ukraine. Her maiden name was recorded as unknown. No other details were found. Source: Svetlana's death certificate. Confidence: confirmed.",
-      "photos": [],
-      "birth_place": "Ukraine"
+      "biography": "**Fekla** was the mother of Svetlana Alexandrovna Nisenbaum and the wife of Alexander Savelev, and so Alec's great-grandmother. Svetlana's death certificate names her, says she was born in **Ukraine**, and records her maiden name as **unknown**. So even her family surname is lost for now.\n\nNo dates, town or occupation have been found for her. Since Svetlana was born in 1931, Fekla was probably born in the early twentieth century, but that is an estimate.\n\nFekla is an old Russian and Ukrainian given name, from the Greek Thekla, and was common among Orthodox Christian families in the nineteenth and early twentieth centuries. That suggests, but does not prove, that Fekla came from a Slavic Christian family rather than a Jewish one. Together with her husband Alexander, born in Russia, she represents the Eastern Slavic side of Alec's mother's family.\n\nFekla's generation of Ukrainian women lived through the First World War, the Civil War, the famine of 1921–22 and the Soviet collectivization and famine of 1932–33, the year after Svetlana was born. Records don't say where she lived or how she fared. Finding her maiden name would open a whole new branch of the tree, and Natalia may be the one who remembers it.",
+      "photos": [
+        {
+          "src": "photos/people/fekla.jpg",
+          "caption": "No known photo; period image of Ukraine, early 1900s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "birth_place": "Ukraine",
+      "bio_markdown": "**Fekla** was the mother of Svetlana Alexandrovna Nisenbaum and the wife of Alexander Savelev, and so Alec's great-grandmother. Svetlana's death certificate names her, says she was born in **Ukraine**, and records her maiden name as **unknown**. So even her family surname is lost for now.\n\nNo dates, town or occupation have been found for her. Since Svetlana was born in 1931, Fekla was probably born in the early twentieth century, but that is an estimate.\n\nFekla is an old Russian and Ukrainian given name, from the Greek Thekla, and was common among Orthodox Christian families in the nineteenth and early twentieth centuries. That suggests, but does not prove, that Fekla came from a Slavic Christian family rather than a Jewish one. Together with her husband Alexander, born in Russia, she represents the Eastern Slavic side of Alec's mother's family.\n\nFekla's generation of Ukrainian women lived through the First World War, the Civil War, the famine of 1921–22 and the Soviet collectivization and famine of 1932–33, the year after Svetlana was born. Records don't say where she lived or how she fared. Finding her maiden name would open a whole new branch of the tree, and Natalia may be the one who remembers it.",
+      "highlights": [
+        "Mother of Svetlana Nisenbaum, born in Ukraine",
+        "Maiden name recorded as unknown",
+        "Probably from a Slavic family (inference from the given name)",
+        "No dates, town or occupation found"
+      ],
+      "bio_sources": [
+        "Svetlana Nisenbaum's death certificate (Anatoly email, Nov 11, 2020)"
+      ]
     },
     {
       "id": "mikhail_mazo",
@@ -412,8 +581,17 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Mikhail Lazarevich Mazo was born in 1920 in Borisov, the son of Leizer. Photo backs place him in Saratov in January and August 1942. Whether he was studying at the Saratov Military Medical Faculty is probable, not proven. Award notes record him as a captain with Stalin's commendation, Order No. 317, on 29 March 1945, with the 3rd Belorussian Front southwest of Königsberg. Postwar certificates place him with the 576th Separate Bridge-Building Battalion of the MVD in December 1948, in Novocherkassk in August 1951, and as a major of the medical service by 8 November 1953. Later certificates name units в/ч 74296 and в/ч 75511. By 11 April 1970 he was a lieutenant colonel of the medical service. A medal signed by General Skorodumov probably places him with the 5th Guards Tank Army; that unit link is probable. He was retired in Gomel by July 1980 and still alive there on 24 July 1985. He died between that date and 1988 or earlier; the window is inferred, and the place is unknown. His mother's name is unknown. Sources: Rosenbloom; Alec, Dec 23 2026; album backs; award certificates. Confidence: ranks and dated postings confirmed; Saratov medical training and the 1970 army link probable; death window inferred.",
+      "biography": "**Mikhail Lazarevich Mazo** (wartime papers sometimes spell the patronymic *Lazorevich*), Alec's paternal grandfather, was born in **1920 in Borisov**, Belarus, the son of Leizer Shmuyilovich Mazo. His mother is not named in any record found so far. He was seventeen when his father was arrested in August 1937 and shot as an \"enemy of the people.\"\n\nBy **January 22, 1942** he was in **Saratov** on the Volga, in uniform, and he sent a portrait home: \"To my dear mommy and relatives, from Misha who loves them.\" On **August 17, 1942** he wrote again: \"To my dear parents, Valya, Simochka(?) and Vovochka(?), from Misha.\" The name Valya shows he already knew Valentina Povolotskaya by then. The Saratov Medical Institute had a wartime Military Medical Faculty that trained 1,336 military doctors, and the city was a hub of evacuation hospitals. Mikhail was very likely studying or serving there (**probable**).\n\nBy the spring of 1945 **Captain of Medical Service** Mikhail Mazo was with the 3rd Belorussian Front (field post в/ч 71126). His commendation cites Stalin's **Order No. 317 of March 29, 1945**, for the destruction of the encircled German forces southwest of Königsberg in East Prussia, the Heiligenbeil pocket. In 1946 he received the Medal \"For Victory over Germany.\"\n\nAfter the war Mikhail stayed in the army for about a quarter-century, and the family moved with his postings, as Alec remembers. His certificates trace the route: the **576th Separate Bridge-Building Battalion of the MVD** in December 1948; **Novocherkassk** in August 1951, where he was photographed with young Genya; **Major of Medical Service** by November 8, 1953; units в/ч 74296 (1958) and в/ч 75511 (1963–1968). He and Valentina, also a physician, raised their sons Yevgeny and Anatoly in this garrison world. By **April 11, 1970** he was a **Lieutenant Colonel of Medical Service**. The general who signed that medal, Guards Maj. Gen. Skorodumov, was deputy commander of the 5th Guards Tank Army in Bobruysk, so Mikhail was probably serving in Belarus by then (**probable**).\n\nHe retired to **Gomel**. He received veterans' medals in Gomel in July 1980 and on **July 24, 1985**. In the summer of 1978 he held his month-old grandson Alec; the back of the photo reads \"25 July 1978. Grandfather with grandson. Both very serious.\" Alec remembers that he died in 1988 or earlier, so his death falls between July 1985 and 1988. Alec's son Michael is named for him.",
       "photos": [
+        {
+          "src": "photos/people/mikhail_mazo.jpg",
+          "caption": "Mikhail Lazarevich Mazo, Major of the Medical Service, 1953 (album 003 \"Papa\")",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        },
         {
           "src": "photos/004-mikhail-mazo-captain-with-order.jpg",
           "caption": "Mikhail Mazo in uniform, with an order. The faded back names a captain of the medical service.",
@@ -442,7 +620,20 @@
       "alternate_spellings": [
         "Mikhail Lazorevich Mazo (Alec's oral spelling, a guess)"
       ],
-      "father": "lazar_mazo"
+      "father": "lazar_mazo",
+      "bio_markdown": "**Mikhail Lazarevich Mazo** (wartime papers sometimes spell the patronymic *Lazorevich*), Alec's paternal grandfather, was born in **1920 in Borisov**, Belarus, the son of Leizer Shmuyilovich Mazo. His mother is not named in any record found so far. He was seventeen when his father was arrested in August 1937 and shot as an \"enemy of the people.\"\n\nBy **January 22, 1942** he was in **Saratov** on the Volga, in uniform, and he sent a portrait home: \"To my dear mommy and relatives, from Misha who loves them.\" On **August 17, 1942** he wrote again: \"To my dear parents, Valya, Simochka(?) and Vovochka(?), from Misha.\" The name Valya shows he already knew Valentina Povolotskaya by then. The Saratov Medical Institute had a wartime Military Medical Faculty that trained 1,336 military doctors, and the city was a hub of evacuation hospitals. Mikhail was very likely studying or serving there (**probable**).\n\nBy the spring of 1945 **Captain of Medical Service** Mikhail Mazo was with the 3rd Belorussian Front (field post в/ч 71126). His commendation cites Stalin's **Order No. 317 of March 29, 1945**, for the destruction of the encircled German forces southwest of Königsberg in East Prussia, the Heiligenbeil pocket. In 1946 he received the Medal \"For Victory over Germany.\"\n\nAfter the war Mikhail stayed in the army for about a quarter-century, and the family moved with his postings, as Alec remembers. His certificates trace the route: the **576th Separate Bridge-Building Battalion of the MVD** in December 1948; **Novocherkassk** in August 1951, where he was photographed with young Genya; **Major of Medical Service** by November 8, 1953; units в/ч 74296 (1958) and в/ч 75511 (1963–1968). He and Valentina, also a physician, raised their sons Yevgeny and Anatoly in this garrison world. By **April 11, 1970** he was a **Lieutenant Colonel of Medical Service**. The general who signed that medal, Guards Maj. Gen. Skorodumov, was deputy commander of the 5th Guards Tank Army in Bobruysk, so Mikhail was probably serving in Belarus by then (**probable**).\n\nHe retired to **Gomel**. He received veterans' medals in Gomel in July 1980 and on **July 24, 1985**. In the summer of 1978 he held his month-old grandson Alec; the back of the photo reads \"25 July 1978. Grandfather with grandson. Both very serious.\" Alec remembers that he died in 1988 or earlier, so his death falls between July 1985 and 1988. Alec's son Michael is named for him.",
+      "highlights": [
+        "Born 1920 in Borisov; his father Leizer was executed in 1937–38",
+        "In uniform in Saratov in 1942, writing to 'Valya'",
+        "Captain of Medical Service; Stalin's commendation, Order No. 317, March 29, 1945, East Prussia",
+        "Career army doctor: MVD bridge battalion 1948, Novocherkassk 1951, major by 1953, lieutenant colonel by 1970",
+        "Retired in Gomel; alive July 24, 1985; held baby Alec in July 1978"
+      ],
+      "bio_sources": [
+        "Award certificates WA0000–WA0009 and album backs 002a, 005a, 063a, 137a (Anatoly Drive share, Dec 24, 2026; research/anatoly-drive-2026-12-24/notes.md)",
+        "Alexander Rosenbloom, 'Врачи-фронтовики из города Борисова' (rosenbloom.info/doctors/doctors.html)",
+        "Alec, Dec 23, 2026; Stalin Order No. 317 text (soldat.ru/doc/vgk/317.html)"
+      ]
     },
     {
       "id": "valentina_mazo",
@@ -502,8 +693,17 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Valentina Mazo, née Povolotskaya, was born Mar 2, 1924 in Ukraine and died Jul 30, 2019 in San Francisco, aged 95. A 1925 photo-back note that she was 1 year and 5 months old on 4 Aug 1925 independently points to a birth around March 1924. She was a physician, with a doctorate, and the certificate records 50 years in the profession. Photo backs place the family in Kherson in 1925 and in Kyiv in 1939–1940. A portrait back dates December 1943; the place may be Odessa, but that reading is uncertain. She moved between cities with her husband Mikhail's army postings and immigrated after the family's 1991 arrival. The certificate also says she had been in the US since 1944; that date is treated as unreliable. She lived in San Francisco 27 years and was buried at Home of Peace Cemetery, Colma, on Aug 2, 2019. Parents: Yefim Povolotsky and Lyusiena Golubov. Medical school and awards were not found. The patronymic Efimovna comes from Alec and is not on the certificate. Sources: death certificate; Alec, Dec 23 2026; Mazo family album. Confidence: confirmed, except the 1944 date and the uncertain place on the 1943 photo.",
+      "biography": "**Valentina Efimovna Mazo (née Povolotskaya)**, Alec's paternal grandmother, was born on **March 2, 1924, in Ukraine**, the elder daughter of Yefim (Khaim Abramovich) Povolotsky and Lyusiena Golubova. She died in San Francisco on **July 30, 2019**, aged 95, and was buried at Home of Peace Cemetery in Colma on August 2, 2019. Her death certificate lists her as a **physician**, with a doctorate and 50 years in the profession.\n\nThe earliest picture of her is a toddler portrait from **Kherson**, dated August 4, 1925, and marked \"1 year and 5 months from birth,\" which independently confirms a March 1924 birth and makes Kherson a plausible birthplace. It was sent \"To beloved and good Uncle Iosif and Aunt Sonya,\" and ends with a playful \"Well, well, well! ha-ha-ha!\" It is signed from \"Valya\" with a surname that seems to read *Gubovich*, which nobody has yet explained. As a girl she was photographed in **Kharkov**, and in **Kyiv in April 1939** and **1940**, where she is shown at a piano.\n\nShe was seventeen when Germany invaded in 1941. A portrait is dated **December 1943**, with a place that may read Odessa. By August 1942 Mikhail Mazo was writing from Saratov to \"Valya,\" so the two already knew each other in the middle of the war. Records don't say when or where they married.\n\nAs Mikhail's wife, Valentina moved from city to city with his army postings, practicing medicine herself, as Alec remembers. The album places the family in **Novocherkassk** in 1951. Their sons were **Yevgeny** (Genya), probably born around 1952–53, and **Anatoly**, born in 1956. Later the family settled in Gomel. In August 1978 she was photographed with her grandson Alec.\n\nAfter the family's emigration in 1991, Valentina came to the United States and lived in San Francisco for 27 years, near her mother Lyusiena and her sister Inna. (Her certificate says she had been in the US since 1944, which is treated as a clerk's error.) On May 28, 2001, someone wrote to her \"To my dear little sister Valechka, from me, your children and grandson.\" Who that \"little sister\" was is an open question. On March 2, 2019, Alec wrote in his journal: \"Today is my grandmother's 95th birthday.\"",
       "photos": [
+        {
+          "src": "photos/people/valentina_mazo.jpg",
+          "caption": "Valentina Efimovna Mazo, later portrait (album 168 \"Mama\")",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        },
         {
           "src": "photos/168-valentina-mazo-later-portrait.jpg",
           "caption": "Valentina Mazo. The album labels the photograph “Mama.”",
@@ -526,6 +726,19 @@
       "alternate_spellings": [
         "Valentina Efimovna Pavolotskaya (Alec's oral spelling, a guess)",
         "Valentina Efimovna (patronymic from Alec, not on the certificate)"
+      ],
+      "bio_markdown": "**Valentina Efimovna Mazo (née Povolotskaya)**, Alec's paternal grandmother, was born on **March 2, 1924, in Ukraine**, the elder daughter of Yefim (Khaim Abramovich) Povolotsky and Lyusiena Golubova. She died in San Francisco on **July 30, 2019**, aged 95, and was buried at Home of Peace Cemetery in Colma on August 2, 2019. Her death certificate lists her as a **physician**, with a doctorate and 50 years in the profession.\n\nThe earliest picture of her is a toddler portrait from **Kherson**, dated August 4, 1925, and marked \"1 year and 5 months from birth,\" which independently confirms a March 1924 birth and makes Kherson a plausible birthplace. It was sent \"To beloved and good Uncle Iosif and Aunt Sonya,\" and ends with a playful \"Well, well, well! ha-ha-ha!\" It is signed from \"Valya\" with a surname that seems to read *Gubovich*, which nobody has yet explained. As a girl she was photographed in **Kharkov**, and in **Kyiv in April 1939** and **1940**, where she is shown at a piano.\n\nShe was seventeen when Germany invaded in 1941. A portrait is dated **December 1943**, with a place that may read Odessa. By August 1942 Mikhail Mazo was writing from Saratov to \"Valya,\" so the two already knew each other in the middle of the war. Records don't say when or where they married.\n\nAs Mikhail's wife, Valentina moved from city to city with his army postings, practicing medicine herself, as Alec remembers. The album places the family in **Novocherkassk** in 1951. Their sons were **Yevgeny** (Genya), probably born around 1952–53, and **Anatoly**, born in 1956. Later the family settled in Gomel. In August 1978 she was photographed with her grandson Alec.\n\nAfter the family's emigration in 1991, Valentina came to the United States and lived in San Francisco for 27 years, near her mother Lyusiena and her sister Inna. (Her certificate says she had been in the US since 1944, which is treated as a clerk's error.) On May 28, 2001, someone wrote to her \"To my dear little sister Valechka, from me, your children and grandson.\" Who that \"little sister\" was is an open question. On March 2, 2019, Alec wrote in his journal: \"Today is my grandmother's 95th birthday.\"",
+      "highlights": [
+        "Born Mar 2, 1924 in Ukraine; died Jul 30, 2019 in San Francisco, aged 95",
+        "Physician with 50 years in the profession",
+        "Toddler in Kherson in 1925; girlhood in Kharkov; Kyiv in 1939–40",
+        "Moved with husband Mikhail's army postings",
+        "Lived in San Francisco 27 years; buried at Home of Peace, Colma"
+      ],
+      "bio_sources": [
+        "Valentina Mazo's death certificate (Anatoly email, Nov 11, 2020)",
+        "Album backs 169a, 135a, 132a, 133a, 019a, 002a, 162a (Anatoly Drive share, Dec 24, 2026)",
+        "Alec, Dec 23, 2026; Alec's journal, Mar 2, 2019"
       ]
     },
     {
@@ -556,8 +769,17 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Inna Povolotskaya was born Sep 12, 1933 in Ukraine and died May 30, 2015 in San Francisco, aged 81. She was a design engineer in electronics, with a bachelor's degree and 40 years in the profession. She was divorced and buried at Home of Peace. Parents: Yefim Povolotsky and Lyusiena Golubova, so she was Valentina's sister. A 1945 album photograph shows her with Lyusiena in Moscow. Sources: death certificate; Mazo family album. Confidence: confirmed.",
+      "biography": "**Inna Povolotskaya**, Alec's great-aunt, was born on **September 12, 1933, in Ukraine**, the younger daughter of Yefim (Khaim Abramovich) Povolotsky and Lyusiena Golubova, and the sister of Valentina. She died in San Francisco on **May 30, 2015**, aged 81, and is buried at Home of Peace Cemetery in Colma. Her death certificate lists her as a **design engineer in electronics**, with a bachelor's degree and 40 years in the profession, and as divorced. Her nephew Anatoly was the informant.\n\nInna was born around the time the family was probably living in Kharkov, and she grew up in Kyiv, where her sister was photographed in 1939 and 1940. She was seven when Germany invaded in 1941. Where she and her mother spent the first war years is not recorded. By the end of the war they were in **Moscow**: on **June 25, 1945**, a photograph of Lyusiena and Inna was sent \"To dear Tolik and Sarochka from papa, grandmother and Innochka.\" Inna was eleven.\n\nLike many young Soviet women of the postwar years, Inna trained as an engineer. The Soviet Union pushed hard to educate engineers in the 1950s, and electronics was a growing field tied to industry and defense. Records don't say where she studied or worked.\n\nThe album shows Inna as a girl with her sister Valentina, and later as a woman in the 1970s and 1980s. One of Valentina's photos is dedicated \"To my most beloved mommy and Innushka,\" a sign of how close the sisters and their mother were. Inna later lived in San Francisco near her mother and sister. She was the informant on her mother Lyusiena's death certificate in 2001, the daughter who handled the paperwork at the end of her mother's ninety-seven years.",
       "photos": [
+        {
+          "src": "photos/people/inna_povolotskaya.jpg",
+          "caption": "Inna Povolotskaya, later (album 100 \"Inna\")",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        },
         {
           "src": "photos/100-inna-pavolotskaya-later.jpg",
           "caption": "Inna Povolotskaya. The album labels the photograph “Inna.”",
@@ -576,7 +798,20 @@
       ],
       "birth": "1933-09-12",
       "death": "2015-05-30",
-      "birth_place": "Ukraine"
+      "birth_place": "Ukraine",
+      "bio_markdown": "**Inna Povolotskaya**, Alec's great-aunt, was born on **September 12, 1933, in Ukraine**, the younger daughter of Yefim (Khaim Abramovich) Povolotsky and Lyusiena Golubova, and the sister of Valentina. She died in San Francisco on **May 30, 2015**, aged 81, and is buried at Home of Peace Cemetery in Colma. Her death certificate lists her as a **design engineer in electronics**, with a bachelor's degree and 40 years in the profession, and as divorced. Her nephew Anatoly was the informant.\n\nInna was born around the time the family was probably living in Kharkov, and she grew up in Kyiv, where her sister was photographed in 1939 and 1940. She was seven when Germany invaded in 1941. Where she and her mother spent the first war years is not recorded. By the end of the war they were in **Moscow**: on **June 25, 1945**, a photograph of Lyusiena and Inna was sent \"To dear Tolik and Sarochka from papa, grandmother and Innochka.\" Inna was eleven.\n\nLike many young Soviet women of the postwar years, Inna trained as an engineer. The Soviet Union pushed hard to educate engineers in the 1950s, and electronics was a growing field tied to industry and defense. Records don't say where she studied or worked.\n\nThe album shows Inna as a girl with her sister Valentina, and later as a woman in the 1970s and 1980s. One of Valentina's photos is dedicated \"To my most beloved mommy and Innushka,\" a sign of how close the sisters and their mother were. Inna later lived in San Francisco near her mother and sister. She was the informant on her mother Lyusiena's death certificate in 2001, the daughter who handled the paperwork at the end of her mother's ninety-seven years.",
+      "highlights": [
+        "Born Sep 12, 1933 in Ukraine; died May 30, 2015 in San Francisco, aged 81",
+        "Electronics design engineer, 40 years in the profession",
+        "With her mother Lyusiena in Moscow on June 25, 1945",
+        "Informant on her mother's 2001 death certificate",
+        "Buried at Home of Peace, Colma"
+      ],
+      "bio_sources": [
+        "Inna Povolotskaya's death certificate (Anatoly email, Nov 11, 2020)",
+        "Album back 122a and photos 045, 057, 100 (Anatoly Drive share, Dec 24, 2026)",
+        "Lyusiena's death certificate (informant Inna)"
+      ]
     },
     {
       "id": "yakov_nisenbaum",
@@ -616,13 +851,36 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Yakov B. Nisenbaum was born Feb 6, 1929 in Belarus; one biography note says Feb 8. He died Dec 1, 2018 in San Francisco, aged 89, and was buried at Home of Peace Cemetery, Colma, on Dec 4, 2018. He was a transportation engineer, with a bachelor's degree and 40 years in the profession, and had been in the US 25 years. Parents: Boris Nisenbaum and Faina Katsnelson. After Svetlana died in 2014 he married Lyubov I. Stelmach. WWII or childhood wartime experience was not found. The patronymic Borisovich comes from Alec; the certificate gives only the middle initial B. Source: death certificate. Confidence: confirmed.",
-      "photos": [],
+      "biography": "**Yakov Borisovich Nisenbaum**, Alec's maternal grandfather, was born on **February 6, 1929, in Belarus**, the son of Boris Nisenbaum and Faina Katsnelson. (One biography note gives February 8.) He died in San Francisco on **December 1, 2018**, aged 89, and was buried at Home of Peace Cemetery in Colma on December 4. His death certificate lists him as a **transportation engineer**, with a bachelor's degree and 40 years in the profession.\n\nYakov was born at the end of the 1920s, as Stalin's first Five-Year Plan began to reshape Soviet life. He was twelve when Germany invaded the Soviet Union in June 1941. Belarus suffered the highest proportional wartime losses of any Soviet republic, and its Jewish communities were almost completely destroyed in 1941–42. For a Jewish boy in Belarus, survival usually meant evacuation east, by train or cart, into the Soviet interior. Records don't say what happened to Yakov and his parents, and that is a question for Natalia.\n\nAfter the war Yakov trained as an engineer. He married **Svetlana Alexandrovna Saveleva**, born in 1931, and they raised two children: **Natalia**, born March 3, 1955, and her younger brother **Valeriy**. The family lived in Gomel, where Natalia and Anatoly Mazo met. None of the folders Anatoly shared contained photos clearly labeled as Yakov or Svetlana, so their early years are known mainly from documents.\n\nYakov's certificate says he had been in the United States for 25 years, which points to immigration around 1993, after his daughter's family arrived in 1991. He lived in San Francisco. Svetlana died on December 27, 2014. Afterward Yakov married **Lyubov I. Stelmach**, who was his spouse and the informant on his certificate.\n\nIn the fall of 2018 Alec wrote that his grandfather had had a major stroke and was in the hospital. On December 3, 2018, he wrote: \"Granpa died on Saturday and burial is on Tuesday, Dec 4th.\"",
+      "photos": [
+        {
+          "src": "photos/people/yakov_nisenbaum.jpg",
+          "caption": "No known photo; period image of Belarus, 1930s–1950s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "birth": "1929-02-06",
       "death": "2018-12-01",
       "birth_place": "Belarus",
       "alternate_spellings": [
         "Yakov Borisovich Nisenbaum (patronymic from Alec; certificate gives only middle initial B.)"
+      ],
+      "bio_markdown": "**Yakov Borisovich Nisenbaum**, Alec's maternal grandfather, was born on **February 6, 1929, in Belarus**, the son of Boris Nisenbaum and Faina Katsnelson. (One biography note gives February 8.) He died in San Francisco on **December 1, 2018**, aged 89, and was buried at Home of Peace Cemetery in Colma on December 4. His death certificate lists him as a **transportation engineer**, with a bachelor's degree and 40 years in the profession.\n\nYakov was born at the end of the 1920s, as Stalin's first Five-Year Plan began to reshape Soviet life. He was twelve when Germany invaded the Soviet Union in June 1941. Belarus suffered the highest proportional wartime losses of any Soviet republic, and its Jewish communities were almost completely destroyed in 1941–42. For a Jewish boy in Belarus, survival usually meant evacuation east, by train or cart, into the Soviet interior. Records don't say what happened to Yakov and his parents, and that is a question for Natalia.\n\nAfter the war Yakov trained as an engineer. He married **Svetlana Alexandrovna Saveleva**, born in 1931, and they raised two children: **Natalia**, born March 3, 1955, and her younger brother **Valeriy**. The family lived in Gomel, where Natalia and Anatoly Mazo met. None of the folders Anatoly shared contained photos clearly labeled as Yakov or Svetlana, so their early years are known mainly from documents.\n\nYakov's certificate says he had been in the United States for 25 years, which points to immigration around 1993, after his daughter's family arrived in 1991. He lived in San Francisco. Svetlana died on December 27, 2014. Afterward Yakov married **Lyubov I. Stelmach**, who was his spouse and the informant on his certificate.\n\nIn the fall of 2018 Alec wrote that his grandfather had had a major stroke and was in the hospital. On December 3, 2018, he wrote: \"Granpa died on Saturday and burial is on Tuesday, Dec 4th.\"",
+      "highlights": [
+        "Born Feb 6, 1929 in Belarus; died Dec 1, 2018 in San Francisco, aged 89",
+        "Transportation engineer, 40 years in the profession",
+        "Son of Boris Nisenbaum and Faina Katsnelson",
+        "Father of Natalia and Valeriy",
+        "In the US about 25 years; later married Lyubov Stelmach"
+      ],
+      "bio_sources": [
+        "Yakov Nisenbaum's death certificate (Anatoly email, Nov 11, 2020)",
+        "Alec, Dec 23, 2026; Alec's journal, Dec 3, 2018",
+        "research/biographies.md"
       ]
     },
     {
@@ -653,14 +911,36 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Svetlana Nisenbaum was born Feb 28, 1931 in Ukraine and died Dec 27, 2014 in San Francisco, aged 83. She was buried at Home of Peace Cemetery, Colma, on Dec 30, 2014. She was a mechanical engineer in electronics, with 55 years in the profession, and had been in the US 21 years. Parents: Alexander Savelev, born in Russia, and Fekla, born in Ukraine. The patronymic Alexandrovna comes from Alec and is not on the certificate. Alec's oral form Savelyeva is an alternate only. Source: death certificate. Confidence: confirmed.",
-      "photos": [],
+      "biography": "**Svetlana Alexandrovna Nisenbaum (née Saveleva)**, Alec's maternal grandmother, was born on **February 28, 1931**. Her death certificate gives her birthplace as **Ukraine**, while one list of questions for the family says Russia; the certificate is the primary source. Her parents were Alexander Savelev, born in Russia, and Fekla, born in Ukraine, whose maiden name is unknown. She died in San Francisco on **December 27, 2014**, aged 83, and was buried at Home of Peace Cemetery in Colma on December 30. Her certificate lists her as a **mechanical engineer** in electronics, with 55 years in the profession. The certificate spelling of her maiden name is Savelev(a); Alec's oral form Savelyeva is an alternate only.\n\nSvetlana was born in the early Soviet years, and she was a small child during the famine of 1932–33 in Ukraine. She was ten when Germany invaded in 1941. Records don't say where she and her parents spent the war.\n\nAfter the war Svetlana trained as an engineer, part of a large generation of Soviet women who entered technical professions in the 1950s. She married **Yakov Borisovich Nisenbaum**, and they had two children, **Natalia**, born March 3, 1955, and **Valeriy**. The family lived in Gomel. Her marriage joined a Belarusian Jewish family on Yakov's side with a Russian and Ukrainian family on hers, a mix that shows up decades later in Alec's DNA results.\n\nSvetlana's certificate says she had been in the United States for 21 years, which points to immigration around 1993. She lived in San Francisco, where her husband Yakov was the informant on her death certificate. No photos clearly labeled as Svetlana were found in the folders Anatoly shared.",
+      "photos": [
+        {
+          "src": "photos/people/svetlana_nisenbaum.jpg",
+          "caption": "No known photo; period image of Ukraine, 1930s–1950s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "birth": "1931-02-28",
       "death": "2014-12-27",
       "birth_place": "Ukraine",
       "alternate_spellings": [
         "Maiden name: father recorded as Alexander SAVELEV on her certificate, so Savelev(a); Savelyeva (Alec's oral spelling, a guess)",
         "Svetlana Alexandrovna (patronymic from Alec, not on the certificate)"
+      ],
+      "bio_markdown": "**Svetlana Alexandrovna Nisenbaum (née Saveleva)**, Alec's maternal grandmother, was born on **February 28, 1931**. Her death certificate gives her birthplace as **Ukraine**, while one list of questions for the family says Russia; the certificate is the primary source. Her parents were Alexander Savelev, born in Russia, and Fekla, born in Ukraine, whose maiden name is unknown. She died in San Francisco on **December 27, 2014**, aged 83, and was buried at Home of Peace Cemetery in Colma on December 30. Her certificate lists her as a **mechanical engineer** in electronics, with 55 years in the profession. The certificate spelling of her maiden name is Savelev(a); Alec's oral form Savelyeva is an alternate only.\n\nSvetlana was born in the early Soviet years, and she was a small child during the famine of 1932–33 in Ukraine. She was ten when Germany invaded in 1941. Records don't say where she and her parents spent the war.\n\nAfter the war Svetlana trained as an engineer, part of a large generation of Soviet women who entered technical professions in the 1950s. She married **Yakov Borisovich Nisenbaum**, and they had two children, **Natalia**, born March 3, 1955, and **Valeriy**. The family lived in Gomel. Her marriage joined a Belarusian Jewish family on Yakov's side with a Russian and Ukrainian family on hers, a mix that shows up decades later in Alec's DNA results.\n\nSvetlana's certificate says she had been in the United States for 21 years, which points to immigration around 1993. She lived in San Francisco, where her husband Yakov was the informant on her death certificate. No photos clearly labeled as Svetlana were found in the folders Anatoly shared.",
+      "highlights": [
+        "Born Feb 28, 1931 in Ukraine; died Dec 27, 2014 in San Francisco, aged 83",
+        "Mechanical engineer in electronics, 55 years in the profession",
+        "Daughter of Alexander Savelev and Fekla",
+        "Mother of Natalia and Valeriy",
+        "In the US about 21 years; buried at Home of Peace, Colma"
+      ],
+      "bio_sources": [
+        "Svetlana Nisenbaum's death certificate (Anatoly email, Nov 11, 2020)",
+        "Alec, Dec 23, 2026"
       ]
     },
     {
@@ -671,14 +951,34 @@
       "living": true,
       "facts": [
         {
-          "fact": "Named as Yakov B. Nisenbaum's later spouse on his 2018 death certificate. Not a blood relative of Alec as far as the records show.",
+          "fact": "Named as Yakov Nisenbaum's spouse and informant on his 2018 death certificate; same address, 711 Eddy St #7K, San Francisco",
           "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
           "confidence": "confirmed"
         }
       ],
-      "biography": "",
-      "photos": [],
-      "note": "Not a blood relative of Alec as far as the records show"
+      "biography": "**Lyubov I. Stelmach** was the later wife of Yakov Borisovich Nisenbaum, Alec's maternal grandfather. She is named as his spouse and as the informant on his death certificate in December 2018, and the certificate gives the same San Francisco address for both of them. She married Yakov after his wife Svetlana died on December 27, 2014.\n\nNothing else is recorded about her: no birth date, birthplace, maiden name or occupation. As far as the records show, she is not a blood relative of Alec.\n\nHer middle initial, I., stands for a patronymic, which would tell us her father's name if it were written out. Her surname, Stelmach, is a Ukrainian and Polish occupational name meaning a wheelwright or cartwright.\n\nLyubov shared Yakov's last years in San Francisco, and it was she who gave the details for his death certificate after he died on December 1, 2018. Whether she is still living is not recorded here. Natalia or Valeriy could fill in more about her.",
+      "photos": [
+        {
+          "src": "photos/people/lyubov_stelmach.jpg",
+          "caption": "No known photo; period image of San Francisco, 2000s–2010s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "note": "Not a blood relative of Alec as far as the records show",
+      "bio_markdown": "**Lyubov I. Stelmach** was the later wife of Yakov Borisovich Nisenbaum, Alec's maternal grandfather. She is named as his spouse and as the informant on his death certificate in December 2018, and the certificate gives the same San Francisco address for both of them. She married Yakov after his wife Svetlana died on December 27, 2014.\n\nNothing else is recorded about her: no birth date, birthplace, maiden name or occupation. As far as the records show, she is not a blood relative of Alec.\n\nHer middle initial, I., stands for a patronymic, which would tell us her father's name if it were written out. Her surname, Stelmach, is a Ukrainian and Polish occupational name meaning a wheelwright or cartwright.\n\nLyubov shared Yakov's last years in San Francisco, and it was she who gave the details for his death certificate after he died on December 1, 2018. Whether she is still living is not recorded here. Natalia or Valeriy could fill in more about her.",
+      "highlights": [
+        "Later wife of Yakov Nisenbaum, married after 2014",
+        "Informant on his 2018 death certificate",
+        "Lived with him in San Francisco",
+        "Not a blood relative as far as records show"
+      ],
+      "bio_sources": [
+        "Yakov Nisenbaum's death certificate (Anatoly email, Nov 11, 2020)"
+      ]
     },
     {
       "id": "anatoly_mazo",
@@ -688,13 +988,57 @@
       "living": true,
       "facts": [
         {
-          "fact": "Father of Alec Mazo and Eugene (Yevgeny) Mazo. Son of Mikhail Lazarevich Mazo and Valentina Mazo. Spouse of Natalia Yakovlevna Mazo.",
+          "fact": "Father; born Jul 12, 1956; consultant",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Electrical engineer in the USSR who 'managed a large group of people right before we left'",
+          "source": "Alec biography draft (Alec biography draft)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Immigrated Mar 1991 with Natalia, Alec and Eugene",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Retired May 3, 2024",
+          "source": "Biography timeline notes (Biography timeline notes)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Parents: Mikhail and Valentina Mazo",
           "source": "Alec, Dec 23 2026",
           "confidence": "confirmed"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Anatoly Mikhailovich Mazo**, Alec's father, was born on **July 12, 1956**, the son of Mikhail Lazarevich Mazo, a Soviet Army physician, and Valentina Efimovna Mazo, also a physician. He grew up in a family that moved with his father's army postings and later settled in Gomel. The album has photos of him as a small child in overalls in the late 1950s, as a boy with his brother Genya in the 1960s, and as a young man in a suit in the 1970s.\n\nIn Gomel Anatoly met and married **Natalia Yakovlevna Nisenbaum**, daughter of Yakov and Svetlana. They had two sons, **Alec**, born April 5, 1978, and **Yevgeny** (Genya). A photo from June 24, 1978 shows Anatoly with newborn Alec, captioned \"And this is me with my son.\" In October 1978 a photo of the young family carries a note in a child's voice: \"And this is me and my mom and dad.\"\n\nIn the Soviet Union Anatoly was an **electrical engineer**. Alec describes him as \"a very bright, educated man\" who \"managed a large group of people right before we left.\" In the late 1980s Gomel, less than 130 km from Chernobyl, lived with the aftermath of the 1986 disaster, and Soviet Jewish families began to leave as the USSR opened up.\n\nIn **March 1991** Anatoly, Natalia, Alec and Genya emigrated. They flew through New York's JFK airport to San Antonio, Texas, with, as Alec wrote, \"$500 to share for the four of us.\" Alec remembered \"how nervous my father was.\" After nine months in San Antonio the family moved to San Francisco. Anatoly \"first went to work as a janitor, then as a cab driver while getting his education in English and computer proficiency in night school,\" Alec wrote. He went on to a long career at **Wells Fargo**, 29 years by the time he retired on **May 3, 2024**. He and Natalia were also involved in the family's dance school, Genesis, which Natalia opened in 1994. In 2013 they moved to San Rafael.\n\nAnatoly has been the keeper of the family's records. In November 2020 he emailed Alec the death certificates of the older generation, and in December 2026 he shared the photo albums, medal certificates and the 1940 credential that unlocked much of this family history.",
+      "photos": [
+        {
+          "src": "photos/people/anatoly_mazo.jpg",
+          "caption": "Anatoly Mikhailovich Mazo (album 097 \"Anatoly\")",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Anatoly Mikhailovich Mazo**, Alec's father, was born on **July 12, 1956**, the son of Mikhail Lazarevich Mazo, a Soviet Army physician, and Valentina Efimovna Mazo, also a physician. He grew up in a family that moved with his father's army postings and later settled in Gomel. The album has photos of him as a small child in overalls in the late 1950s, as a boy with his brother Genya in the 1960s, and as a young man in a suit in the 1970s.\n\nIn Gomel Anatoly met and married **Natalia Yakovlevna Nisenbaum**, daughter of Yakov and Svetlana. They had two sons, **Alec**, born April 5, 1978, and **Yevgeny** (Genya). A photo from June 24, 1978 shows Anatoly with newborn Alec, captioned \"And this is me with my son.\" In October 1978 a photo of the young family carries a note in a child's voice: \"And this is me and my mom and dad.\"\n\nIn the Soviet Union Anatoly was an **electrical engineer**. Alec describes him as \"a very bright, educated man\" who \"managed a large group of people right before we left.\" In the late 1980s Gomel, less than 130 km from Chernobyl, lived with the aftermath of the 1986 disaster, and Soviet Jewish families began to leave as the USSR opened up.\n\nIn **March 1991** Anatoly, Natalia, Alec and Genya emigrated. They flew through New York's JFK airport to San Antonio, Texas, with, as Alec wrote, \"$500 to share for the four of us.\" Alec remembered \"how nervous my father was.\" After nine months in San Antonio the family moved to San Francisco. Anatoly \"first went to work as a janitor, then as a cab driver while getting his education in English and computer proficiency in night school,\" Alec wrote. He went on to a long career at **Wells Fargo**, 29 years by the time he retired on **May 3, 2024**. He and Natalia were also involved in the family's dance school, Genesis, which Natalia opened in 1994. In 2013 they moved to San Rafael.\n\nAnatoly has been the keeper of the family's records. In November 2020 he emailed Alec the death certificates of the older generation, and in December 2026 he shared the photo albums, medal certificates and the 1940 credential that unlocked much of this family history.",
+      "highlights": [
+        "Born Jul 12, 1956; son of Mikhail and Valentina",
+        "Electrical engineer in the USSR who managed a large group",
+        "Emigrated March 1991 with Natalia, Alec and Genya",
+        "Worked as a janitor and cab driver, then 29 years at Wells Fargo; retired May 2024",
+        "Shared the family documents and photo albums in 2020 and 2026"
+      ],
+      "bio_sources": [
+        "Alec, Dec 23, 2026",
+        "Alec's biography draft and timeline notes (from Alec's journals and essays)",
+        "Album backs 113a and 082a; death certificates email, Nov 11, 2020; Anatoly Drive share, Dec 24, 2026"
+      ],
+      "birth": "1956-07-12"
     },
     {
       "id": "natalia_mazo",
@@ -704,13 +1048,57 @@
       "living": true,
       "facts": [
         {
-          "fact": "Mother of Alec Mazo and Eugene (Yevgeny) Mazo. Daughter of Yakov B. Nisenbaum and Svetlana Nisenbaum. Spouse of Anatoly Mikhailovich Mazo. Sister of Valeriy Nisenbaum.",
+          "fact": "Mother; née Nisenbaum; daughter of Yakov and Svetlana Nisenbaum",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Former engineer; opened the family's San Francisco dance school (Genesis Ballroom Dance Center) in 1994",
+          "source": "Wikipedia: Alec Mazo ; Alec biography draft (Alec biography draft)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Called 'Natasha' in Edyta's journal",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx' (Dropbox: Edyta)",
+          "confidence": "likely"
+        },
+        {
+          "fact": "Born March 3, 1955",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Has a younger brother, Valeriy Nisenbaum",
           "source": "Alec, Dec 23 2026",
           "confidence": "confirmed"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Natalia Yakovlevna Mazo (née Nisenbaum)**, Alec's mother, was born on **March 3, 1955**, the daughter of Yakov Borisovich Nisenbaum and Svetlana Alexandrovna Nisenbaum, and the older sister of Valeriy. She grew up in Gomel, where she met and married **Anatoly Mikhailovich Mazo**. They had two sons, **Alec**, born April 5, 1978, and **Yevgeny** (Genya). The album has several photos of Natalia with baby Alec in 1978, labeled \"Natasha,\" and a 1978 note signed \"Mama Nata.\"\n\nNatalia was an **engineer** in the Soviet Union. She was also the one who started Alec dancing. When he was five, she enrolled him in dance classes at the Pioneer Palace in Gomel, the state-run hall where Soviet children went for clubs and lessons. The reason, as the family tells it, was that Alec had memorized a speech and then refused to stand up and give it. \"The dance classes were supposed to open me up,\" Alec later wrote.\n\nIn March 1991 Natalia left Gomel with Anatoly and their sons as Jewish refugees, flying through New York to San Antonio and then to San Francisco. In **1994** the family opened a dance school in San Francisco, which became **Genesis Ballroom Dance Center**. Natalia was its driving force. The school brought Alec back to ballroom dancing and became the family business in the lean early years. Edyta remembers arriving in San Francisco and being taken to Genesis on her first day.\n\nNatalia and Anatoly moved to San Rafael in 2013. On March 2, 2019, Alec noted his grandmother Valentina's 95th birthday and added that \"my mom's is tomorrow.\" Natalia is also the best source for the Nisenbaum and Savelev side of the family: the birth towns of her parents, their wartime stories, and any old photographs.",
+      "photos": [
+        {
+          "src": "photos/people/natalia_mazo.jpg",
+          "caption": "Natalia (\"Natasha\") Mazo, passport photo (album 087 \"Natasha for passport\")",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Natalia Yakovlevna Mazo (née Nisenbaum)**, Alec's mother, was born on **March 3, 1955**, the daughter of Yakov Borisovich Nisenbaum and Svetlana Alexandrovna Nisenbaum, and the older sister of Valeriy. She grew up in Gomel, where she met and married **Anatoly Mikhailovich Mazo**. They had two sons, **Alec**, born April 5, 1978, and **Yevgeny** (Genya). The album has several photos of Natalia with baby Alec in 1978, labeled \"Natasha,\" and a 1978 note signed \"Mama Nata.\"\n\nNatalia was an **engineer** in the Soviet Union. She was also the one who started Alec dancing. When he was five, she enrolled him in dance classes at the Pioneer Palace in Gomel, the state-run hall where Soviet children went for clubs and lessons. The reason, as the family tells it, was that Alec had memorized a speech and then refused to stand up and give it. \"The dance classes were supposed to open me up,\" Alec later wrote.\n\nIn March 1991 Natalia left Gomel with Anatoly and their sons as Jewish refugees, flying through New York to San Antonio and then to San Francisco. In **1994** the family opened a dance school in San Francisco, which became **Genesis Ballroom Dance Center**. Natalia was its driving force. The school brought Alec back to ballroom dancing and became the family business in the lean early years. Edyta remembers arriving in San Francisco and being taken to Genesis on her first day.\n\nNatalia and Anatoly moved to San Rafael in 2013. On March 2, 2019, Alec noted his grandmother Valentina's 95th birthday and added that \"my mom's is tomorrow.\" Natalia is also the best source for the Nisenbaum and Savelev side of the family: the birth towns of her parents, their wartime stories, and any old photographs.",
+      "highlights": [
+        "Born Mar 3, 1955; daughter of Yakov and Svetlana Nisenbaum",
+        "Engineer in the USSR",
+        "Enrolled five-year-old Alec in dance classes in Gomel",
+        "Emigrated March 1991",
+        "Opened the family's Genesis Ballroom Dance Center in San Francisco in 1994"
+      ],
+      "bio_sources": [
+        "Alec, Dec 23, 2026",
+        "Alec's biography draft; Wikipedia, 'Alec Mazo': https://en.wikipedia.org/wiki/Alec_Mazo",
+        "Album photos and backs 067, 082a, 129a (Anatoly Drive share, Dec 24, 2026)"
+      ],
+      "birth": "1955-03-03"
     },
     {
       "id": "eugene_uncle",
@@ -720,13 +1108,36 @@
       "living": true,
       "facts": [
         {
-          "fact": "Brother of Anatoly Mikhailovich Mazo. Son of Mikhail Lazarevich Mazo and Valentina Mazo.",
+          "fact": "Anatoly's brother; immigrated to the US; lives in Miami",
           "source": "Alec, Dec 23 2026",
           "confidence": "confirmed"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Yevgeny Mikhailovich Mazo**, known as Eugene or Genya, is Anatoly's brother and Alec's paternal uncle. He is the elder son of Mikhail Lazarevich Mazo and Valentina Efimovna Mazo, and he now lives in **Miami**.\n\nThe family album has many photos labeled \"Genya\": a toddler in a walker, a boy, a young man in an officer's uniform, and later a man in a suit. A photo of Mikhail with Genya is dated **August 1951, Novocherkassk**, one of Mikhail's army postings. Photos of Valentina with Genya are dated February 1953, and a December 1953 note seems to read \"To beloved little Zhenechka.\" From his age in these pictures, Genya was probably born around 1952–53 (**medium confidence**), which would make him a few years older than Anatoly, born in 1956.\n\nIn **1967** Genya was in the army. On November 2, 1967, he gave a photo of himself in officer's uniform to his grandmother, inscribed \"To my beloved grandmother from her grandson Zhenya.\" A **1974** badge in Anatoly's Drive share names **Yevgeny Mikhailovich Mazo** as a \"Winner of Socialist Competition 1974,\" awarded on December 17, 1974 by the Ministry of Machine Building for Livestock Farming and Feed Production. That points to work in Soviet machine-building industry (**medium confidence** that it is the same Genya).\n\nIn July 1978 Genya was photographed holding his newborn nephew Alec, and the album shows him with a green Zhiguli car in the 1970s or 1980s. Like many in the extended family, he later immigrated to the United States. His birth date, career details and family are good questions for Anatoly.",
+      "photos": [
+        {
+          "src": "photos/people/eugene_uncle.jpg",
+          "caption": "Eugene (Yevgeny) Mazo, Anatoly's brother (album 060 \"Genya\", adult portrait) Probable identification.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": true,
+          "note": "Probable identification",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Yevgeny Mikhailovich Mazo**, known as Eugene or Genya, is Anatoly's brother and Alec's paternal uncle. He is the elder son of Mikhail Lazarevich Mazo and Valentina Efimovna Mazo, and he now lives in **Miami**.\n\nThe family album has many photos labeled \"Genya\": a toddler in a walker, a boy, a young man in an officer's uniform, and later a man in a suit. A photo of Mikhail with Genya is dated **August 1951, Novocherkassk**, one of Mikhail's army postings. Photos of Valentina with Genya are dated February 1953, and a December 1953 note seems to read \"To beloved little Zhenechka.\" From his age in these pictures, Genya was probably born around 1952–53 (**medium confidence**), which would make him a few years older than Anatoly, born in 1956.\n\nIn **1967** Genya was in the army. On November 2, 1967, he gave a photo of himself in officer's uniform to his grandmother, inscribed \"To my beloved grandmother from her grandson Zhenya.\" A **1974** badge in Anatoly's Drive share names **Yevgeny Mikhailovich Mazo** as a \"Winner of Socialist Competition 1974,\" awarded on December 17, 1974 by the Ministry of Machine Building for Livestock Farming and Feed Production. That points to work in Soviet machine-building industry (**medium confidence** that it is the same Genya).\n\nIn July 1978 Genya was photographed holding his newborn nephew Alec, and the album shows him with a green Zhiguli car in the 1970s or 1980s. Like many in the extended family, he later immigrated to the United States. His birth date, career details and family are good questions for Anatoly.",
+      "highlights": [
+        "Anatoly's brother; son of Mikhail and Valentina; lives in Miami",
+        "Probably born around 1952–53 (medium confidence)",
+        "With his father in Novocherkassk in August 1951",
+        "Army photo given to his grandmother in November 1967",
+        "1974 badge for Yevgeny Mikhailovich Mazo, probably him"
+      ],
+      "bio_sources": [
+        "Alec, Dec 23, 2026",
+        "Album photos labeled Genya and backs 137a, 125a, 006a, 050a, 062a (Anatoly Drive share, Dec 24, 2026; photos/catalog.md)",
+        "1974 badge WA0004 (research/anatoly-drive-2026-12-24/notes.md)"
+      ]
     },
     {
       "id": "leszek_sliwinski",
@@ -736,16 +1147,60 @@
       "living": true,
       "facts": [
         {
-          "fact": "Father of Edyta Agata Mazo (née Śliwińska). Son of Tadeusz Śliwiński and Janina Śliwińska. Spouse of Krystyna Śliwińska.",
+          "fact": "Booked on a LOT flight Warsaw–LAX Jun 13, 2017 with Krystyna Śliwińska; the booking was forwarded as the 'parents' reservation' (rezerwację rodziców)",
+          "source": "LOT booking forwarded by Edyta, Jun 10 2017 (Gmail)",
+          "confidence": "likely"
+        },
+        {
+          "fact": "Truck driver",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx' (Dropbox: Edyta)",
+          "confidence": "confirmed (Edyta's own words, unnamed)"
+        },
+        {
+          "fact": "Edyta's father (named by Alec)",
           "source": "Alec, oral, Dec 23 2026",
           "confidence": "confirmed"
+        },
+        {
+          "fact": "From Warsaw",
+          "source": "Alec, oral, Dec 23 2026",
+          "confidence": "confirmed (oral)"
+        },
+        {
+          "fact": "Born about 1953",
+          "source": "Alec, oral, Dec 23 2026",
+          "confidence": "confirmed (oral)"
         }
       ],
-      "biography": "",
-      "photos": [],
+      "biography": "**Leszek Śliwiński** is Edyta's father, the husband of Krystyna (née Gulik), and the son of Tadeusz and Janina Śliwiński. He is from **Warsaw** and was born around **1953**.\n\nLeszek was born in the early years of communist Poland, the Polish People's Republic (PRL), in a capital that had been almost destroyed in the Second World War and rebuilt afterward. His generation grew up amid postwar reconstruction, state industry, and the shortages and queues of the planned economy.\n\nEdyta describes her parents as \"simple, hardworking people.\" Her father, she wrote, **was a truck driver**. In communist Poland, driving trucks meant long hours on the road for a state transport enterprise or, later, for smaller operators, and it was steady, physical work.\n\nLeszek and Krystyna raised four children, including Edyta and Renata. Money was tight: Edyta remembers her parents living \"from month to month,\" and family vacations were mostly trips \"to my grandma's village.\" Even so, the family put its resources into Edyta's dancing. Edyta writes warmly that her parents \"came from nothing and now just finished building a house,\" and that they own land and a property.\n\nIn June 2017 Leszek and Krystyna were booked on a LOT flight from Warsaw to Los Angeles, forwarded to Edyta as the \"parents' reservation,\" around the time Leia was born. Leszek is one of the grandparents Michael enjoyed visiting in Poland.",
+      "photos": [
+        {
+          "src": "photos/people/leszek_sliwinski.jpg",
+          "caption": "No known photo; period image of Warsaw, Poland, 1950s–1970s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "alternate_spellings": [
         "Leszek Sliwinski (without diacritics, as Alec typed it)"
-      ]
+      ],
+      "bio_markdown": "**Leszek Śliwiński** is Edyta's father, the husband of Krystyna (née Gulik), and the son of Tadeusz and Janina Śliwiński. He is from **Warsaw** and was born around **1953**.\n\nLeszek was born in the early years of communist Poland, the Polish People's Republic (PRL), in a capital that had been almost destroyed in the Second World War and rebuilt afterward. His generation grew up amid postwar reconstruction, state industry, and the shortages and queues of the planned economy.\n\nEdyta describes her parents as \"simple, hardworking people.\" Her father, she wrote, **was a truck driver**. In communist Poland, driving trucks meant long hours on the road for a state transport enterprise or, later, for smaller operators, and it was steady, physical work.\n\nLeszek and Krystyna raised four children, including Edyta and Renata. Money was tight: Edyta remembers her parents living \"from month to month,\" and family vacations were mostly trips \"to my grandma's village.\" Even so, the family put its resources into Edyta's dancing. Edyta writes warmly that her parents \"came from nothing and now just finished building a house,\" and that they own land and a property.\n\nIn June 2017 Leszek and Krystyna were booked on a LOT flight from Warsaw to Los Angeles, forwarded to Edyta as the \"parents' reservation,\" around the time Leia was born. Leszek is one of the grandparents Michael enjoyed visiting in Poland.",
+      "highlights": [
+        "Edyta's father, from Warsaw, born about 1953",
+        "Son of Tadeusz and Janina Śliwiński",
+        "Worked as a truck driver",
+        "Raised four children with Krystyna; later built their own house"
+      ],
+      "bio_sources": [
+        "Alec, oral, Dec 23, 2026",
+        "Edyta's journal 'Pmietnik Edyta' (Dropbox)",
+        "LOT booking forwarded by Edyta, June 2017 (Gmail)"
+      ],
+      "birth": "abt. 1953",
+      "birth_place": "Warsaw, Poland (per Alec)"
     },
     {
       "id": "krystyna_sliwinska",
@@ -755,17 +1210,61 @@
       "living": true,
       "facts": [
         {
-          "fact": "Mother of Edyta Agata Mazo (née Śliwińska). Maiden name Gulik. Daughter of Józef Gulik and Janina Gulik (née Godlewska). Spouse of Leszek Śliwiński.",
+          "fact": "Booked with Leszek Śliwiński on the Jun 2017 Warsaw–LAX flight described as the parents' reservation",
+          "source": "LOT booking forwarded by Edyta, Jun 10 2017 (Gmail)",
+          "confidence": "likely"
+        },
+        {
+          "fact": "Worked as a restaurant cook, cleaned houses, ran a vegetable stand",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx' (Dropbox: Edyta)",
+          "confidence": "confirmed (Edyta's own words, unnamed)"
+        },
+        {
+          "fact": "Edyta's mother; maiden name Gulik, so born Krystyna Gulik",
           "source": "Alec, oral, Dec 23 2026",
           "confidence": "confirmed"
+        },
+        {
+          "fact": "From Zuzela (Masovian village, Nur area)",
+          "source": "Alec, oral, Dec 23 2026",
+          "confidence": "confirmed (oral)"
+        },
+        {
+          "fact": "Born about 1954",
+          "source": "Alec, oral, Dec 23 2026",
+          "confidence": "confirmed (oral)"
         }
       ],
-      "biography": "",
-      "photos": [],
+      "biography": "**Krystyna Śliwińska (née Gulik)** is Edyta's mother, the wife of Leszek Śliwiński, and the daughter of Józef Gulik and Janina Gulik (née Godlewska). She comes from **Zuzela**, a small village on the Pukawka stream near the Bug River in Masovia, and was born around **1954**.\n\nZuzela is an old village, first recorded in 1161, with a red-brick Church of the Transfiguration built in 1908–1913. It is also the birthplace of Cardinal Stefan Wyszyński, the long-serving Primate of Poland. Krystyna grew up in rural Masovia in the early decades of communist Poland, when village life still centered on small farms, the parish church and market days.\n\nAs a young woman Krystyna moved to Warsaw, where she married Leszek. Edyta writes that her mother \"did several jobs over the years. She worked in a restaurant as a cook, cleaned houses for a little bit, and had a vegetable stand in the summer for several years.\" Edyta remembers helping her at the stand after school, which \"taught me how hard it is to make money with your own hands.\"\n\nKrystyna and Leszek raised four children, including Edyta and Renata, through the hard economic years of late communist and early post-communist Poland. They supported Edyta's dancing, which took much of the family's resources. Edyta writes that her parents \"came from nothing and now just finished building a house.\"\n\nIn June 2017 Krystyna and Leszek were booked to fly from Warsaw to Los Angeles, around the time their granddaughter Leia was born. Krystyna is one of the grandparents Michael loved visiting in Poland.",
+      "photos": [
+        {
+          "src": "photos/people/krystyna_sliwinska.jpg",
+          "caption": "No known photo; period image of Zuzela, Poland, 1950s–1970s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "alternate_spellings": [
         "Krystyna Gulik (maiden name, per Alec)",
         "Krystyna Sliwinska (without diacritics, as Alec typed it)"
-      ]
+      ],
+      "bio_markdown": "**Krystyna Śliwińska (née Gulik)** is Edyta's mother, the wife of Leszek Śliwiński, and the daughter of Józef Gulik and Janina Gulik (née Godlewska). She comes from **Zuzela**, a small village on the Pukawka stream near the Bug River in Masovia, and was born around **1954**.\n\nZuzela is an old village, first recorded in 1161, with a red-brick Church of the Transfiguration built in 1908–1913. It is also the birthplace of Cardinal Stefan Wyszyński, the long-serving Primate of Poland. Krystyna grew up in rural Masovia in the early decades of communist Poland, when village life still centered on small farms, the parish church and market days.\n\nAs a young woman Krystyna moved to Warsaw, where she married Leszek. Edyta writes that her mother \"did several jobs over the years. She worked in a restaurant as a cook, cleaned houses for a little bit, and had a vegetable stand in the summer for several years.\" Edyta remembers helping her at the stand after school, which \"taught me how hard it is to make money with your own hands.\"\n\nKrystyna and Leszek raised four children, including Edyta and Renata, through the hard economic years of late communist and early post-communist Poland. They supported Edyta's dancing, which took much of the family's resources. Edyta writes that her parents \"came from nothing and now just finished building a house.\"\n\nIn June 2017 Krystyna and Leszek were booked to fly from Warsaw to Los Angeles, around the time their granddaughter Leia was born. Krystyna is one of the grandparents Michael loved visiting in Poland.",
+      "highlights": [
+        "Edyta's mother, from Zuzela, born about 1954",
+        "Daughter of Józef and Janina Gulik (née Godlewska)",
+        "Worked as a restaurant cook, cleaned houses, and ran a summer vegetable stand",
+        "Raised four children with Leszek"
+      ],
+      "bio_sources": [
+        "Alec, oral, Dec 23, 2026",
+        "Edyta's journal 'Pmietnik Edyta' (Dropbox)",
+        "Wikipedia (Polish), Zuzela: https://pl.wikipedia.org/wiki/Zuzela"
+      ],
+      "birth": "abt. 1954",
+      "birth_place": "Zuzela, Poland (Masovia, Nur area; per Alec)"
     },
     {
       "id": "renata_pas",
@@ -775,13 +1274,45 @@
       "living": true,
       "facts": [
         {
-          "fact": "Sister of Edyta Agata Mazo. Married name Pas.",
-          "source": "family relationship",
+          "fact": "'ciocia Renatka' among Michael's aunts in Poland",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx' (Dropbox: Edyta)",
+          "confidence": "likely"
+        },
+        {
+          "fact": "Renata Pas forwarded the parents' LOT booking to Edyta (2017)",
+          "source": "LOT booking forwarded by Edyta, Jun 10 2017 (Gmail)",
+          "confidence": "likely"
+        },
+        {
+          "fact": "Edyta refers to 'my sister' Renata and 'my sister's marriage'",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx' (Dropbox: Edyta)",
           "confidence": "likely"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Renata Pas (née Śliwińska)** is Edyta's sister, a daughter of Leszek and Krystyna Śliwiński. Edyta writes of \"my sister\" Renata, and Michael calls her \"ciocia Renatka,\" Aunt Renata.\n\nRenata grew up in Warsaw with Edyta and their siblings, in a family that Edyta describes as hardworking and often short of money. She still lives in Poland, where she is part of the family circle Edyta returns to on visits.\n\nIn June 2017 Renata forwarded to Edyta the LOT booking for their parents' flight from Warsaw to Los Angeles, around the time Leia was born. When Edyta took Michael to Poland, he \"loved his cousins and aunts. It was all about Jula, Zosia and ciocia Renatka.\"\n\nLeia's middle name, Renata, may be in her honor, though that is not confirmed.",
+      "photos": [
+        {
+          "src": "photos/people/renata_pas.jpg",
+          "caption": "No known photo; period image of Poland, 1980s–2020s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Renata Pas (née Śliwińska)** is Edyta's sister, a daughter of Leszek and Krystyna Śliwiński. Edyta writes of \"my sister\" Renata, and Michael calls her \"ciocia Renatka,\" Aunt Renata.\n\nRenata grew up in Warsaw with Edyta and their siblings, in a family that Edyta describes as hardworking and often short of money. She still lives in Poland, where she is part of the family circle Edyta returns to on visits.\n\nIn June 2017 Renata forwarded to Edyta the LOT booking for their parents' flight from Warsaw to Los Angeles, around the time Leia was born. When Edyta took Michael to Poland, he \"loved his cousins and aunts. It was all about Jula, Zosia and ciocia Renatka.\"\n\nLeia's middle name, Renata, may be in her honor, though that is not confirmed.",
+      "highlights": [
+        "Edyta's sister; married name Pas",
+        "Called 'ciocia Renatka' by Michael",
+        "Forwarded their parents' 2017 flight booking to Edyta",
+        "Possible namesake of Leia Renata (unconfirmed)"
+      ],
+      "bio_sources": [
+        "Edyta's journal 'Pmietnik Edyta' (Dropbox)",
+        "LOT booking forwarded by Edyta, June 2017 (Gmail)",
+        "Leia's birth certificate"
+      ]
     },
     {
       "id": "magda",
@@ -791,13 +1322,39 @@
       "living": true,
       "facts": [
         {
-          "fact": "Sibling of Edyta Agata Mazo. Surname unknown.",
-          "source": "family relationship",
-          "confidence": "likely"
+          "fact": "'Magda's boys'; 'Madzia was snowboarding'",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx' (Dropbox: Edyta)",
+          "confidence": "likely a sister"
+        },
+        {
+          "fact": "Edyta forwarded a 2023 order to 'Wojewodzka Magda'",
+          "source": "Gmail",
+          "confidence": "speculative that this is the same Magda"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Magda**, called **Madzia**, is probably one of Edyta's siblings. Edyta writes that she has three siblings, and mentions \"Magda's boys\" and that \"Madzia was snowboarding.\"\n\nIn her journal Edyta recalls that Madzia went snowboarding, paying for it by babysitting and later working as a snowboard instructor. That small detail fits the family's modest means, where extras had to be earned.\n\nWhen Edyta visited Poland with Michael, \"Magda's boys were sick almost the entire time,\" so they did not see much of them. A 2023 email Edyta forwarded to a \"Wojewodzka Magda\" may be the same person, which would make her married name Wojewódzka, but that is **speculative**.\n\nMagda's surname, birth order and family details are questions for Edyta.",
+      "photos": [
+        {
+          "src": "photos/people/magda.jpg",
+          "caption": "No known photo; period image of Poland, 1980s–2020s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Magda**, called **Madzia**, is probably one of Edyta's siblings. Edyta writes that she has three siblings, and mentions \"Magda's boys\" and that \"Madzia was snowboarding.\"\n\nIn her journal Edyta recalls that Madzia went snowboarding, paying for it by babysitting and later working as a snowboard instructor. That small detail fits the family's modest means, where extras had to be earned.\n\nWhen Edyta visited Poland with Michael, \"Magda's boys were sick almost the entire time,\" so they did not see much of them. A 2023 email Edyta forwarded to a \"Wojewodzka Magda\" may be the same person, which would make her married name Wojewódzka, but that is **speculative**.\n\nMagda's surname, birth order and family details are questions for Edyta.",
+      "highlights": [
+        "Probably Edyta's sister",
+        "Has sons ('Magda's boys')",
+        "Paid for snowboarding by babysitting and instructing",
+        "Possibly married name Wojewódzka (speculative)"
+      ],
+      "bio_sources": [
+        "Edyta's journal 'Pmietnik Edyta' (Dropbox)",
+        "Gmail (2023 order forwarded to 'Wojewodzka Magda')"
+      ]
     },
     {
       "id": "sibling3",
@@ -807,13 +1364,32 @@
       "living": true,
       "facts": [
         {
-          "fact": "Sibling of Edyta Agata Mazo. Name unknown.",
-          "source": "family relationship",
-          "confidence": "confirmed that a sibling exists; name unknown"
+          "fact": "Edyta writes 'I have three siblings'",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx' (Dropbox: Edyta)",
+          "confidence": "confirmed that a third sibling exists; name unknown"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Edyta's third sibling** is on the tree because Edyta writes, \"I have three siblings.\" Two of them are likely Renata and Magda, so a third brother or sister remains unnamed in the research so far.\n\nThis sibling grew up with Edyta, Renata and Magda in Warsaw, in the household of Leszek and Krystyna, during the lean years of late communist and early post-communist Poland.\n\nNothing else is known: not the name, whether a brother or sister, or where they live. Edyta could fill this in.",
+      "photos": [
+        {
+          "src": "photos/people/sibling3.jpg",
+          "caption": "No known photo; period image of Poland, 1980s–2020s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Edyta's third sibling** is on the tree because Edyta writes, \"I have three siblings.\" Two of them are likely Renata and Magda, so a third brother or sister remains unnamed in the research so far.\n\nThis sibling grew up with Edyta, Renata and Magda in Warsaw, in the household of Leszek and Krystyna, during the lean years of late communist and early post-communist Poland.\n\nNothing else is known: not the name, whether a brother or sister, or where they live. Edyta could fill this in.",
+      "highlights": [
+        "One of Edyta's three siblings",
+        "Name unknown",
+        "Probably grew up in Warsaw with Edyta, Renata and Magda"
+      ],
+      "bio_sources": [
+        "Edyta's journal 'Pmietnik Edyta' (Dropbox)"
+      ]
     },
     {
       "id": "alec_mazo",
@@ -823,13 +1399,69 @@
       "living": true,
       "facts": [
         {
-          "fact": "Subject of this family history. Son of Anatoly Mikhailovich Mazo and Natalia Yakovlevna Mazo (née Nisenbaum). Brother of Eugene (Yevgeny, 'Genya') Mazo. Spouse of Edyta Agata Mazo (née Śliwińska). Parent of Michael Alexander Mazo and Leia Renata Mazo.",
+          "fact": "Born Apr 5, 1978, Gomel; passport place of birth: Belarus",
+          "source": "Passports scan (Dropbox: transfers/passports.jpg; transfers/Alec Passport.jpg) ; Wikipedia: Alec Mazo",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Grew up in Gomel, Belarus (then Byelorussian SSR), near Chernobyl; Jewish family",
+          "source": "Alec biography draft (Alec biography draft) ; Wikipedia: Alec Mazo",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Immigrated Mar 1991, aged 12, via JFK to San Antonio (9 months), then San Francisco",
+          "source": "Alec biography draft (Alec biography draft)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Married Edyta Sep 1, 2007, San Francisco",
+          "source": "Alec biography draft (Alec biography draft) ; Wikipedia (EN/PL): Edyta Śliwińska",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Has a 23andMe account: 2 kits ordered Dec 18, 2017; connected with Edyta on 23andMe Jul 2019; DNA Relatives notifications through Aug 2026",
+          "source": "23andMe emails in Gmail",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "The family did not live in Gomel for generations; they moved there",
           "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "23andMe (Ancestry Composition v7, Sep 12 2025): 72.8% Ashkenazi Jewish (Belarusian Jews and West Central Ukrainian Jews, Very Close), 27.0% Central & Eastern European (24.2% Belarusian/Polish/Ukrainian, 2.3% Lithuanian, 0.5% Russian), 0.2% Bengali & Northeast Indian. Maternal haplogroup H1c, paternal J-CTS5368. See dna_23andme.",
+          "source": "23andMe, pulled Dec 23 2026 (profile 7c95200bae7ab582)",
           "confidence": "confirmed"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Alec Mazo** was born on **April 5, 1978, in Gomel**, Belarus, then part of the Soviet Union, the elder son of Anatoly and Natalia Mazo. The album follows his first months: his father holding him on June 24, 1978, his grandfather Mikhail on July 25 (\"Grandfather with grandson. Both very serious.\"), his great-grandmother Lyusiena and grandmother Valentina in August, and his parents in October.\n\nGomel lay close to Chernobyl, and Alec later described his family as coming \"from the Chernobyl area.\" At five he began dance classes at the Pioneer Palace, which his mother arranged after he refused to stand up and give a speech at school. \"I was outgoing and loved to be around people. I had an awesome childhood,\" he wrote.\n\nIn **March 1991**, at twelve, Alec left with his parents and brother Genya as the Soviet Union came apart. The family flew through New York to **San Antonio**, where they lived for nine months, and then to **San Francisco**. They arrived with about $500. He went on to UC Berkeley, graduating in 2003.\n\nWhen his mother opened the family's **Genesis** dance school in 1994, Alec returned to ballroom dancing, and from sixteen he helped run the business side. He appeared as a dancer in the 1998 film *Dance With Me*. At the Blackpool Dance Festival he met **Edyta Śliwińska**, a dancer from Warsaw, who came to the US in 2000 to be his partner. In 2005 the two were cast on the first season of *Dancing with the Stars*, and Alec and his celebrity partner Kelly Monaco **won**. He went on to appear in five seasons and on the show's tours.\n\nAlec proposed to Edyta in 2005, and they married on **September 1, 2007**, at the church across from the Fairmont Hotel in San Francisco. Together they produced live stage shows. He earned an Alfred P. Sloan master's in management from the **Stanford Graduate School of Business** in 2012. Since then he has been **General Partner of DGA Capital**, an investment fund.\n\nAlec and Edyta's son **Michael Alexander** was born on January 4, 2014, and their daughter **Leia Renata** on June 18, 2017. In 2017 the family moved to San Rafael in Marin County.",
+      "photos": [
+        {
+          "src": "photos/people/alec_mazo.jpg",
+          "caption": "Alec Mazo at graduation (album 176 \"Alec Graduation\")",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Alec Mazo** was born on **April 5, 1978, in Gomel**, Belarus, then part of the Soviet Union, the elder son of Anatoly and Natalia Mazo. The album follows his first months: his father holding him on June 24, 1978, his grandfather Mikhail on July 25 (\"Grandfather with grandson. Both very serious.\"), his great-grandmother Lyusiena and grandmother Valentina in August, and his parents in October.\n\nGomel lay close to Chernobyl, and Alec later described his family as coming \"from the Chernobyl area.\" At five he began dance classes at the Pioneer Palace, which his mother arranged after he refused to stand up and give a speech at school. \"I was outgoing and loved to be around people. I had an awesome childhood,\" he wrote.\n\nIn **March 1991**, at twelve, Alec left with his parents and brother Genya as the Soviet Union came apart. The family flew through New York to **San Antonio**, where they lived for nine months, and then to **San Francisco**. They arrived with about $500. He went on to UC Berkeley, graduating in 2003.\n\nWhen his mother opened the family's **Genesis** dance school in 1994, Alec returned to ballroom dancing, and from sixteen he helped run the business side. He appeared as a dancer in the 1998 film *Dance With Me*. At the Blackpool Dance Festival he met **Edyta Śliwińska**, a dancer from Warsaw, who came to the US in 2000 to be his partner. In 2005 the two were cast on the first season of *Dancing with the Stars*, and Alec and his celebrity partner Kelly Monaco **won**. He went on to appear in five seasons and on the show's tours.\n\nAlec proposed to Edyta in 2005, and they married on **September 1, 2007**, at the church across from the Fairmont Hotel in San Francisco. Together they produced live stage shows. He earned an Alfred P. Sloan master's in management from the **Stanford Graduate School of Business** in 2012. Since then he has been **General Partner of DGA Capital**, an investment fund.\n\nAlec and Edyta's son **Michael Alexander** was born on January 4, 2014, and their daughter **Leia Renata** on June 18, 2017. In 2017 the family moved to San Rafael in Marin County.",
+      "highlights": [
+        "Born Apr 5, 1978 in Gomel; started dancing at five",
+        "Emigrated March 1991 via San Antonio to San Francisco",
+        "Won Dancing with the Stars season 1 (2005) with Kelly Monaco",
+        "Married Edyta Sep 1, 2007; Stanford GSB Sloan master's 2012",
+        "General Partner of DGA Capital; father of Michael and Leia"
+      ],
+      "bio_sources": [
+        "Alec's passport; Alec, Dec 23, 2026",
+        "Alec's biography draft and timeline notes (journals, 2010 essay)",
+        "Wikipedia, 'Alec Mazo': https://en.wikipedia.org/wiki/Alec_Mazo",
+        "LinkedIn profile of Alec Mazo (DGA Capital GP)"
+      ],
+      "birth": "1978-04-05",
+      "birth_place": "Gomel, Belarus"
     },
     {
       "id": "eugene_brother",
@@ -839,13 +1471,46 @@
       "living": true,
       "facts": [
         {
-          "fact": "Younger brother of Alec Mazo. Son of Anatoly Mikhailovich Mazo and Natalia Yakovlevna Mazo. Spouse of Sabina. Parent of Ariana Mazo and Aiden Mazo.",
-          "source": "Alec biography draft; Alec, Dec 23 2026",
+          "fact": "Younger brother",
+          "source": "Alec biography draft (Alec biography draft)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Immigrated Mar 1991",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Married Sabina Feb 16, 2013; lived in Rhode Island by 2019",
+          "source": "Alec biography draft (Alec biography draft)",
           "confidence": "confirmed"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Yevgeny \"Genya\" Mazo**, known in America as Eugene, is Alec's younger brother, the son of Anatoly and Natalia Mazo. He was born and grew up in Gomel, in a household of four.\n\nThe album has childhood photos of Alec and Genya from about 1983 to 1991, mostly in Gomel: Genya going to school in 1988, the brothers in Latin American dance costumes in 1988, Genya dancing on stage with a partner named Lora, and a 1987 photo of the brothers in Moscow labeled \"Retro in Moscow.\"\n\nIn **March 1991** Genya emigrated with his parents and Alec, flying through New York to San Antonio and then to San Francisco. Like Alec, he became a ballroom dancer. He competed with his own partner, and Alec's early journals follow Genya's results almost as closely as his own. Wikipedia notes that Genya also performed on the Dancing with the Stars tour. When Edyta arrived in San Francisco, Genya was among the group that took her to dinner on her first day.\n\nLater Genya ran the software company **DGLogik** as its CEO. Genya married **Sabina** on **February 16, 2013**, and Alec gave a toast at the wedding. They have two children, **Ariana** and **Aiden**, cousins to Michael and Leia. By 2019 Genya and his family were living in Rhode Island; he flew in for his grandmother Valentina's 95th birthday in March 2019.",
+      "photos": [
+        {
+          "src": "photos/people/eugene_brother.jpg",
+          "caption": "Eugene (\"Genya\") Mazo, Alec's brother, childhood studio portrait, Gomel",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Yevgeny \"Genya\" Mazo**, known in America as Eugene, is Alec's younger brother, the son of Anatoly and Natalia Mazo. He was born and grew up in Gomel, in a household of four.\n\nThe album has childhood photos of Alec and Genya from about 1983 to 1991, mostly in Gomel: Genya going to school in 1988, the brothers in Latin American dance costumes in 1988, Genya dancing on stage with a partner named Lora, and a 1987 photo of the brothers in Moscow labeled \"Retro in Moscow.\"\n\nIn **March 1991** Genya emigrated with his parents and Alec, flying through New York to San Antonio and then to San Francisco. Like Alec, he became a ballroom dancer. He competed with his own partner, and Alec's early journals follow Genya's results almost as closely as his own. Wikipedia notes that Genya also performed on the Dancing with the Stars tour. When Edyta arrived in San Francisco, Genya was among the group that took her to dinner on her first day.\n\nLater Genya ran the software company **DGLogik** as its CEO. Genya married **Sabina** on **February 16, 2013**, and Alec gave a toast at the wedding. They have two children, **Ariana** and **Aiden**, cousins to Michael and Leia. By 2019 Genya and his family were living in Rhode Island; he flew in for his grandmother Valentina's 95th birthday in March 2019.",
+      "highlights": [
+        "Alec's younger brother, born in Gomel",
+        "Emigrated March 1991",
+        "Ballroom dancer who performed on the DWTS tour",
+        "CEO of DGLogik",
+        "Married Sabina Feb 16, 2013; father of Ariana and Aiden"
+      ],
+      "bio_sources": [
+        "Alec, Dec 23, 2026; Alec's biography draft and timeline notes",
+        "Wikipedia, 'Alec Mazo': https://en.wikipedia.org/wiki/Alec_Mazo",
+        "Photo folder 1983-1991-alec-and-genya and album back 094a (photos/catalog.md)"
+      ]
     },
     {
       "id": "sabina",
@@ -855,13 +1520,33 @@
       "living": true,
       "facts": [
         {
-          "fact": "Spouse of Eugene (Yevgeny, 'Genya') Mazo. Parent of Ariana Mazo and Aiden Mazo.",
-          "source": "Alec biography draft",
+          "fact": "Married Genya Feb 16, 2013",
+          "source": "Alec biography draft (Alec biography draft)",
           "confidence": "confirmed"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Sabina** is Alec's sister-in-law, the wife of his brother Yevgeny \"Genya\" Mazo. They married on **February 16, 2013**.\n\nSabina and Genya have two children, **Ariana** and **Aiden**, who are cousins to Alec and Edyta's children Michael and Leia. The cousins grew up close, and Alec hoped they would, since the babies arrived within months of each other around 2013–2014.\n\nBy 2019 the family was living in **Rhode Island**. Edyta's journal mentions time together with Genya and Sabina and their children, including a family trip to New York and a tournament weekend in Sacramento where the cousins played together.\n\nLittle else about Sabina's background is recorded in the family research so far. Her maiden name, birthplace and work are good questions for the family.",
+      "photos": [
+        {
+          "src": "photos/people/sabina.jpg",
+          "caption": "Probably Sabina Mazo with her husband and children by the Christmas tree (Drive file \"2021-12 Sabina Upload\") Probable identification.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": true,
+          "note": "Probable identification",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Sabina** is Alec's sister-in-law, the wife of his brother Yevgeny \"Genya\" Mazo. They married on **February 16, 2013**.\n\nSabina and Genya have two children, **Ariana** and **Aiden**, who are cousins to Alec and Edyta's children Michael and Leia. The cousins grew up close, and Alec hoped they would, since the babies arrived within months of each other around 2013–2014.\n\nBy 2019 the family was living in **Rhode Island**. Edyta's journal mentions time together with Genya and Sabina and their children, including a family trip to New York and a tournament weekend in Sacramento where the cousins played together.\n\nLittle else about Sabina's background is recorded in the family research so far. Her maiden name, birthplace and work are good questions for the family.",
+      "highlights": [
+        "Married Genya Feb 16, 2013",
+        "Mother of Ariana and Aiden",
+        "Lived in Rhode Island by 2019"
+      ],
+      "bio_sources": [
+        "Alec's biography draft and timeline notes",
+        "Edyta's journal 'Pmietnik Edyta'"
+      ]
     },
     {
       "id": "edyta",
@@ -871,13 +1556,64 @@
       "living": true,
       "facts": [
         {
-          "fact": "Spouse of Alec Mazo. Parent of Michael Alexander Mazo and Leia Renata Mazo. Daughter of Leszek Śliwiński and Krystyna Śliwińska (née Gulik). Sister of Renata (née Śliwińska), married name Pas.",
-          "source": "Alec, oral, Dec 23 2026",
+          "fact": "Born May 6, 1979, Warsaw, Poland (birth certificates and Polish passport)",
+          "source": "Michael's birth certificate (Dropbox: Michael Mazo/Michael_birth_certificate.jpg) ; Leia's birth certificate (Dropbox: Leia Mazo/Leia Mazo b-certificate.jpeg) ; Passports scan (Dropbox: transfers/passports.jpg; transfers/Alec Passport.jpg)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "English Wikipedia gives 1981, which the records contradict",
+          "source": "Wikipedia (EN/PL): Edyta Śliwińska",
+          "confidence": "Wikipedia error"
+        },
+        {
+          "fact": "Middle name Agata",
+          "source": "Michael's birth certificate (Dropbox: Michael Mazo/Michael_birth_certificate.jpg) ; Passports scan (Dropbox: transfers/passports.jpg; transfers/Alec Passport.jpg)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "One of four children; parents 'simple, hardworking people'",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx' (Dropbox: Edyta)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Did 23andMe (connected with Alec Jul 2019)",
+          "source": "23andMe emails in Gmail",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Her 23andMe kit was not accessible from Alec's 23andMe login (Dec 23 2026)",
+          "source": "23andMe account check, Dec 23 2026",
           "confidence": "confirmed"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Edyta Agata Mazo (née Śliwińska)** was born on **May 6, 1979, in Warsaw**, Poland, the daughter of Leszek Śliwiński and Krystyna Śliwińska (née Gulik). (English Wikipedia gives 1981, but her passport and her children's birth certificates say 1979.) She was one of four children. In her journal she describes her parents as \"simple, hardworking people.\" Her father was a truck driver, and her mother worked as a restaurant cook, cleaned houses, and ran a vegetable stand in summer, where Edyta helped after school. \"It taught me how hard it is to make money with your own hands,\" she wrote.\n\nShe grew up in Poland \"at a time when Poland was not doing well economically,\" and the family lived month to month. Family vacations were trips \"to my grandma's village.\" Dance, she recalls, \"consumed all the resources allocated for my development.\" She took her first dance class at twelve, trained for hours a day, and became one of the best ballroom dancers in Poland. She never finished college; dancing was her path.\n\nAt the Blackpool Dance Festival, an English friend introduced her to **Alec Mazo**, who was looking for a partner. She agreed to come to the United States for a tryout rather than move to England. She arrived in San Francisco in 2000 after a journey of about 24 hours, and Alec took her to the family's Genesis studio and to Mel's diner, where she didn't know what \"French fries\" were, since she had learned British English. The early partnership was hard, including a humbling 150th place at Blackpool in 2001, but they kept working and climbed.\n\nIn 2005 Edyta became a professional on the first season of *Dancing with the Stars*, partnered with boxer Evander Holyfield. She went on to appear in all of the first ten seasons and returned for season 22 in 2016. Her best finish was second place with Jason Taylor in season 6, and she placed third with Joey Lawrence in season 3.\n\nEdyta and Alec married on **September 1, 2007**, in San Francisco. They produced live stage shows together, including *Dance Temptation*. Their son **Michael** was born in 2014 and their daughter **Leia** in 2017, and the family moved to San Rafael. Today Edyta coaches from her studio in San Rafael, teaching wedding first dances and corporate teams. She still loves visiting Poland, where \"all the people I really connect with are.\"",
+      "photos": [
+        {
+          "src": "photos/people/edyta.jpg",
+          "caption": "Edyta Śliwińska with Alec on the Dancing with the Stars stage",
+          "credit": "Dropbox /Edyta/corporate/IMG_7252.JPG (crop of Edyta)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Edyta Agata Mazo (née Śliwińska)** was born on **May 6, 1979, in Warsaw**, Poland, the daughter of Leszek Śliwiński and Krystyna Śliwińska (née Gulik). (English Wikipedia gives 1981, but her passport and her children's birth certificates say 1979.) She was one of four children. In her journal she describes her parents as \"simple, hardworking people.\" Her father was a truck driver, and her mother worked as a restaurant cook, cleaned houses, and ran a vegetable stand in summer, where Edyta helped after school. \"It taught me how hard it is to make money with your own hands,\" she wrote.\n\nShe grew up in Poland \"at a time when Poland was not doing well economically,\" and the family lived month to month. Family vacations were trips \"to my grandma's village.\" Dance, she recalls, \"consumed all the resources allocated for my development.\" She took her first dance class at twelve, trained for hours a day, and became one of the best ballroom dancers in Poland. She never finished college; dancing was her path.\n\nAt the Blackpool Dance Festival, an English friend introduced her to **Alec Mazo**, who was looking for a partner. She agreed to come to the United States for a tryout rather than move to England. She arrived in San Francisco in 2000 after a journey of about 24 hours, and Alec took her to the family's Genesis studio and to Mel's diner, where she didn't know what \"French fries\" were, since she had learned British English. The early partnership was hard, including a humbling 150th place at Blackpool in 2001, but they kept working and climbed.\n\nIn 2005 Edyta became a professional on the first season of *Dancing with the Stars*, partnered with boxer Evander Holyfield. She went on to appear in all of the first ten seasons and returned for season 22 in 2016. Her best finish was second place with Jason Taylor in season 6, and she placed third with Joey Lawrence in season 3.\n\nEdyta and Alec married on **September 1, 2007**, in San Francisco. They produced live stage shows together, including *Dance Temptation*. Their son **Michael** was born in 2014 and their daughter **Leia** in 2017, and the family moved to San Rafael. Today Edyta coaches from her studio in San Rafael, teaching wedding first dances and corporate teams. She still loves visiting Poland, where \"all the people I really connect with are.\"",
+      "highlights": [
+        "Born May 6, 1979 in Warsaw; one of four children",
+        "First dance class at twelve; became one of Poland's top ballroom dancers",
+        "Came to San Francisco in 2000 to partner Alec",
+        "DWTS pro in the first ten seasons; runner-up in season 6",
+        "Married Alec in 2007; runs a dance studio in San Rafael"
+      ],
+      "bio_sources": [
+        "Edyta's passport and Michael's and Leia's birth certificates",
+        "Edyta's journal 'Pmietnik Edyta' (Dropbox)",
+        "Wikipedia, 'Edyta Śliwińska': https://en.wikipedia.org/wiki/Edyta_%C5%9Aliwi%C5%84ska",
+        "edytasliwinska.com/about"
+      ],
+      "birth": "1979-05-06",
+      "birth_place": "Warsaw, Poland"
     },
     {
       "id": "michael",
@@ -887,13 +1623,41 @@
       "living": true,
       "facts": [
         {
-          "fact": "Son of Alec Mazo and Edyta Agata Mazo. Named for Alec's paternal grandfather, Mikhail Lazarevich (Michael) Mazo.",
-          "source": "Alec biography draft",
+          "fact": "Born Jan 4, 2014, Tarzana (Los Angeles County), California",
+          "source": "Michael's birth certificate (Dropbox: Michael Mazo/Michael_birth_certificate.jpg) ; Biography timeline notes (Biography timeline notes)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Named for Alec's paternal grandfather Mikhail",
+          "source": "Alec biography draft (Alec biography draft)",
           "confidence": "confirmed"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Michael Alexander Mazo** was born on **January 4, 2014**, in Tarzana, Los Angeles, the son of Alec and Edyta Mazo and the older brother of Leia. He is named for his great-grandfather **Mikhail Lazarevich Mazo**, Alec's paternal grandfather, the army doctor from Borisov.\n\nMichael is the first generation of the family born in America on his father's side, carrying the Mazo, Pavolotsky, Golubov, Nisenbaum and Savelev lines, and on his mother's side the Śliwiński, Gulik and Godlewski lines of Warsaw and Zuzela. He has visited Poland with his mother, where, she wrote, he \"enjoyed being with his grandparents and loved his cousins and aunts. It was all about Jula, Zosia and ciocia Renatka.\"\n\nLike his father as a boy in Gomel, Michael loves soccer. He plays for **Marin FC** and trains most days of the week. His cousins Ariana and Aiden are part of his growing-up years.\n\nMichael's story is just beginning.",
+      "photos": [
+        {
+          "src": "photos/people/michael.jpg",
+          "caption": "Michael Mazo, headshot",
+          "credit": "Dropbox /Michael Mazo/pictures/Michael headshot.jpg",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Michael Alexander Mazo** was born on **January 4, 2014**, in Tarzana, Los Angeles, the son of Alec and Edyta Mazo and the older brother of Leia. He is named for his great-grandfather **Mikhail Lazarevich Mazo**, Alec's paternal grandfather, the army doctor from Borisov.\n\nMichael is the first generation of the family born in America on his father's side, carrying the Mazo, Pavolotsky, Golubov, Nisenbaum and Savelev lines, and on his mother's side the Śliwiński, Gulik and Godlewski lines of Warsaw and Zuzela. He has visited Poland with his mother, where, she wrote, he \"enjoyed being with his grandparents and loved his cousins and aunts. It was all about Jula, Zosia and ciocia Renatka.\"\n\nLike his father as a boy in Gomel, Michael loves soccer. He plays for **Marin FC** and trains most days of the week. His cousins Ariana and Aiden are part of his growing-up years.\n\nMichael's story is just beginning.",
+      "highlights": [
+        "Born Jan 4, 2014 in Tarzana, California",
+        "Named for great-grandfather Mikhail Mazo",
+        "Son of Alec and Edyta; older brother of Leia",
+        "Plays soccer for Marin FC"
+      ],
+      "bio_sources": [
+        "Michael's birth certificate (Dropbox)",
+        "Alec's biography draft (named for Mikhail)",
+        "Edyta's journal 'Pmietnik Edyta'"
+      ],
+      "birth": "2014-01-04"
     },
     {
       "id": "leia",
@@ -903,13 +1667,39 @@
       "living": true,
       "facts": [
         {
-          "fact": "Daughter of Alec Mazo and Edyta Agata Mazo. Middle name Renata; possibly after Edyta's sister Renata.",
-          "source": "Alec biography draft; Leia's birth certificate (namesake note only)",
-          "confidence": "confirmed parentage; namesake speculative"
+          "fact": "Born Jun 18, 2017, Providence Tarzana Medical Center, Los Angeles",
+          "source": "Leia's birth certificate (Dropbox: Leia Mazo/Leia Mazo b-certificate.jpeg) ; Biography timeline notes (Biography timeline notes)",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Middle name Renata; possibly after Edyta's sister Renata",
+          "source": "Leia's birth certificate (Dropbox: Leia Mazo/Leia Mazo b-certificate.jpeg)",
+          "confidence": "speculative (namesake)"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Leia Renata Mazo** was born on **June 18, 2017**, at Providence Tarzana Medical Center in Los Angeles, the daughter of Alec and Edyta Mazo and the younger sister of Michael.\n\nHer middle name, Renata, may honor her mother's sister Renata, though that is not confirmed. She is part of the youngest generation of a family whose roots run from Borisov, Kherson, Kyiv and Gomel to Warsaw and Zuzela.\n\nEdyta's journal follows Leia's early years fondly: her first clear \"mama,\" her stubborn determination, and her love of unicorns, including a unicorn Halloween costume that helped get her to a dance class. Edyta describes her as agile, athletic, expressive and quick to learn.\n\nLeia's story is just beginning.",
+      "photos": [
+        {
+          "src": "photos/people/leia.jpg",
+          "caption": "Leia Mazo with her stuffed bunny",
+          "credit": "Gmail attachment \"Leia's picture\" from Edyta, Nov 28 2025 (IMG_2905.jpg)",
+          "placeholder": false,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Leia Renata Mazo** was born on **June 18, 2017**, at Providence Tarzana Medical Center in Los Angeles, the daughter of Alec and Edyta Mazo and the younger sister of Michael.\n\nHer middle name, Renata, may honor her mother's sister Renata, though that is not confirmed. She is part of the youngest generation of a family whose roots run from Borisov, Kherson, Kyiv and Gomel to Warsaw and Zuzela.\n\nEdyta's journal follows Leia's early years fondly: her first clear \"mama,\" her stubborn determination, and her love of unicorns, including a unicorn Halloween costume that helped get her to a dance class. Edyta describes her as agile, athletic, expressive and quick to learn.\n\nLeia's story is just beginning.",
+      "highlights": [
+        "Born Jun 18, 2017 in Los Angeles",
+        "Daughter of Alec and Edyta; younger sister of Michael",
+        "Middle name Renata, possibly after her aunt Renata (unconfirmed)"
+      ],
+      "bio_sources": [
+        "Leia's birth certificate (Dropbox)",
+        "Edyta's journal 'Pmietnik Edyta'"
+      ],
+      "birth": "2017-06-18"
     },
     {
       "id": "ariana",
@@ -919,13 +1709,33 @@
       "living": true,
       "facts": [
         {
-          "fact": "Daughter of Eugene (Yevgeny) Mazo and Sabina. Cousin of Michael and Leia.",
-          "source": "Alec biography draft",
+          "fact": "Genya and Sabina's daughter, cousin of Michael and Leia",
+          "source": "memory ; Alec biography draft (Alec biography draft)",
           "confidence": "likely"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Ariana Mazo** is the daughter of Yevgeny \"Genya\" Mazo and Sabina, and Alec's niece. She is a cousin of Michael and Leia.\n\nAriana was born around the same time as her cousins, and Alec hoped the cousins would grow up together. The families have spent time together at gatherings and trips, even though Genya's family lived in Rhode Island by 2019.\n\nAs a child, there is little more to record yet. Her story is still being written.",
+      "photos": [
+        {
+          "src": "photos/people/ariana.jpg",
+          "caption": "Probably Ariana Mazo, the girl in pink, with her family by the Christmas tree (Drive file \"2021-12 Sabina Upload\") Probable identification.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": true,
+          "note": "Probable identification",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Ariana Mazo** is the daughter of Yevgeny \"Genya\" Mazo and Sabina, and Alec's niece. She is a cousin of Michael and Leia.\n\nAriana was born around the same time as her cousins, and Alec hoped the cousins would grow up together. The families have spent time together at gatherings and trips, even though Genya's family lived in Rhode Island by 2019.\n\nAs a child, there is little more to record yet. Her story is still being written.",
+      "highlights": [
+        "Daughter of Genya and Sabina",
+        "Niece of Alec; cousin of Michael and Leia",
+        "Part of the youngest generation of the Mazo family in America"
+      ],
+      "bio_sources": [
+        "Alec's biography draft",
+        "Family memory"
+      ]
     },
     {
       "id": "aiden",
@@ -935,13 +1745,33 @@
       "living": true,
       "facts": [
         {
-          "fact": "Son of Eugene (Yevgeny) Mazo and Sabina.",
-          "source": "Alec biography draft",
+          "fact": "Genya and Sabina's son",
+          "source": "Alec biography draft (Alec biography draft)",
           "confidence": "likely"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Aiden Mazo** is the son of Yevgeny \"Genya\" Mazo and Sabina, and Alec's nephew. He is a cousin of Michael and Leia, and Ariana's brother.\n\nLike his sister, Aiden is part of the youngest generation of the Mazo family in America, the grandchildren of Anatoly and Natalia. The cousins have spent time together at family gatherings and trips.\n\nAs a child, there is little more to record yet. His story is still being written.",
+      "photos": [
+        {
+          "src": "photos/people/aiden.jpg",
+          "caption": "Probably Aiden Mazo, the boy, with his family by the Christmas tree (Drive file \"2021-12 Sabina Upload\") Probable identification.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": true,
+          "note": "Probable identification",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Aiden Mazo** is the son of Yevgeny \"Genya\" Mazo and Sabina, and Alec's nephew. He is a cousin of Michael and Leia, and Ariana's brother.\n\nLike his sister, Aiden is part of the youngest generation of the Mazo family in America, the grandchildren of Anatoly and Natalia. The cousins have spent time together at family gatherings and trips.\n\nAs a child, there is little more to record yet. His story is still being written.",
+      "highlights": [
+        "Son of Genya and Sabina",
+        "Nephew of Alec; cousin of Michael and Leia",
+        "Ariana's brother; part of the youngest Mazo generation in America"
+      ],
+      "bio_sources": [
+        "Alec's biography draft",
+        "Family memory"
+      ]
     },
     {
       "id": "valeriy_nisenbaum",
@@ -951,13 +1781,43 @@
       "living": true,
       "facts": [
         {
-          "fact": "Younger brother of Natalia Yakovlevna Mazo. Son of Yakov B. Nisenbaum and Svetlana Nisenbaum. Alec's maternal uncle.",
+          "fact": "Natalia's younger brother; Alec's maternal uncle",
           "source": "Alec, Dec 23 2026",
           "confidence": "confirmed"
+        },
+        {
+          "fact": "Immigrated to the US after Alec's family (after March 1991); now lives in the San Francisco Bay Area",
+          "source": "Alec, Dec 23 2026",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Possible public record: San Francisco business registration for 'Rhondo Limousine' (certificate 0424318), owner 'Nisenbaum Valeriy', business address 562 37th Ave Apt 1, San Francisco 94121 (Outer Richmond); started Jan 2 2008, administratively closed Jun 30 2019. An FMCSA carrier record (USDOT 2688183) lists Valeriy Nisenbaum dba Rhondo Limousine, San Francisco, inactive. Not confirmed to be the same person.",
+          "source": "SF Open Data registered business locations (data.sf.gov g8m3-pdis); FMCSA census via truckdispatchexperts.com",
+          "confidence": "likely (name and Bay Area match; relationship not confirmed)"
         }
       ],
-      "biography": "",
-      "photos": []
+      "biography": "**Valeriy Nisenbaum** is Alec's maternal uncle, the younger brother of Natalia Yakovlevna and the son of Yakov Borisovich Nisenbaum and Svetlana Alexandrovna Nisenbaum. He grew up in the Nisenbaum household in Gomel.\n\nValeriy immigrated to the United States **after** his sister's family arrived in March 1991, and he now lives in the **San Francisco Bay Area**, near Natalia and the rest of the family.\n\nLittle else is recorded about him in the family research so far. A San Francisco business registration for \"Rhondo Limousine,\" owned by a \"Nisenbaum Valeriy,\" ran from 2008 to 2019, and a federal carrier record lists the same business. The name and the Bay Area match, but nothing confirms that this is the same person (**unconfirmed**).\n\nAs the younger son of Yakov and Svetlana, Valeriy may remember family stories, birth towns and wartime experiences that would fill in the maternal side of the tree, which is the least documented branch.",
+      "photos": [
+        {
+          "src": "photos/people/valeriy_nisenbaum.jpg",
+          "caption": "No known photo; period image of San Francisco Bay Area, 1990s–2020s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Valeriy Nisenbaum** is Alec's maternal uncle, the younger brother of Natalia Yakovlevna and the son of Yakov Borisovich Nisenbaum and Svetlana Alexandrovna Nisenbaum. He grew up in the Nisenbaum household in Gomel.\n\nValeriy immigrated to the United States **after** his sister's family arrived in March 1991, and he now lives in the **San Francisco Bay Area**, near Natalia and the rest of the family.\n\nLittle else is recorded about him in the family research so far. A San Francisco business registration for \"Rhondo Limousine,\" owned by a \"Nisenbaum Valeriy,\" ran from 2008 to 2019, and a federal carrier record lists the same business. The name and the Bay Area match, but nothing confirms that this is the same person (**unconfirmed**).\n\nAs the younger son of Yakov and Svetlana, Valeriy may remember family stories, birth towns and wartime experiences that would fill in the maternal side of the tree, which is the least documented branch.",
+      "highlights": [
+        "Natalia's younger brother; son of Yakov and Svetlana",
+        "Immigrated after March 1991",
+        "Lives in the San Francisco Bay Area"
+      ],
+      "bio_sources": [
+        "Alec, Dec 23, 2026",
+        "SF Open Data business registrations; FMCSA carrier record (possible match, unconfirmed)"
+      ]
     },
     {
       "id": "lazar_mazo",
@@ -997,8 +1857,18 @@
           "confidence": "inferred from patronymic"
         }
       ],
-      "biography": "Leizer (Lazar) Shmuyilovich Mazo was Mikhail's father and Alec's great-grandfather. He was head of supply at the Borisov bread factory. Open List records him as Jewish, from a white-collar family, with primary education, born in Novo-Borisov. Rosenbloom gives birth year 1893 and says he was shot on Dec 27, 1937. Open List gives birth year 1894, arrest on Aug 15, 1937, sentence on Jan 8, 1938, and shooting in Minsk on Feb 3, 1938. Both accounts agree that he was rehabilitated; Open List dates the rehabilitation to Oct 31, 1959, case KGB RB 14980-s. The same case number also covers Izrail Yankelevich Zeltser, sentenced and shot on the Open List dates, which supports those dates but does not prove them. His wife, Mikhail's mother, is unknown. Alec remembers the execution in 1937. Sources: Open List; Alexander Rosenbloom; Alec, Dec 23 2026. Confidence: identity confirmed; dates in conflict.",
-      "photos": [],
+      "biography": "**Leizer Shmuyilovich Mazo** (Russian form Lazar; Alec's oral form Lazorevich belongs to his son) was Alec's paternal great-grandfather and the father of Mikhail Lazarevich Mazo. He was born in Borisov, in the railway district of Novo-Borisov according to the Open List database. The sources disagree on the year: the Borisov historian Alexander Rosenbloom gives 1893, Open List gives 1894.\n\nIn 1920, the year the Red Army pushed the Polish forces back across the Berezina, his son Mikhail was born. His Open List entry describes him as Jewish, \"from white-collar employees,\" with primary education.\n\nBy the 1930s Leizer worked at the **Borisov bread factory**, which began operating on November 7, 1932. He was **head of its supply department** (*nachalnik otdela snabzheniya*), the person responsible for getting flour, fuel and materials to a mechanized bakery in a decade of rationing and shortages.\n\nIn the summer of 1937 Stalin and NKVD chief Yezhov launched the mass operations of the Great Terror. In borderland Belarus, NKVD Order No. 00485, the \"Polish operation,\" swept up tens of thousands of ordinary people on fabricated charges of espionage and conspiracy. On **August 15, 1937**, Leizer was arrested. He was charged as a member of a \"counter-revolutionary group\" and with anti-Soviet agitation. Like most victims of the purge, he was judged not in open court but by an NKVD troika, a three-man panel with no defense. He was sentenced to death with confiscation of property. Mikhail was seventeen.\n\nThe date of his death is in conflict. Rosenbloom gives **December 27, 1937**, and Alec remembers the execution as 1937. Open List gives a sentence on January 8, 1938 and a shooting in **Minsk on February 3, 1938**. The same case file, KGB RB 14980-s, also covers another Novo-Borisov man, Izrail Yankelevich Zeltser, who was sentenced and shot on the Open List dates, which supports those dates without proving them. His burial place is unknown. After Stalin's death Leizer was **rehabilitated**; Open List dates this to October 31, 1959, by the Presidium of the Minsk oblast court.\n\nHis wife, Mikhail's mother, is not named in any record found so far. In January 1942 Mikhail wrote from Saratov \"to my dear mommy,\" which suggests she was still alive then, but that is an inference. Four years after Leizer's death, in October 1941, the Jews of Borisov who had not escaped east were murdered in the ghetto.",
+      "photos": [
+        {
+          "src": "photos/people/lazar_mazo.jpg",
+          "caption": "No known photo; period image of Borisov, Belarus, 1920s–1930s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "birth": "1893 (Rosenbloom) / 1894 (Open List)",
       "death": "1937-12-27 (Rosenbloom; confirmed by Alec) / shot 1938-02-03 in Minsk (Open List)",
       "birth_place": "Borisov, Belarus (Open List: Novo-Borisov)",
@@ -1008,6 +1878,19 @@
         "Leizer Shmuilovich Mazo (other transliteration)",
         "Lazar (Russian form; Alec's oral form)",
         "Open List gives birth year 1894"
+      ],
+      "bio_markdown": "**Leizer Shmuyilovich Mazo** (Russian form Lazar; Alec's oral form Lazorevich belongs to his son) was Alec's paternal great-grandfather and the father of Mikhail Lazarevich Mazo. He was born in Borisov, in the railway district of Novo-Borisov according to the Open List database. The sources disagree on the year: the Borisov historian Alexander Rosenbloom gives 1893, Open List gives 1894.\n\nIn 1920, the year the Red Army pushed the Polish forces back across the Berezina, his son Mikhail was born. His Open List entry describes him as Jewish, \"from white-collar employees,\" with primary education.\n\nBy the 1930s Leizer worked at the **Borisov bread factory**, which began operating on November 7, 1932. He was **head of its supply department** (*nachalnik otdela snabzheniya*), the person responsible for getting flour, fuel and materials to a mechanized bakery in a decade of rationing and shortages.\n\nIn the summer of 1937 Stalin and NKVD chief Yezhov launched the mass operations of the Great Terror. In borderland Belarus, NKVD Order No. 00485, the \"Polish operation,\" swept up tens of thousands of ordinary people on fabricated charges of espionage and conspiracy. On **August 15, 1937**, Leizer was arrested. He was charged as a member of a \"counter-revolutionary group\" and with anti-Soviet agitation. Like most victims of the purge, he was judged not in open court but by an NKVD troika, a three-man panel with no defense. He was sentenced to death with confiscation of property. Mikhail was seventeen.\n\nThe date of his death is in conflict. Rosenbloom gives **December 27, 1937**, and Alec remembers the execution as 1937. Open List gives a sentence on January 8, 1938 and a shooting in **Minsk on February 3, 1938**. The same case file, KGB RB 14980-s, also covers another Novo-Borisov man, Izrail Yankelevich Zeltser, who was sentenced and shot on the Open List dates, which supports those dates without proving them. His burial place is unknown. After Stalin's death Leizer was **rehabilitated**; Open List dates this to October 31, 1959, by the Presidium of the Minsk oblast court.\n\nHis wife, Mikhail's mother, is not named in any record found so far. In January 1942 Mikhail wrote from Saratov \"to my dear mommy,\" which suggests she was still alive then, but that is an inference. Four years after Leizer's death, in October 1941, the Jews of Borisov who had not escaped east were murdered in the ghetto.",
+      "highlights": [
+        "Born 1893 (Rosenbloom) or 1894 (Open List) in Novo-Borisov",
+        "Head of supply at the Borisov bread factory, which opened in 1932",
+        "Arrested Aug 15, 1937 in the Great Terror; shot Dec 27, 1937 or Feb 3, 1938",
+        "Rehabilitated after Stalin's death (Open List: Oct 31, 1959)",
+        "His wife, Mikhail's mother, is still unknown"
+      ],
+      "bio_sources": [
+        "Open List, 'Мазо Лейзер Шмуйлович (1894)', case KGB RB 14980-s: https://ru.openlist.wiki/Мазо_Лейзер_Шмуйлович_(1894)",
+        "Alexander Rosenbloom, 'Мученики ГУЛАГа' and 'Память на крови' (rosenbloom.info)",
+        "Alec, Dec 23, 2026; research/kgb/findings.md"
       ]
     },
     {
@@ -1028,11 +1911,32 @@
           "confidence": "not found"
         }
       ],
-      "biography": "Known only from his son Leizer's patronymic, Shmuyilovich, which means Leizer's father was named Shmuil (Samuel). Inferred from the patronymic. No record naming him has been found. He is not on the transcribed part of the 1906 Borisov district voters' list; the only Mazo named Samuil there is Samuil Zalmanovich of Borisov, and nothing identifies him as Shmuil. Source: JewishGen Belarus SIG, 1906 Borisov Uyezd Duma List. Confidence: inferred from patronymic; otherwise unknown.",
-      "photos": [],
+      "biography": "**Shmuylo (Shmuil) Mazo** is the earliest name we can reach on Alec's paternal line, and we reach it only through his son. Soviet records call Alec's great-grandfather *Leizer Shmuyilovich* Mazo, and a Russian patronymic is simply the father's given name with \"-ovich\" added. So Leizer's father was named Shmuil, the Yiddish form of Samuel. No document found so far names Shmuil himself: no birth, marriage or death record, no date, no occupation.\n\nWhat we do have is the town. Borisov (Barysaw), on the Berezina River about 75 km northeast of Minsk, had been home to Mazo families for generations before Leizer was born in 1893 or 1894. The imperial revision lists (tax censuses) of 1834, 1850 and 1858 record Mazo households among both the merchants and the petty bourgeois, the townspeople who traded, clerked and kept workshops. Several of those men were named Shmuilo or Shmuylo: a 22-year-old merchant's grandson in 1850, a 55-year-old townsman with sons Abram and Nokhim, a 37-year-old in 1834. The 1906 Borisov voters' list names property owners Nokhim Shmuylovich and Yankel Shmuylovich Mazo, who could be sons of a Shmuil, and Shmuyla Srolovich Mazo. **None of these men has been tied to Leizer's father.** They are leads, not identifications.\n\nLike most Jewish families in the Pale of Settlement, the Borisov Mazos would have spoken Yiddish at home, kept the rhythm of market days and the synagogue, and lived under imperial rules on residence, conscription and trade. When the Moscow–Brest railway arrived in 1871, a new district, Novo-Borisov, grew up around the station, with match factories, sawmills and grain depots. By 1897 Jews were more than half of Borisov's roughly 15,000 people. Leizer's own Soviet file describes him as \"from white-collar employees\" (*iz sluzhashchikh*), which hints that Shmuil's household was a literate one of clerks or commercial employees rather than manual laborers. That is an inference from one phrase.\n\nThe Borisov revision lists on JewishGen are the best hope of finding Shmuil by name, especially if a household lists a son Leizer born around 1893.",
+      "photos": [
+        {
+          "src": "photos/people/shmuil_mazo.jpg",
+          "caption": "No known photo; period image of Borisov, Belarus, late 1800s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "alternate_spellings": [
         "Shmuil",
         "Samuel"
+      ],
+      "bio_markdown": "**Shmuylo (Shmuil) Mazo** is the earliest name we can reach on Alec's paternal line, and we reach it only through his son. Soviet records call Alec's great-grandfather *Leizer Shmuyilovich* Mazo, and a Russian patronymic is simply the father's given name with \"-ovich\" added. So Leizer's father was named Shmuil, the Yiddish form of Samuel. No document found so far names Shmuil himself: no birth, marriage or death record, no date, no occupation.\n\nWhat we do have is the town. Borisov (Barysaw), on the Berezina River about 75 km northeast of Minsk, had been home to Mazo families for generations before Leizer was born in 1893 or 1894. The imperial revision lists (tax censuses) of 1834, 1850 and 1858 record Mazo households among both the merchants and the petty bourgeois, the townspeople who traded, clerked and kept workshops. Several of those men were named Shmuilo or Shmuylo: a 22-year-old merchant's grandson in 1850, a 55-year-old townsman with sons Abram and Nokhim, a 37-year-old in 1834. The 1906 Borisov voters' list names property owners Nokhim Shmuylovich and Yankel Shmuylovich Mazo, who could be sons of a Shmuil, and Shmuyla Srolovich Mazo. **None of these men has been tied to Leizer's father.** They are leads, not identifications.\n\nLike most Jewish families in the Pale of Settlement, the Borisov Mazos would have spoken Yiddish at home, kept the rhythm of market days and the synagogue, and lived under imperial rules on residence, conscription and trade. When the Moscow–Brest railway arrived in 1871, a new district, Novo-Borisov, grew up around the station, with match factories, sawmills and grain depots. By 1897 Jews were more than half of Borisov's roughly 15,000 people. Leizer's own Soviet file describes him as \"from white-collar employees\" (*iz sluzhashchikh*), which hints that Shmuil's household was a literate one of clerks or commercial employees rather than manual laborers. That is an inference from one phrase.\n\nThe Borisov revision lists on JewishGen are the best hope of finding Shmuil by name, especially if a household lists a son Leizer born around 1893.",
+      "highlights": [
+        "Known only from his son's patronymic, Shmuyilovich",
+        "Probably lived in Borisov, a Mazo stronghold since at least the 1830s",
+        "Several Borisov men named Shmuilo appear in 1834–1906 records; none is proven to be him",
+        "Leizer's 'from white-collar employees' origin hints at a literate household (inference)"
+      ],
+      "bio_sources": [
+        "Leizer's patronymic Shmuyilovich (Open List, ru.openlist.wiki, 'Мазо Лейзер Шмуйлович (1894)')",
+        "JewishGen Belarus revision lists 1834, 1850, 1858 and the 1906 Borisov Duma voters' list (research/jewishgen/mazo-borisov-2026-12-23.md)"
       ]
     },
     {
@@ -1048,10 +1952,31 @@
           "confidence": "confirmed (oral)"
         }
       ],
-      "biography": "Tadeusz Śliwiński was named by Alec as Edyta's paternal grandfather, husband of Janina Śliwińska and father of Leszek. No dates or records tied to him were found. The surname Śliwiński is very common in Poland, so name matches alone do not identify him. Source: Alec, oral, Dec 23 2026. Confidence: confirmed as a name and relationship; other details unknown.",
-      "photos": [],
+      "biography": "**Tadeusz Śliwiński** is Edyta's paternal grandfather, the husband of Janina Śliwińska and the father of Leszek Śliwiński. Alec named him on December 23, 2026. No dates, places or occupation have been found for him.\n\nBecause Leszek is from Warsaw and was born around 1953, Tadeusz and Janina probably lived in or near Warsaw, but that is an inference. Tadeusz's generation lived through Poland's hardest years: the German invasion of September 1939, the occupation, and the Warsaw Uprising of August–October 1944, after which most of the city was destroyed. After the war came communist rule and the rebuilding of the capital.\n\nThe surname Śliwiński is very common in Poland, with more than 17,000 bearers, including over 700 in Warsaw. So name matches alone cannot identify him. The Warsaw Rising Museum lists about 30 insurgents named Śliwiński, including a Tadeusz Śliwiński born in 1924, but nothing links any of them to the family.\n\nWarsaw civil records and cemetery lists may reveal more once dates are known, and Edyta's family may remember stories about him.",
+      "photos": [
+        {
+          "src": "photos/people/tadeusz_sliwinski.jpg",
+          "caption": "No known photo; period image of Warsaw, Poland, 1920s–1950s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "alternate_spellings": [
         "Tadeusz Sliwinski (without diacritics, as Alec typed it)"
+      ],
+      "bio_markdown": "**Tadeusz Śliwiński** is Edyta's paternal grandfather, the husband of Janina Śliwińska and the father of Leszek Śliwiński. Alec named him on December 23, 2026. No dates, places or occupation have been found for him.\n\nBecause Leszek is from Warsaw and was born around 1953, Tadeusz and Janina probably lived in or near Warsaw, but that is an inference. Tadeusz's generation lived through Poland's hardest years: the German invasion of September 1939, the occupation, and the Warsaw Uprising of August–October 1944, after which most of the city was destroyed. After the war came communist rule and the rebuilding of the capital.\n\nThe surname Śliwiński is very common in Poland, with more than 17,000 bearers, including over 700 in Warsaw. So name matches alone cannot identify him. The Warsaw Rising Museum lists about 30 insurgents named Śliwiński, including a Tadeusz Śliwiński born in 1924, but nothing links any of them to the family.\n\nWarsaw civil records and cemetery lists may reveal more once dates are known, and Edyta's family may remember stories about him.",
+      "highlights": [
+        "Edyta's paternal grandfather; father of Leszek",
+        "Husband of Janina Śliwińska",
+        "Probably lived in or near Warsaw (inference)",
+        "No dates or records found"
+      ],
+      "bio_sources": [
+        "Alec, oral, Dec 23, 2026",
+        "Internetowy słownik nazwisk w Polsce, Śliwiński: https://nazwiska.ijppan.pl/haslo/show/name/%C5%9Aliwi%C5%84ski"
       ]
     },
     {
@@ -1067,10 +1992,30 @@
           "confidence": "confirmed (oral)"
         }
       ],
-      "biography": "Janina Śliwińska was named by Alec as Edyta's paternal grandmother and wife of Tadeusz Śliwiński. Her maiden name was not given. No dates or records tied to her were found. Source: Alec, oral, Dec 23 2026. Confidence: confirmed as a name and relationship; other details unknown.",
-      "photos": [],
+      "biography": "**Janina Śliwińska** is Edyta's paternal grandmother, the wife of Tadeusz Śliwiński and the mother of Leszek Śliwiński. Alec named her on December 23, 2026. Her maiden name was not given, and no dates, places or occupation have been found for her.\n\nIf the family lived in Warsaw, as Leszek's birthplace suggests (**inference**), Janina would have lived through the German occupation and the destruction of the city in 1944, and then the postwar years of rebuilding under communist rule. Records don't say where she was during the war.\n\nJanina is a very common Polish given name of her generation, and Śliwińska is a common surname, so records will be hard to match without more details. Her maiden name would be the key to tracing her own family line. Edyta or her father Leszek may know it.",
+      "photos": [
+        {
+          "src": "photos/people/janina_sliwinska.jpg",
+          "caption": "No known photo; period image of Warsaw, Poland, 1920s–1950s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "alternate_spellings": [
         "Janina Sliwinska (without diacritics, as Alec typed it)"
+      ],
+      "bio_markdown": "**Janina Śliwińska** is Edyta's paternal grandmother, the wife of Tadeusz Śliwiński and the mother of Leszek Śliwiński. Alec named her on December 23, 2026. Her maiden name was not given, and no dates, places or occupation have been found for her.\n\nIf the family lived in Warsaw, as Leszek's birthplace suggests (**inference**), Janina would have lived through the German occupation and the destruction of the city in 1944, and then the postwar years of rebuilding under communist rule. Records don't say where she was during the war.\n\nJanina is a very common Polish given name of her generation, and Śliwińska is a common surname, so records will be hard to match without more details. Her maiden name would be the key to tracing her own family line. Edyta or her father Leszek may know it.",
+      "highlights": [
+        "Edyta's paternal grandmother; mother of Leszek",
+        "Wife of Tadeusz Śliwiński",
+        "Maiden name not recorded",
+        "No dates or records found"
+      ],
+      "bio_sources": [
+        "Alec, oral, Dec 23, 2026"
       ]
     },
     {
@@ -1091,10 +2036,32 @@
           "confidence": "likely (unconfirmed identification)"
         }
       ],
-      "biography": "Józef Gulik was named by Alec as Edyta's maternal grandfather, husband of Janina Gulik née Godlewska. No dates were given by the family. A Zuzela parish cemetery list, grave D78, records a Józef Gulik who died 31 Aug 1999 aged 79, buried with a Janina Gulik who died 21 Dec 2009 aged 89. The same grave also lists a Józef Gulik and a Stanisława Gulik with no dates. The names and shared grave fit, but no record yet ties that grave to this family. Confidence: relationship confirmed; grave match likely, unconfirmed.",
-      "photos": [],
+      "biography": "**Józef Gulik** is Edyta's maternal grandfather, the husband of Janina Gulik (née Godlewska) and the father of Krystyna Gulik (Śliwińska). Alec named him on December 23, 2026. The family gave no dates.\n\nThe Zuzela parish publishes a list of burials in its cemetery. **Grave D78** lists a **Józef Gulik who died on August 31, 1999, aged 79**, which would put his birth around 1920, buried with a Janina Gulik who died in 2009 aged 89. The same grave also lists a Józef Gulik and a Stanisława Gulik with no dates, perhaps an older generation. The names, the shared grave, the ages, which fit parents of a daughter born around 1954, and the location in Krystyna's home village all fit. But no record yet ties the grave to this family, so the match is **likely but unconfirmed**.\n\nIf he was born around 1920, Józef was a young man when Germany invaded Poland in September 1939 and occupied the region. After the war, rural Masovia came under communist rule, and village families farmed small plots while the state pressed for collectivization, which largely failed in Poland. Records don't say what work he did.\n\nGulik is a rare surname in Poland, with fewer than 400 bearers. The Zuzela cemetery lists 12 Gulik burials, which suggests the family had roots in the parish. Edyta or Krystyna could confirm whether Józef and Janina are buried in Zuzela.",
+      "photos": [
+        {
+          "src": "photos/people/jozef_gulik.jpg",
+          "caption": "No known photo; period image of Zuzela, Poland, 1920s–1950s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "alternate_spellings": [
         "Jozef Gulik (without diacritics, as Alec typed it)"
+      ],
+      "bio_markdown": "**Józef Gulik** is Edyta's maternal grandfather, the husband of Janina Gulik (née Godlewska) and the father of Krystyna Gulik (Śliwińska). Alec named him on December 23, 2026. The family gave no dates.\n\nThe Zuzela parish publishes a list of burials in its cemetery. **Grave D78** lists a **Józef Gulik who died on August 31, 1999, aged 79**, which would put his birth around 1920, buried with a Janina Gulik who died in 2009 aged 89. The same grave also lists a Józef Gulik and a Stanisława Gulik with no dates, perhaps an older generation. The names, the shared grave, the ages, which fit parents of a daughter born around 1954, and the location in Krystyna's home village all fit. But no record yet ties the grave to this family, so the match is **likely but unconfirmed**.\n\nIf he was born around 1920, Józef was a young man when Germany invaded Poland in September 1939 and occupied the region. After the war, rural Masovia came under communist rule, and village families farmed small plots while the state pressed for collectivization, which largely failed in Poland. Records don't say what work he did.\n\nGulik is a rare surname in Poland, with fewer than 400 bearers. The Zuzela cemetery lists 12 Gulik burials, which suggests the family had roots in the parish. Edyta or Krystyna could confirm whether Józef and Janina are buried in Zuzela.",
+      "highlights": [
+        "Edyta's maternal grandfather; father of Krystyna",
+        "Husband of Janina née Godlewska",
+        "Possible grave in Zuzela: died Aug 31, 1999, aged 79 (likely, unconfirmed)",
+        "Gulik is a rare surname, with several burials in Zuzela"
+      ],
+      "bio_sources": [
+        "Alec, oral, Dec 23, 2026",
+        "Zuzela parish cemetery burial list, grave D78: https://parafiazuzela.pl/images/cmentarz/Baza%20osob%20pochowanych%20na%20cmentarzu%20w%20Zuzeli%203.pdf",
+        "Internetowy słownik nazwisk w Polsce, Gulik"
       ]
     },
     {
@@ -1120,10 +2087,32 @@
           "confidence": "context only"
         }
       ],
-      "biography": "Janina Gulik, née Godlewska, was named by Alec as Edyta's maternal grandmother and wife of Józef Gulik. No dates were given by the family. Grave D78 in the Zuzela parish cemetery lists a Janina Gulik who died 21 Dec 2009 aged 89, with Józef Gulik. The list does not give a maiden name, so it does not show that this Janina was born Godlewska. The cemetery also lists many other Godlewski and Godlewska burials. Confidence: relationship confirmed; grave match likely, unconfirmed.",
-      "photos": [],
+      "biography": "**Janina Gulik (née Godlewska)** is Edyta's maternal grandmother, the wife of Józef Gulik and the mother of Krystyna Gulik (Śliwińska). Alec named her on December 23, 2026, and gave her maiden name. The family gave no dates.\n\n**Grave D78** in the Zuzela parish cemetery lists a **Janina Gulik who died on December 21, 2009, aged 89**, which would put her birth around 1920, buried with Józef Gulik. The list does not give maiden names, so it does not show that this Janina was born Godlewska. The match is **likely but unconfirmed**.\n\nGodlewski is a surname that comes from villages named Godlewo in the Łomża area and is common in Mazovia and Podlasie. The Zuzela cemetery lists more than a hundred Godlewski and Godlewska burials, so Janina's family was likely rooted in the parish, though none of those burials can be tied to her.\n\nEdyta remembers that family vacations were trips \"to my grandma's village.\" Since her mother Krystyna is from Zuzela, that village may well have been Zuzela and the grandmother Janina (**speculative**). If so, the village was a place of summer visits for the Warsaw grandchildren.",
+      "photos": [
+        {
+          "src": "photos/people/janina_gulik.jpg",
+          "caption": "No known photo; period image of Zuzela, Poland, 1920s–1950s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "alternate_spellings": [
         "Janina Gulik, maiden name Godlewska (as Alec typed it)"
+      ],
+      "bio_markdown": "**Janina Gulik (née Godlewska)** is Edyta's maternal grandmother, the wife of Józef Gulik and the mother of Krystyna Gulik (Śliwińska). Alec named her on December 23, 2026, and gave her maiden name. The family gave no dates.\n\n**Grave D78** in the Zuzela parish cemetery lists a **Janina Gulik who died on December 21, 2009, aged 89**, which would put her birth around 1920, buried with Józef Gulik. The list does not give maiden names, so it does not show that this Janina was born Godlewska. The match is **likely but unconfirmed**.\n\nGodlewski is a surname that comes from villages named Godlewo in the Łomża area and is common in Mazovia and Podlasie. The Zuzela cemetery lists more than a hundred Godlewski and Godlewska burials, so Janina's family was likely rooted in the parish, though none of those burials can be tied to her.\n\nEdyta remembers that family vacations were trips \"to my grandma's village.\" Since her mother Krystyna is from Zuzela, that village may well have been Zuzela and the grandmother Janina (**speculative**). If so, the village was a place of summer visits for the Warsaw grandchildren.",
+      "highlights": [
+        "Edyta's maternal grandmother; maiden name Godlewska",
+        "Wife of Józef Gulik; mother of Krystyna",
+        "Possible grave in Zuzela: died Dec 21, 2009, aged 89 (likely, unconfirmed)",
+        "'Grandma's village' in Edyta's journal may be Zuzela (speculative)"
+      ],
+      "bio_sources": [
+        "Alec, oral, Dec 23, 2026",
+        "Zuzela parish cemetery burial list, grave D78",
+        "Edyta's journal 'Pmietnik Edyta'"
       ]
     },
     {
@@ -1139,11 +2128,32 @@
           "confidence": "probable"
         }
       ],
-      "biography": "Abram Pavolotsky is known only as the father of Khaim Abramovich Pavolotsky. The name is inferred from the patronymic Abramovich on the album back and in the 1937 catalog. No dates, town, or record naming Abram himself have been found. Confidence: probable, inferred from the patronymic.",
-      "photos": [],
+      "biography": "**Abram Pavolotsky** (also spelled Povolotsky) is Alec's great-great-grandfather on his paternal grandmother's side, and like Shmuil Mazo he is known only through his son's name. On the back of a portrait labeled \"Dedushka Yefim,\" someone wrote the full name **Паволоцкий Хаим Абрамович**, *Pavolotsky Khaim Abramovich*. A 1937 Kyiv library record of a public-health booklet lists the same full name. *Abramovich* means \"son of Abram,\" so Yefim's father was named Abram. The inference is **probable**: patronymics were reliable, but no record of Abram himself has been found, and we have no dates, town or occupation for him.\n\nThe surname itself carries a clue about where the family may have come from. According to the surname scholar Alexander Beider, *Pavolotsky/Povolotsky* derives from **Pavoloch**, a shtetl on the Pavolochka River in Skvira district of Kyiv Governorate, about 60 miles southwest of Kyiv (today in Zhytomyr Oblast). Jews had lived there since at least the eighteenth century; 526 were counted in 1764. Surrounded by rich farmland, the Jewish families of Pavoloch lived by trade and craft: iron and hardware shops, general stores, grain dealing, tailoring, and hauling goods to the markets of Skvira and Berdichev. Whether Abram was born in Pavoloch, or whether his family had already moved to a larger city such as Kyiv or Kherson, is not known. The surname keeps the shtetl's memory either way.\n\nAbram would have been a young man or a father in the last decades of the Russian Empire, when Jews in the Ukrainian provinces lived through the pogroms that followed 1881 and 1905, the upheavals of the First World War and the Civil War, and the Soviet reorganization of the 1920s. Records don't say how any of this touched him. His son Khaim, known in the family as Yefim or Fima, was living in Kherson with his wife Lyusiena by 1925.",
+      "photos": [
+        {
+          "src": "photos/people/abram_pavolotsky.jpg",
+          "caption": "No known photo; period image of Ukraine, late 1800s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
       "birth_place": "Ukraine (probable)",
       "alternate_spellings": [
         "Abram Povolotsky"
+      ],
+      "bio_markdown": "**Abram Pavolotsky** (also spelled Povolotsky) is Alec's great-great-grandfather on his paternal grandmother's side, and like Shmuil Mazo he is known only through his son's name. On the back of a portrait labeled \"Dedushka Yefim,\" someone wrote the full name **Паволоцкий Хаим Абрамович**, *Pavolotsky Khaim Abramovich*. A 1937 Kyiv library record of a public-health booklet lists the same full name. *Abramovich* means \"son of Abram,\" so Yefim's father was named Abram. The inference is **probable**: patronymics were reliable, but no record of Abram himself has been found, and we have no dates, town or occupation for him.\n\nThe surname itself carries a clue about where the family may have come from. According to the surname scholar Alexander Beider, *Pavolotsky/Povolotsky* derives from **Pavoloch**, a shtetl on the Pavolochka River in Skvira district of Kyiv Governorate, about 60 miles southwest of Kyiv (today in Zhytomyr Oblast). Jews had lived there since at least the eighteenth century; 526 were counted in 1764. Surrounded by rich farmland, the Jewish families of Pavoloch lived by trade and craft: iron and hardware shops, general stores, grain dealing, tailoring, and hauling goods to the markets of Skvira and Berdichev. Whether Abram was born in Pavoloch, or whether his family had already moved to a larger city such as Kyiv or Kherson, is not known. The surname keeps the shtetl's memory either way.\n\nAbram would have been a young man or a father in the last decades of the Russian Empire, when Jews in the Ukrainian provinces lived through the pogroms that followed 1881 and 1905, the upheavals of the First World War and the Civil War, and the Soviet reorganization of the 1920s. Records don't say how any of this touched him. His son Khaim, known in the family as Yefim or Fima, was living in Kherson with his wife Lyusiena by 1925.",
+      "highlights": [
+        "Father of Yefim (Khaim Abramovich) Pavolotsky, inferred from the patronymic Abramovich",
+        "No dates, town or occupation found",
+        "The surname probably comes from the shtetl of Pavoloch, southwest of Kyiv (possible lead)"
+      ],
+      "bio_sources": [
+        "Album photo back 017a, 'Паволоцкий Хаим Абрамович' (Anatoly Drive share, Dec 24, 2026)",
+        "1937 bibliographic record: https://rusist.info/book/7092972",
+        "JewishGen KehilaLinks, Pavoloch: https://kehilalinks.jewishgen.org/pavoloch/pavaloc.his.htm"
       ]
     },
     {
@@ -1164,13 +2174,34 @@
           "confidence": "probable"
         }
       ],
-      "biography": "Iosif ('Izya') Golubov was addressed in Kherson in August 1925, and a photo back places 'Isya' in Kherson in December 1936. Toddler Valentina called him Uncle Iosif. Because Lyusiena's maiden name was Golubova, he was probably her brother. That relationship is probable, not proven. His later fate is unknown. Confidence: Kherson presence confirmed; sibling link probable.",
-      "photos": [],
+      "biography": "**Iosif \"Izya\" Golubov** appears in the family album as the person the Pavolotskys sent their portraits to. On August 6, 1925, Lyusiena and Fima dedicated a Kherson studio portrait \"To dear, good Izya and Sonya Golubov.\" Two days earlier, a portrait of their toddler daughter Valentina was addressed \"To beloved and good Uncle Iosif and Aunt Sonya, as a good, bright keepsake.\" Anatoly's filenames call him \"Dyadya Izya\" (Uncle Izya), and a photo of Lyusiena with \"Isya\" is dated **December 1936, Kherson**.\n\nBecause Lyusiena's maiden name was Golubova, and because her daughter called him uncle, Iosif was very likely Lyusiena's brother, a son of Alexander Golubov and Berta Golubenko (**probable**). He could also have been a cousin or another close relative. Sonya was his wife.\n\nIosif and Sonya stayed in Kherson at least into the mid-1930s, while Lyusiena and Yefim moved on to Kharkov and Kyiv. Kherson in those years was a Soviet port and industrial town recovering from the Civil War and the famine of 1921–22, with Yiddish schools and vocational institutes in the 1920s and 1930s. In October 1940 Yefim came back to Kherson on editorial business, and he may have seen the Golubovs then, though no record says so.\n\nWhat happened to Iosif and Sonya in the war is unknown. German forces occupied Kherson in August 1941, and most of the city's Jews who had not evacuated were murdered in September 1941. Whether the Golubovs escaped east is one of the questions for Anatoly. A 1992 note from \"Lena Levina, first wife of their Oleg\" to \"Aunt Lyusya\" hints at later Golubov or Levin relatives, but the connection is unclear.",
+      "photos": [
+        {
+          "src": "photos/people/iosif_golubov.jpg",
+          "caption": "Iosif (\"Izya\") Golubov, seated at right beside Lyusiena (album 016 \"Lyusia i Dyadya Izya\") Probable identification.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)",
+          "placeholder": false,
+          "probable": true,
+          "note": "Probable identification",
+          "portrait": true
+        }
+      ],
       "birth_place": "Ukraine (probable)",
       "alternate_spellings": [
         "Izya Golubov",
         "Isya Golubov",
         "Dyadya Izya"
+      ],
+      "bio_markdown": "**Iosif \"Izya\" Golubov** appears in the family album as the person the Pavolotskys sent their portraits to. On August 6, 1925, Lyusiena and Fima dedicated a Kherson studio portrait \"To dear, good Izya and Sonya Golubov.\" Two days earlier, a portrait of their toddler daughter Valentina was addressed \"To beloved and good Uncle Iosif and Aunt Sonya, as a good, bright keepsake.\" Anatoly's filenames call him \"Dyadya Izya\" (Uncle Izya), and a photo of Lyusiena with \"Isya\" is dated **December 1936, Kherson**.\n\nBecause Lyusiena's maiden name was Golubova, and because her daughter called him uncle, Iosif was very likely Lyusiena's brother, a son of Alexander Golubov and Berta Golubenko (**probable**). He could also have been a cousin or another close relative. Sonya was his wife.\n\nIosif and Sonya stayed in Kherson at least into the mid-1930s, while Lyusiena and Yefim moved on to Kharkov and Kyiv. Kherson in those years was a Soviet port and industrial town recovering from the Civil War and the famine of 1921–22, with Yiddish schools and vocational institutes in the 1920s and 1930s. In October 1940 Yefim came back to Kherson on editorial business, and he may have seen the Golubovs then, though no record says so.\n\nWhat happened to Iosif and Sonya in the war is unknown. German forces occupied Kherson in August 1941, and most of the city's Jews who had not evacuated were murdered in September 1941. Whether the Golubovs escaped east is one of the questions for Anatoly. A 1992 note from \"Lena Levina, first wife of their Oleg\" to \"Aunt Lyusya\" hints at later Golubov or Levin relatives, but the connection is unclear.",
+      "highlights": [
+        "Lived in Kherson in 1925 and December 1936",
+        "Called 'Uncle Iosif' by toddler Valentina",
+        "Probably Lyusiena's brother (probable)",
+        "Wartime fate unknown"
+      ],
+      "bio_sources": [
+        "Album backs 018a, 169a, 154a and filenames 016, 156 (Anatoly Drive share, Dec 24, 2026; photos/catalog.md)",
+        "Lyusiena's death certificate (maiden name Golubova)"
       ]
     },
     {
@@ -1186,8 +2217,104 @@
           "confidence": "confirmed"
         }
       ],
-      "biography": "Sonya Golubova was addressed with Iosif Golubov in Kherson in August 1925, and toddler Valentina called her Aunt Sonya. She was Iosif's wife. Her later fate is unknown. Confidence: confirmed as named on the 1925 dedications.",
-      "photos": []
+      "biography": "**Sonya Golubova** was the wife of Iosif \"Izya\" Golubov of Kherson. She is named alongside him in the warm dedications the Pavolotskys wrote on their 1925 portraits: \"To dear, good Izya and Sonya Golubov, from the loving and devoted Lyusien and Fima Pavolotsky. Kherson, 6 Aug 1925,\" and, on toddler Valentina's portrait two days earlier, \"To beloved and good Uncle Iosif and Aunt Sonya.\"\n\nNothing else is recorded about her: no maiden name, dates, birthplace or occupation. The surname Golubova is her married name, taken from Iosif. If Iosif was Lyusiena's brother (**probable**), Sonya was Lyusiena's sister-in-law.\n\nThe dedications suggest a close family circle in Kherson in the mid-1920s. Photographs were still a studio luxury for many families, and sending a portrait with a handwritten dedication was a way of keeping relatives close. The couple were still in Kherson in December 1936, when a photo of Lyusiena with \"Isya\" was dated there.\n\nLike Iosif, Sonya's fate in the Second World War is unknown. Kherson was occupied in August 1941, and most Jews who remained were killed that September. Whether she and Iosif evacuated, and whether they had children, are questions only the family can answer.",
+      "photos": [
+        {
+          "src": "photos/people/sonya_golubova.jpg",
+          "caption": "No known photo; period image of Kherson, Ukraine, 1920s–1930s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Sonya Golubova** was the wife of Iosif \"Izya\" Golubov of Kherson. She is named alongside him in the warm dedications the Pavolotskys wrote on their 1925 portraits: \"To dear, good Izya and Sonya Golubov, from the loving and devoted Lyusien and Fima Pavolotsky. Kherson, 6 Aug 1925,\" and, on toddler Valentina's portrait two days earlier, \"To beloved and good Uncle Iosif and Aunt Sonya.\"\n\nNothing else is recorded about her: no maiden name, dates, birthplace or occupation. The surname Golubova is her married name, taken from Iosif. If Iosif was Lyusiena's brother (**probable**), Sonya was Lyusiena's sister-in-law.\n\nThe dedications suggest a close family circle in Kherson in the mid-1920s. Photographs were still a studio luxury for many families, and sending a portrait with a handwritten dedication was a way of keeping relatives close. The couple were still in Kherson in December 1936, when a photo of Lyusiena with \"Isya\" was dated there.\n\nLike Iosif, Sonya's fate in the Second World War is unknown. Kherson was occupied in August 1941, and most Jews who remained were killed that September. Whether she and Iosif evacuated, and whether they had children, are questions only the family can answer.",
+      "highlights": [
+        "Wife of Iosif 'Izya' Golubov",
+        "Called 'Aunt Sonya' by toddler Valentina in 1925",
+        "Lived in Kherson",
+        "Maiden name and wartime fate unknown"
+      ],
+      "bio_sources": [
+        "Album backs 018a and 169a (Anatoly Drive share, Dec 24, 2026; photos/catalog.md)"
+      ]
+    },
+    {
+      "id": "edyta_grandma",
+      "name": "Edyta's grandmother (name unknown)",
+      "generation": "Edyta's grandmother",
+      "branch": "Edyta's Polish side (Śliwiński)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Family vacations were trips 'to my grandma's village' (village not named)",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx' (Dropbox: Edyta)",
+          "confidence": "confirmed that she existed; name and side unknown"
+        },
+        {
+          "fact": "Possibly the Zuzela side: Krystyna is from Zuzela, so 'grandma's village' may be Zuzela",
+          "source": "inference from Alec, oral, Dec 23 2026",
+          "confidence": "speculative"
+        }
+      ],
+      "biography": "**Edyta's grandmother** appears in the family tree as a placeholder, because Edyta's journal mentions family vacations that were trips \"to my grandma's village,\" without naming the grandmother or the village.\n\nEdyta has two known grandmothers: **Janina Gulik (née Godlewska)**, her mother's mother, from the Zuzela side, and **Janina Śliwińska**, her father's mother, from the Warsaw side. Since Krystyna is from Zuzela, \"grandma's village\" may have been Zuzela, and the grandmother may have been Janina Gulik (**speculative**). But it could also have been the other grandmother's village.\n\nThe journal passage describes a modest childhood: \"My parents never went with us on vacations unless to my grandma's village, and of course we never went skiing. It was a privilege of more wealthy kids.\" For many Polish city families in the communist years, summers in a grandparent's village were the usual holiday, with gardens, animals and cousins.\n\nEdyta could say which grandmother and which village she meant.",
+      "photos": [
+        {
+          "src": "photos/people/edyta_grandma.jpg",
+          "caption": "No known photo; period image of Poland (village not known), 1950s–1980s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Edyta's grandmother** appears in the family tree as a placeholder, because Edyta's journal mentions family vacations that were trips \"to my grandma's village,\" without naming the grandmother or the village.\n\nEdyta has two known grandmothers: **Janina Gulik (née Godlewska)**, her mother's mother, from the Zuzela side, and **Janina Śliwińska**, her father's mother, from the Warsaw side. Since Krystyna is from Zuzela, \"grandma's village\" may have been Zuzela, and the grandmother may have been Janina Gulik (**speculative**). But it could also have been the other grandmother's village.\n\nThe journal passage describes a modest childhood: \"My parents never went with us on vacations unless to my grandma's village, and of course we never went skiing. It was a privilege of more wealthy kids.\" For many Polish city families in the communist years, summers in a grandparent's village were the usual holiday, with gardens, animals and cousins.\n\nEdyta could say which grandmother and which village she meant.",
+      "highlights": [
+        "Placeholder for a grandmother mentioned in Edyta's journal",
+        "'Grandma's village' was the family's vacation spot",
+        "Possibly Janina Gulik of Zuzela (speculative)"
+      ],
+      "bio_sources": [
+        "Edyta's journal 'Pmietnik Edyta' (Dropbox)",
+        "Alec, oral, Dec 23, 2026"
+      ]
+    },
+    {
+      "id": "cousins_pl",
+      "name": "Jula and Zosia (cousins in Poland)",
+      "generation": "Edyta's nieces or cousins",
+      "branch": "Edyta's Polish side (Śliwiński)",
+      "living": true,
+      "facts": [
+        {
+          "fact": "Michael 'loved his cousins and aunts. It was all about Jula, Zosia and ciocia Renatka'",
+          "source": "Edyta's journal 'Pmietnik Edyta.docx' (Dropbox: Edyta)",
+          "confidence": "likely cousins; parents unknown"
+        }
+      ],
+      "biography": "**Jula and Zosia** are cousins in Poland whom Michael loved visiting. Edyta wrote after a winter trip to Poland: \"Michael enjoyed being with his grandparents and loved his cousins and aunts. It was all about Jula, Zosia and ciocia Renatka.\"\n\nTheir parents are not named. They may be children of Renata or Magda, which would make them Michael's cousins, or they may be related in another way. That is unconfirmed.\n\nThey are part of the Polish family circle that keeps Edyta's ties to Warsaw and her parents' homeland alive for the next generation.",
+      "photos": [
+        {
+          "src": "photos/people/cousins_pl.jpg",
+          "caption": "No known photo; period image of Poland, 2000s–2020s",
+          "credit": "Period image",
+          "placeholder": true,
+          "probable": false,
+          "note": "",
+          "portrait": true
+        }
+      ],
+      "bio_markdown": "**Jula and Zosia** are cousins in Poland whom Michael loved visiting. Edyta wrote after a winter trip to Poland: \"Michael enjoyed being with his grandparents and loved his cousins and aunts. It was all about Jula, Zosia and ciocia Renatka.\"\n\nTheir parents are not named. They may be children of Renata or Magda, which would make them Michael's cousins, or they may be related in another way. That is unconfirmed.\n\nThey are part of the Polish family circle that keeps Edyta's ties to Warsaw and her parents' homeland alive for the next generation.",
+      "highlights": [
+        "Cousins in Poland loved by Michael",
+        "Mentioned with 'ciocia Renatka'",
+        "Parents unknown"
+      ],
+      "bio_sources": [
+        "Edyta's journal 'Pmietnik Edyta' (Dropbox)"
+      ]
     }
   ],
   "relationships": [
