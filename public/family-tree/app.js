@@ -49,7 +49,7 @@ const BRANCH_IDS = {
   polish: [
     "tadeusz_sliwinski", "janina_sliwinska", "jozef_gulik", "janina_gulik",
     "leszek_sliwinski", "krystyna_sliwinska", "edyta",
-    "renata_pas", "magda", "sibling3",
+    "edyta_grandma", "renata_pas", "magda", "sibling3", "cousins_pl",
   ],
 };
 
@@ -82,11 +82,22 @@ function photoEntry(photo) {
 }
 
 function lifespan(person) {
-  if (person.living) return "Living";
   const bits = [];
   if (person.birth) bits.push(person.birth);
   if (person.death) bits.push(person.death);
-  return bits.join(" – ") || "Dates unknown";
+  if (bits.length) return bits.join(" – ");
+  return person.living ? "Living" : "Dates unknown";
+}
+
+function renderBio(markdown) {
+  const blocks = String(markdown || "").trim().split(/\n\s*\n/);
+  return blocks.map((block) => {
+    let html = esc(block.trim());
+    html = html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    html = html.replace(/\*([^*]+)\*/g, "<em>$1</em>");
+    html = html.replace(/\n/g, "<br>");
+    return `<p>${html}</p>`;
+  }).join("");
 }
 
 function shortYear(value) {
@@ -97,9 +108,9 @@ function shortYear(value) {
 }
 
 function nodeSubtitle(person) {
-  if (person.living) return person.generation;
   const years = [shortYear(person.birth), shortYear(person.death)].filter(Boolean);
-  return years.join("–") || person.birth_place || "Dates unknown";
+  if (years.length) return years.join("–");
+  return person.living ? person.generation : (person.birth_place || "Dates unknown");
 }
 
 function wrapName(name) {
@@ -174,8 +185,8 @@ function layoutTree(people) {
     rows.get(rank).push(person);
   }
   const ranks = [...rows.keys()].sort((a, b) => a - b);
-  const nodeW = 176;
-  const nodeH = 70;
+  const nodeW = 196;
+  const nodeH = 78;
   const gapX = 18;
   const coupleGap = 10;
   const gapY = 86;
@@ -266,12 +277,17 @@ function renderTree() {
   const nodes = Object.values(positions).map(({ x, y, w, h, person }) => {
     const cls = ["tree-node", person.living ? "living" : "", person.id === "alec_mazo" ? "subject" : ""].join(" ");
     const lines = wrapName(person.name);
-    const nameSvg = lines.map((line, i) => `<tspan x="10" dy="${i === 0 ? 0 : 14}">${esc(line)}</tspan>`).join("");
-    const subY = lines.length > 1 ? 52 : 44;
+    const photo = photoEntry((person.photos || [])[0]);
+    const nameSvg = lines.map((line, i) => `<tspan x="62" dy="${i === 0 ? 0 : 14}">${esc(line)}</tspan>`).join("");
+    const subY = lines.length > 1 ? 58 : 48;
+    const portrait = photo
+      ? `<image href="${esc(photo.src)}" x="6" y="8" width="48" height="62" preserveAspectRatio="xMidYMid slice"></image>`
+      : "";
     return `<g class="${cls}" data-id="${esc(person.id)}" transform="translate(${x} ${y})">
       <rect width="${w}" height="${h}" rx="10"></rect>
-      <text x="10" y="22" font-size="12" font-weight="700">${nameSvg}</text>
-      <text class="sub" x="10" y="${subY}">${esc(nodeSubtitle(person))}</text>
+      ${portrait}
+      <text x="62" y="24" font-size="12" font-weight="700">${nameSvg}</text>
+      <text class="sub" x="62" y="${subY}">${esc(nodeSubtitle(person))}</text>
     </g>`;
   });
   const stage = document.getElementById("tree-stage");
@@ -330,7 +346,9 @@ function renderPeople(filter = "") {
       ${photo ? `<img class="card-photo" src="${esc(photo.src)}" alt="${esc(photo.caption || p.name)}">` : ""}
       <h3>${esc(p.name)}</h3>
       <div class="meta">${esc(p.generation)} · ${esc(p.branch)}</div>
-      <div class="meta">${esc(lifespan(p))}${p.birth_place && !p.living ? ` · ${esc(p.birth_place)}` : ""}</div>
+      <div class="meta">${esc(lifespan(p))}${p.birth_place ? ` · ${esc(p.birth_place)}` : ""}</div>
+      ${photo && photo.placeholder ? `<div class="meta photo-note">${esc(photo.caption)}</div>` : ""}
+      ${photo && photo.probable ? `<div class="meta photo-note">Probable identification</div>` : ""}
       <span class="pill${p.living ? "" : " dead"}">${p.living ? "Living" : "Deceased"}</span>
     </button>`;
   }).join("");
@@ -460,9 +478,9 @@ function openPerson(id) {
   document.getElementById("person-body").innerHTML = `
     <p class="kicker">${esc(person.generation)} · ${esc(person.branch)}</p>
     <h2 class="person-name" id="person-name">${esc(person.name)}</h2>
-    <p class="meta">${person.living ? "Living — name and relationships only" : esc(lifespan(person))}</p>
-    ${!person.living && person.birth_place ? `<p>Birth place: ${esc(person.birth_place)}</p>` : ""}
-    ${!person.living && person.occupation ? `<p>Occupation: ${esc(person.occupation)}</p>` : ""}
+    <p class="meta">${esc(lifespan(person))}${person.living && person.birth ? " · Living" : ""}</p>
+    ${person.birth_place ? `<p>Birth place: ${esc(person.birth_place)}</p>` : ""}
+    ${person.occupation ? `<p>Occupation: ${esc(person.occupation)}</p>` : ""}
     ${person.note ? `<p>${esc(person.note)}</p>` : ""}
     <h3>Relationships</h3>
     <ul class="rel-list">${rels.map((r) => `<li><button type="button" data-id="${esc(r.id)}">${esc(r.role)}: ${esc(r.name)}</button></li>`).join("")}</ul>
@@ -475,8 +493,8 @@ function openPerson(id) {
         <p class="meta">Source: ${esc(f.source)}</p>
       </article>`).join("")}</div>
     ${leadsFor(id).length ? `<h3>Research leads</h3><p class="muted">Unproven leads, not established relatives.</p>${leadsFor(id).map((group) => `<article class="fact"><div class="confidence">unproven lead</div><p><b>${esc(group.heading)}</b></p><ul>${group.items.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></article>`).join("")}` : ""}
-    <div class="bio-slot">${person.biography ? `<h3>Biography</h3><p>${esc(person.biography)}</p>` : (person.living ? "Living — name and relationships only." : "Longer biography: to be added.")}</div>
-    <div class="photo-slot">${photos.length ? photos.map((photo) => `<figure class="person-photo"><img src="${esc(photo.src)}" alt="${esc(photo.caption || person.name)}"><figcaption>${esc(photo.caption || "")}${photo.credit ? `<span class="credit">${esc(photo.credit)}</span>` : ""}</figcaption></figure>`).join("") : "Photographs: to be added."}</div>
+    <div class="bio-slot">${person.bio_markdown || person.biography ? `<h3>Biography</h3>${renderBio(person.bio_markdown || person.biography)}${(person.highlights || []).length ? `<h3>Highlights</h3><ul>${person.highlights.map((item) => `<li>${esc(item)}</li>`).join("")}</ul>` : ""}${(person.bio_sources || []).length ? `<h3>Sources</h3><ul>${person.bio_sources.map((item) => `<li>${esc(item)}</li>`).join("")}</ul>` : ""}` : "Biography: to be added."}</div>
+    <div class="photo-slot">${photos.length ? photos.map((photo) => `<figure class="person-photo${photo.placeholder ? " placeholder-photo" : ""}"><img src="${esc(photo.src)}" alt="${esc(photo.caption || person.name)}"><figcaption>${esc(photo.caption || "")}${photo.probable ? `<span class="photo-note">Probable identification</span>` : ""}${photo.credit ? `<span class="credit">${esc(photo.credit)}</span>` : ""}</figcaption></figure>`).join("") : "Photographs: to be added."}</div>
   `;
   document.getElementById("person-panel").hidden = false;
   history.replaceState(null, "", `#person/${id}`);

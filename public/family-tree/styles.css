@@ -209,6 +209,9 @@ th { color: var(--muted); font-weight: 600; }
 }
 .bio-slot h3 { margin-top: 0; }
 .photo-slot { color: var(--muted); }
+.photo-note { color: var(--muted); font-size: 0.82rem; }
+.placeholder-photo img { object-fit: cover; }
+.tree-node image { pointer-events: none; }
 .card-photo {
   width: 100%;
   height: 180px;

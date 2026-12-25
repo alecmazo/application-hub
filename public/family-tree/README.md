@@ -16,11 +16,11 @@ The pages read one file, [`data.json`](data.json). To add a longer biography or 
 ]
 ```
 
-Family photographs used on the site live in [`photos/`](photos/). They come from Anatoly Mazo's album. Two 1978 photographs of Mikhail and Lyusiena with Alec are published with Alec's approval. Other living-person privacy rules are unchanged: names and relationships only, and no birth dates, health information, street addresses, phone numbers, or emails.
+Person portraits live in [`photos/people/`](photos/people/), one image for each person on the tree. A placeholder is a period image labeled as having no known photo. Album photographs also live in [`photos/`](photos/).
 
-Living people must stay limited to names and relationships. Do not add birth dates, health information, street addresses, phone numbers, emails, or certificate images.
+Living people now have biographies and photographs. The pages stay marked `noindex`.
 
-A privacy-safe GEDCOM download is [`tree.ged`](tree.ged).
+The GEDCOM download is [`tree.ged`](tree.ged).
 
 These pages include `<meta name="robots" content="noindex">`.
 
