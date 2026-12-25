@@ -215,6 +215,10 @@ Yakov and Svetlana later came to the United States and lived in San Francisco. S
 
 Gomel, on the Sozh River in south-eastern Belarus, was a large industrial city. It was badly destroyed in the Second World War and rebuilt afterward. By the 1970s and 1980s it was a typical Soviet regional capital, with factories, institutes and rows of apartment blocks. Award notes record Mikhail's last award on 24 July 1985 in Gomel, so he was there by that date. The Mazo and Nisenbaum families came together there. Anatoly, the son of Mikhail and Valentina, and Natalia, the daughter of Yakov and Svetlana, married, and they had two sons: Alec and his younger brother Eugene (Yevgeny, "Genya").
 
+![Mikhail Lazarevich Mazo with his grandson Alec, 1978. The back reads 25 July 1978, grandfather with grandson.](photos/063-mikhail-mazo-with-grandson-alec-1978.jpg)
+
+![Lyusiena Povolotskaya with her great-grandson Alec, 1978. The back reads 10 August 1978.](photos/128-lyusiena-pavolotskaya-with-alec-1978.jpg)
+
 [[PHOTO PLACEHOLDER: the old kitchen photo from Gomel (Alec and Genya)]]
 
 On April 26, 1986, the reactor at Chernobyl, just across the border in Ukraine, exploded. Gomel and its region were among the areas contaminated by fallout. For many families in Belarus, the disaster added to the feeling that the Soviet system was failing.
@@ -229,6 +233,7 @@ In San Francisco the family built new lives. In time Alec married Edyta, who had
 
 **Sources for this chapter**
 - Alec, December 23, 2026; Alec biography draft (from Alec's journals and his October 2026 answers), as cited in tree.json.
+- Mazo family album, courtesy of Anatoly Mazo: photographs of Mikhail with Alec and of Lyusiena with Alec, 1978.
 - Wikipedia, "Gomel" (wartime destruction, postwar rebuilding, Chernobyl): https://en.wikipedia.org/wiki/Gomel
 - Death certificates of Valentina Mazo, Svetlana Nisenbaum and Yakov Nisenbaum (US residence figures).
 - tree.json.

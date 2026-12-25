@@ -16,7 +16,7 @@ The pages read one file, [`data.json`](data.json). To add a longer biography or 
 ]
 ```
 
-Family photographs used on the site live in [`photos/`](photos/). They come from Anatoly Mazo's album. Photos that show Alec as a baby are not published.
+Family photographs used on the site live in [`photos/`](photos/). They come from Anatoly Mazo's album. Two 1978 photographs of Mikhail and Lyusiena with Alec are published with Alec's approval. Other living-person privacy rules are unchanged: names and relationships only, and no birth dates, health information, street addresses, phone numbers, or emails.
 
 Living people must stay limited to names and relationships. Do not add birth dates, health information, street addresses, phone numbers, emails, or certificate images.
 
