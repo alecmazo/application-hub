@@ -4,7 +4,7 @@
 
 > **How to read this story.** Names follow the family documents: the death certificates Anatoly sent in November 2020 and the Belarusian archive records. Spellings Alec remembered by ear (Pavolotskaya, Luciena, Savelyeva) are treated as alternates. Facts that come from a document are told plainly. Where the story fills in what life was probably like, it says so with words like "probably" or "like most families of their town". Links that are not proven are labeled as unproven.
 >
-> **Images.** Lines like `![caption](story-img/...)` mark period pictures from Wikimedia Commons that are public domain or freely licensed. Credits are in `story-img/manifest.json`. Lines like `[[PHOTO PLACEHOLDER: ...]]` mark places for the family's own photographs.
+> **Images.** Lines like `![caption](story-img/...)` mark period pictures from Wikimedia Commons that are public domain or freely licensed. Credits are in `story-img/manifest.json`. Family photographs come from the Mazo family album, courtesy of Anatoly Mazo. Lines like `[[PHOTO PLACEHOLDER: ...]]` mark places still waiting for a family photograph.
 >
 > **Privacy.** Living family members appear only by name and relationship.
 
@@ -110,15 +110,23 @@ Mikhail became a doctor. We do not know where he studied. Borisov produced a str
 
 On June 22, 1941, Germany invaded the Soviet Union. German troops entered Borisov on July 2. In August, hundreds of the town's Jews were murdered. About 7,000 were then forced into a closed ghetto. On October 20–21, 1941, more than 7,000 Jews were murdered at the airport outside Borisov. Rosenbloom's list of the Borisov ghetto dead includes about a dozen people named Mazo, among them Mendel, Yosef, Sonia and Grigori. We do not know whether any of them were close relatives of Mikhail. Some Jews escaped to join the partisans; Rosenbloom mentions a David (Daniil) Mazo who did. A later JewishGen search also lists Borisov Mazo partisans in brigade 106, but those names are unproven leads, not established relatives. Whether Mikhail's mother survived the war, and where she was, is unknown.
 
+![Mikhail Mazo in a peaked cap. The back reads: “To my dear mommy and relatives, from Misha who loves them. 22 January 1942, Saratov.”](photos/005-mikhail-mazo-young-in-cap-saratov-1942.jpg)
+
+Photo backs from the family album place Mikhail in Saratov on 22 January 1942 and again on 17 August 1942. Both dedications are signed by Misha. The August note is addressed to his parents and to Valya; two further names on that line are only partly legible. That the family, or part of it, was evacuated to Saratov is a possible reading of these notes. It is not proven.
+
+![Mikhail Mazo in uniform. The back reads: “To my dear parents, Valya, and two further names that are only partly legible, from Misha. 17 August 1942, Saratov.”](photos/002-mikhail-mazo-young-officer-saratov-1942.jpg)
+
 ![A Soviet military doctor examines a wounded soldier in a mobile field hospital, Kursk region, August 1943](story-img/03-military-doctor-field-hospital-1943.jpg)
 
-Mikhail served as a doctor in the Soviet Army. Rosenbloom lists "Мазо Михаил Лазаревич (1920), майор медслужбы", a major of the medical service, among the front-line doctors born in Borisov. He also lists him among the Borisov natives who lived to see victory and came home with state awards. The specific medals, his units and the places where he served have not yet been found. The Soviet military medical service ran a chain of care from the front line back to base hospitals. Medics and stretcher-bearers carried the wounded from the battlefield, and doctors worked in regimental aid posts and mobile field hospitals, operating, transfusing blood and deciding who could be moved further back. Many of the doctors and nurses were women. Physicians who served through the war often stayed in the army afterward, and that seems to be what Mikhail did.
+Mikhail served as a doctor in the Soviet Army. Rosenbloom lists "Мазо Михаил Лазаревич (1920), майор медслужбы", a major of the medical service, among the front-line doctors born in Borisov. He also lists him among the Borisov natives who lived to see victory and came home with state awards. Award notes from the family papers record him as a captain, with a Stalin commendation, Order No. 317, on 29 March 1945, with the East Prussian group southwest of Königsberg. The Soviet military medical service ran a chain of care from the front line back to base hospitals. Medics and stretcher-bearers carried the wounded from the battlefield, and doctors worked in regimental aid posts and mobile field hospitals, operating, transfusing blood and deciding who could be moved further back. Many of the doctors and nurses were women. Physicians who served through the war often stayed in the army afterward, and that seems to be what Mikhail did.
 
 ![A Soviet army surgeon and his team during a blood transfusion operation, 1942](story-img/03-field-surgeon-operation-1942.jpg)
 
-Mikhail married Valentina, who was also a physician. She was born on March 2, 1924, in Ukraine, the daughter of Yefim Povolotsky and Lyusiena Povolotskaya; her story is told in the next chapter. As a Soviet Army medical officer, Mikhail was posted from city to city, and the family moved with him, Valentina practicing medicine alongside him. They had two sons, Anatoly and Eugene. Eventually the family settled in Gomel, in south-eastern Belarus. Alec notes that the family did not live in Gomel for generations; they moved there. A JewishGen marriage record shows a Borisov Mazo, Mordukh son of Srol, marrying in Gomel in 1911; that is a lead only, and it does not place this family in Gomel then.
+Mikhail married Valentina, who was also a physician. She was born on March 2, 1924, in Ukraine, the daughter of Yefim Povolotsky and Lyusiena Povolotskaya; her story is told in the next chapter. As a Soviet Army medical officer, Mikhail was posted from city to city, and the family moved with him, Valentina practicing medicine alongside him. A photo back dated August 1951 places Mikhail in Novocherkassk. An identity certificate on the back of a portrait names Major of the Medical Service Mazo Mikhail Lazarevich on 8 November 1953. The unit stamp on that certificate may read as the Odessa Military District, but the stamp is only partly legible. Award notes say he was a lieutenant colonel of the medical service by April 1970, and that his last award was on 24 July 1985 in Gomel. They had two sons, Anatoly and Eugene. Eventually the family settled in Gomel, in south-eastern Belarus. Alec notes that the family did not live in Gomel for generations; they moved there. A JewishGen marriage record shows a Borisov Mazo, Mordukh son of Srol, marrying in Gomel in 1911; that is a lead only, and it does not place this family in Gomel then.
 
-Mikhail died in the Soviet Union, in 1988 or earlier, according to Alec's recollection. His exact date and place of death are not yet known. His grandson Michael, Alec's son, was named for him.
+![Mikhail Mazo in the uniform of a major. The back certifies the identity of Major of the Medical Service Mazo Mikhail Lazarevich, 8 November 1953.](photos/003-mikhail-mazo-major-medical-service-1953.jpg)
+
+Mikhail was still receiving an award in Gomel on 24 July 1985. Alec remembers that he died in the Soviet Union in 1988 or earlier. Taken together, those two notes put his death between 1985 and 1988. The exact date and place are still unknown. His grandson Michael, Alec's son, was named for him.
 
 [[PHOTO PLACEHOLDER: Mikhail and Valentina together, or with their sons]]
 
@@ -126,32 +134,55 @@ Mikhail died in the Soviet Union, in 1988 or earlier, according to Alec's recoll
 - Alexander Rosenbloom, "Врачи-фронтовики из города Борисова": https://rosenbloom.info/doctors/doctors.html; "Мазо из города Борисова": https://rosenbloom.info/mazo/mazo.html
 - Jewish Virtual Library, "Borisov, Belarus" (occupation and ghetto).
 - JewishGen, "Death in Ghetto Borisov: Residents of Borisov" (list compiled by Alexander Rosenbloom), saved as research/bio/sources/ghetto.txt.
+- Mazo family album, courtesy of Anatoly Mazo: photo backs dated Saratov, 22 January 1942 and 17 August 1942; Novocherkassk, August 1951; identity certificate, 8 November 1953.
+- Award notes for Mikhail Lazarevich Mazo, as supplied for this update.
 - Alec, December 23, 2026; death certificate of Valentina Mazo (emailed by Anatoly, November 11, 2020); tree.json.
 
 ---
 
 ## 4. The Povolotsky women of Ukraine
 
-![A street corner in Kharkiv, Ukraine, around 1950 (the family's Ukrainian town is not known)](story-img/04-kharkiv-street-1950.jpg)
+![A street corner in Kharkiv, Ukraine, around 1950. The death certificates give only Ukraine as the birthplace; photo backs later place the family in Kherson and Kyiv.](story-img/04-kharkiv-street-1950.jpg)
 
 Valentina's family came from Ukraine. The oldest known members are her mother's parents, Alexander Golubov and Berta Golubenko, both born in Ukraine. Nothing else about them has been found: no dates, no town, no occupations. Their daughter was Lyusiena Alexandrovna Povolotskaya, née Golubova, born on February 17, 1904, in Ukraine. Her patronymic, Alexandrovna, confirms that her father was Alexander.
 
-Lyusiena married Yefim Povolotsky, also born in Ukraine. His dates, birthplace and work are unknown. They had two daughters. Valentina was born in 1924, and Inna was born on September 12, 1933. Between those births came the great famine of 1932–1933 in Soviet Ukraine, the Holodomor, and the upheavals of collectivization. Whether the family was touched by them, we do not know. The death certificates give only "Ukraine" as the birthplace, so the town is still missing.
+Lyusiena married Yefim Povolotsky, also born in Ukraine. The death certificates of their daughters name him Yefim Povolotsky. The back of his portrait in the family album reads "Паволоцкий Хаим Абрамович", Pavolotsky Khaim Abramovich. The certificate spelling Povolotsky stays the main form on this site; Pavolotsky is the spelling written on the album backs. His birth date is still unknown. The patronymic Abramovich means that his father was named Abram. That name is inferred from the patronymic only; no record naming Abram has been found.
 
-Lyusiena's American death certificate describes her occupation as homemaker, self-employed, for 50 years. That phrase is a standard entry on California certificates and tells us little about her earlier life in the Soviet Union. She lived a long life. She died in San Francisco on September 9, 2001, aged 97, a widow, and was buried at Home of Peace Cemetery in Colma. Her daughter Inna gave the information for the certificate.
+![Yefim Povolotsky. The back of this portrait reads “Pavolotsky Khaim Abramovich.”](photos/017-yefim-pavolotsky-portrait.jpg)
+
+The initials on that album back match a 1940 Kyiv credential issued to Kh. A. Pavolotsky for the Health Commissariat journal *Shlyakh do zdorov'ya*, for a trip to Odesa and Kherson in September and October 1940. The credential is not signed with the full name, so identifying it as Yefim's is likely, not certain.
+
+![Lyusiena and Yefim Pavolotsky, Kherson, 6 August 1925. The back is addressed to dear Izya and Sonya Golubov.](photos/018-lyusiena-and-yefim-pavolotsky-kherson-1925.jpg)
+
+A studio portrait of the young couple is dedicated on the back to Izya and Sonya Golubov, from Lyusien and Fima Pavolotsky, Kherson, 6 August 1925. A toddler portrait of Valya, dated Kherson, 4 August 1925, is addressed to Uncle Iosif and Aunt Sonya and says she was one year and five months old. That age points to a birth around March 1924, which fits the certificate date of 2 March 1924. The certificate date remains the documented birth date; the photo-back age is supporting evidence, inferred from the note. Izya is a familiar form of Iosif. Because Lyusiena's maiden name was Golubova, Iosif Golubov was probably her brother or another close relative, and Sonya his wife. That relationship is inferred, not proven. The toddler's back also carries a surname that may read Gubovich; that reading is uncertain and unexplained.
+
+![Valentina as a toddler. The back reads Kherson, 4 August 1925, and says she was one year and five months old.](photos/169-valentina-mazo-toddler-kherson-1925.jpg)
+
+They had two daughters. Valentina was born in 1924, and Inna was born on September 12, 1933. Between those births came the great famine of 1932–1933 in Soviet Ukraine, the Holodomor, and the upheavals of collectivization. Whether the family was touched by them, we do not know. The death certificates give only "Ukraine" as the birthplace, so the birth town is still missing. Photo backs do place the family in Kyiv in April 1939 and in 1940, which fits the 1940 Kyiv credential.
+
+![A girl seated on a sofa. The album labels this photograph “Mama,” and the back reads “April 1939, Kyiv.” A catalog note describes the same number as an older woman with glasses and a girl; this copy shows a girl. She is not labeled here as Valentina.](photos/132-valentina-mazo-girl-kyiv-1939.jpg)
+
+Lyusiena's American death certificate describes her occupation as homemaker, self-employed, for 50 years. That phrase is a standard entry on California certificates and tells us little about her earlier life in the Soviet Union. Photo backs place her in Moscow in October 1944, and with Inna in Moscow on 25 June 1945. Album portraits show her in military uniform with medals and shoulder boards, including one whose back is dated January 1948. The uniform suggests that she served in the war. Her role is unknown. She lived a long life. She died in San Francisco on September 9, 2001, aged 97, a widow, and was buried at Home of Peace Cemetery in Colma. Her daughter Inna gave the information for the certificate.
 
 [[PHOTO PLACEHOLDER: Lyusiena Povolotskaya]]
 
-Valentina became a physician and married Mikhail Mazo. Her death certificate records a doctorate and 50 years in the profession. She moved from city to city with Mikhail's army postings. After Mikhail's death, and after her son Anatoly's family emigrated in March 1991, Valentina herself immigrated to the United States. (Her certificate says she had been in the US since 1944, which does not fit the family's history and is probably a clerical error.) She lived in San Francisco for 27 years and died there on July 30, 2019, aged 95. She was buried at Home of Peace in Colma.
+![Lyusiena Povolotskaya in uniform. The back is dated January 1948.](photos/030-lyusiena-pavolotskaya-uniform-1948.jpg)
+
+![Lyusiena Povolotskaya with Inna. The back is addressed from Moscow, 25 June 1945, and names grandmother and Innochka.](photos/122-lyusiena-and-inna-moscow-1945.jpg)
+
+Valentina became a physician and married Mikhail Mazo. Her death certificate records a doctorate and 50 years in the profession. A photo back dates a portrait of her to December 1943; the place on that line may read Odessa, but it is only partly legible. She moved from city to city with Mikhail's army postings. After Mikhail's death, and after her son Anatoly's family emigrated in March 1991, Valentina herself immigrated to the United States. (Her certificate says she had been in the US since 1944, which does not fit the family's history and is probably a clerical error.) She lived in San Francisco for 27 years and died there on July 30, 2019, aged 95. She was buried at Home of Peace in Colma.
+
+![Valentina Mazo. The back reads December 1943; the place may be Odessa, but the word is only partly legible.](photos/019-valentina-mazo-december-1943.jpg)
 
 Inna, Valentina's younger sister, became a design engineer in electronics, with a bachelor's degree and 40 years in the profession. Soviet engineering was one of the fields where Jewish women found professional careers in large numbers after the war. Inna later came to San Francisco too. She died there on May 30, 2015, aged 81, and her nephew Anatoly gave the information for her certificate.
 
 [[PHOTO PLACEHOLDER: Valentina and Inna, or Valentina with her family]]
 
-Three generations of women of this line, Lyusiena, Valentina and Inna, ended their lives in San Francisco and lie in the same cemetery in Colma. That is a long way from the unknown Ukrainian town where they were born.
+Three generations of women of this line, Lyusiena, Valentina and Inna, ended their lives in San Francisco and lie in the same cemetery in Colma. That is a long way from the Ukrainian towns named on the certificates only as Ukraine.
 
 **Sources for this chapter**
 - Death certificates of Lyusiena Povolotskaya, Valentina Mazo and Inna Povolotskaya, emailed by Anatoly to Alec, November 11, 2020 (Gmail, subject "documents").
+- Mazo family album, courtesy of Anatoly Mazo: photo backs for portraits 017, 018, 019, 030, 122, 132 and 169, and the 1940 Kyiv credential of Kh. A. Pavolotsky.
 - Alec, December 23, 2026; research/biographies.md; tree.json.
 
 ---
@@ -182,7 +213,7 @@ Yakov and Svetlana later came to the United States and lived in San Francisco. S
 
 ![Savieckaja Street in Gomel in the 1930s](story-img/06-gomel-savieckaja-street-1930s.jpg)
 
-Gomel, on the Sozh River in south-eastern Belarus, was a large industrial city. It was badly destroyed in the Second World War and rebuilt afterward. By the 1970s and 1980s it was a typical Soviet regional capital, with factories, institutes and rows of apartment blocks. The Mazo and Nisenbaum families came together there. Anatoly, the son of Mikhail and Valentina, and Natalia, the daughter of Yakov and Svetlana, married, and they had two sons: Alec and his younger brother Eugene (Yevgeny, "Genya").
+Gomel, on the Sozh River in south-eastern Belarus, was a large industrial city. It was badly destroyed in the Second World War and rebuilt afterward. By the 1970s and 1980s it was a typical Soviet regional capital, with factories, institutes and rows of apartment blocks. Award notes record Mikhail's last award on 24 July 1985 in Gomel, so he was there by that date. The Mazo and Nisenbaum families came together there. Anatoly, the son of Mikhail and Valentina, and Natalia, the daughter of Yakov and Svetlana, married, and they had two sons: Alec and his younger brother Eugene (Yevgeny, "Genya").
 
 [[PHOTO PLACEHOLDER: the old kitchen photo from Gomel (Alec and Genya)]]
 
@@ -243,4 +274,4 @@ Edyta is one of four children. Later she came to the United States, where she me
 
 ## Epilogue: What is still missing
 
-The story has gaps, and each gap is a question someone in the family may be able to answer. Who was Mikhail's mother, Leizer's wife? Which Shmuil was Leizer's father? When and where did Mikhail die, and in which cities did his postings take the family? What were the home towns of the Povolotskys, Golubovs, Nisenbaums and Savelevs? Are Józef and Janina Gulik the couple in grave D78 in Zuzela? And where do Alec's closest DNA matches fit in? Any photograph, letter or document the family still has could fill one of these spaces, which is why the placeholders above are left open.
+The story has gaps, and each gap is a question someone in the family may be able to answer. Who was Mikhail's mother, Leizer's wife? Which Shmuil was Leizer's father? Mikhail's death now falls between his last award in Gomel on 24 July 1985 and Alec's recollection of 1988 or earlier, but the exact date and place are still unknown. Photo backs name Kherson, Kyiv, Saratov, Moscow and Novocherkassk, yet the birth towns of the Povolotskys, Golubovs, Nisenbaums and Savelevs are still missing from the certificates. Is the 1940 Kyiv credential of Kh. A. Pavolotsky Yefim's? Was Abram, inferred only from Yefim's patronymic, his father? Who were Izya (Iosif) and Sonya Golubov to Lyusiena? What was Lyusiena's wartime role? Who is the girl in the April 1939 Kyiv photograph? Are Józef and Janina Gulik the couple in grave D78 in Zuzela? And where do Alec's closest DNA matches fit in? Any photograph, letter or document the family still has could fill one of these spaces, which is why the remaining placeholders above are left open.

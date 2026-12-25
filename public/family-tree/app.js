@@ -72,6 +72,12 @@ function personById(id) {
   return state.people[id];
 }
 
+function photoEntry(photo) {
+  if (!photo) return null;
+  if (typeof photo === "string") return { src: photo, caption: "", credit: "" };
+  return photo;
+}
+
 function lifespan(person) {
   if (person.living) return "Living";
   const bits = [];
@@ -314,14 +320,17 @@ function renderPeople(filter = "") {
     const stem = q.replace(/(skaya|sky|ski)$/i, "");
     return stem.length >= 5 && hay.includes(stem);
   });
-  grid.innerHTML = people.map((p) => `
+  grid.innerHTML = people.map((p) => {
+    const photo = photoEntry((p.photos || [])[0]);
+    return `
     <button type="button" class="card" data-id="${esc(p.id)}">
+      ${photo ? `<img class="card-photo" src="${esc(photo.src)}" alt="${esc(photo.caption || p.name)}">` : ""}
       <h3>${esc(p.name)}</h3>
       <div class="meta">${esc(p.generation)} · ${esc(p.branch)}</div>
       <div class="meta">${esc(lifespan(p))}${p.birth_place && !p.living ? ` · ${esc(p.birth_place)}` : ""}</div>
       <span class="pill${p.living ? "" : " dead"}">${p.living ? "Living" : "Deceased"}</span>
-    </button>
-  `).join("");
+    </button>`;
+  }).join("");
 }
 
 function renderTimeline() {
@@ -444,7 +453,7 @@ function openPerson(id) {
   const person = personById(id);
   if (!person) return;
   const rels = relationshipsFor(id).map((rel) => relLabel(rel, id)).filter(Boolean);
-  const photos = person.photos || [];
+  const photos = (person.photos || []).map(photoEntry).filter(Boolean);
   document.getElementById("person-body").innerHTML = `
     <p class="kicker">${esc(person.generation)} · ${esc(person.branch)}</p>
     <h2 class="person-name" id="person-name">${esc(person.name)}</h2>
@@ -464,7 +473,7 @@ function openPerson(id) {
       </article>`).join("")}</div>
     ${leadsFor(id).length ? `<h3>Research leads</h3><p class="muted">Unproven leads, not established relatives.</p>${leadsFor(id).map((group) => `<article class="fact"><div class="confidence">unproven lead</div><p><b>${esc(group.heading)}</b></p><ul>${group.items.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></article>`).join("")}` : ""}
     <div class="bio-slot">${person.biography ? `<h3>Biography</h3><p>${esc(person.biography)}</p>` : (person.living ? "Living — name and relationships only." : "Longer biography: to be added.")}</div>
-    <div class="photo-slot">${photos.length ? photos.map((src) => `<img src="${esc(src)}" alt="">`).join("") : "Photographs: to be added."}</div>
+    <div class="photo-slot">${photos.length ? photos.map((photo) => `<figure class="person-photo"><img src="${esc(photo.src)}" alt="${esc(photo.caption || person.name)}"><figcaption>${esc(photo.caption || "")}${photo.credit ? `<span class="credit">${esc(photo.credit)}</span>` : ""}</figcaption></figure>`).join("") : "Photographs: to be added."}</div>
   `;
   document.getElementById("person-panel").hidden = false;
   history.replaceState(null, "", `#person/${id}`);

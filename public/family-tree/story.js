@@ -25,22 +25,32 @@ function credit(item) {
   return `<span class="credit">${esc(item.author)} · ${license} · <a href="${esc(item.source_url)}" rel="noopener noreferrer">Wikimedia Commons</a></span>`;
 }
 
-function figure(file, caption, manifest) {
-  const item = manifest[file];
+const ALBUM_CREDIT = "Mazo family album (courtesy of Anatoly Mazo)";
+
+function figure(src, caption, manifest) {
+  const family = src.startsWith("photos/");
+  const file = src.split("/").pop();
+  const item = family ? null : manifest[file];
   const alt = caption || item?.caption || file;
-  return `<figure class="story-figure">
-    <img src="story-img/${esc(file)}" alt="${esc(alt)}" loading="lazy" width="1200">
-    <figcaption>${esc(alt)}${credit(item)}</figcaption>
+  const creditHtml = family
+    ? `<span class="credit">${esc(ALBUM_CREDIT)}</span>`
+    : credit(item);
+  return `<figure class="story-figure${family ? " family-figure" : ""}">
+    <img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">
+    <figcaption>${esc(alt)}${creditHtml}</figcaption>
   </figure>`;
 }
 
 function placeholder(text, photos) {
   const id = slug(text);
-  const src = photos[id];
+  const entry = photos[id];
+  const src = typeof entry === "string" ? entry : entry?.src;
   if (src) {
-    return `<figure class="story-figure">
-      <img src="${esc(src)}" alt="${esc(text)}" loading="lazy">
-      <figcaption>${esc(text)}</figcaption>
+    const caption = (entry && entry.caption) || text;
+    const creditLine = (entry && entry.credit) || ALBUM_CREDIT;
+    return `<figure class="story-figure family-figure" data-placeholder="${esc(id)}">
+      <img src="${esc(src)}" alt="${esc(caption)}" loading="lazy">
+      <figcaption>${esc(caption)}<span class="credit">${esc(creditLine)}</span></figcaption>
     </figure>`;
   }
   return `<figure class="photo-placeholder" data-placeholder="${esc(id)}">
@@ -87,11 +97,14 @@ function render(markdown, manifest, photos) {
       html.push("<hr>");
       continue;
     }
-    const image = line.match(/^!\[([^\]]*)\]\(story-img\/([^)]+)\)$/);
+    const image = line.match(/^!\[([^\]]*)\]\(((?:story-img|photos)\/[^)]+)\)$/);
     if (image) {
       flushPara();
       flushList();
-      html.push(figure(image[2], image[1], manifest));
+      const src = image[2].startsWith("story-img/") || image[2].startsWith("photos/")
+        ? image[2]
+        : `story-img/${image[2]}`;
+      html.push(figure(src, image[1], manifest));
       continue;
     }
     const hole = line.match(/^\[\[PHOTO PLACEHOLDER:\s*(.+?)\]\]$/);

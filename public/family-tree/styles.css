@@ -209,6 +209,27 @@ th { color: var(--muted); font-weight: 600; }
 }
 .bio-slot h3 { margin-top: 0; }
 .photo-slot { color: var(--muted); }
+.card-photo {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background: #efe6d8;
+  display: block;
+}
+.person-photo { margin: 0 0 14px; }
+.person-photo img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  background: #efe6d8;
+  border-radius: 10px;
+  display: block;
+}
+.person-photo figcaption { margin-top: 6px; color: var(--muted); font-size: 0.9rem; }
+.person-photo .credit, .story-figure .credit { display: block; margin-top: 3px; font-size: 0.8rem; }
 .site-footer { padding: 28px 0 40px; color: var(--muted); }
 code { font-size: 0.9em; }
 .story-callout {
@@ -244,6 +265,12 @@ code { font-size: 0.9em; }
 }
 .story-figure { margin: 1.4rem 0; }
 .story-figure img { width: 100%; height: auto; border-radius: 12px; display: block; background: #efe6d8; }
+.story-figure.family-figure img {
+  width: auto;
+  max-width: 100%;
+  max-height: 640px;
+  margin: 0 auto;
+}
 .story-figure figcaption { margin-top: 8px; color: var(--muted); font-size: 0.92rem; }
 .story-figure .credit { display: block; margin-top: 3px; font-size: 0.8rem; }
 .photo-placeholder {
