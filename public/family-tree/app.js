@@ -6,6 +6,8 @@ const GEN_RANK = {
   "Grandfather": 2,
   "Grandmother": 2,
   "Great-aunt": 2,
+  "Great-grand-uncle": 1,
+  "Great-grand-aunt (by marriage)": 1,
   "Grandfather's later spouse": 2,
   "Edyta's grandmother": 2,
   "Edyta's grandfather (paternal)": 2,
@@ -33,7 +35,8 @@ const GEN_RANK = {
 
 const BRANCH_IDS = {
   paternal: [
-    "shmuil_mazo", "lazar_mazo", "alexander_golubov", "berta_golubenko",
+    "shmuil_mazo", "lazar_mazo", "abram_pavolotsky", "alexander_golubov", "berta_golubenko",
+    "iosif_golubov", "sonya_golubova",
     "yefim_povolovsky", "lyusiena_povolotskaya", "mikhail_mazo", "valentina_mazo",
     "inna_povolotskaya", "anatoly_mazo", "natalia_mazo", "eugene_uncle",
     "alec_mazo", "eugene_brother", "sabina", "edyta", "michael", "leia", "ariana", "aiden",
@@ -247,7 +250,7 @@ function renderTree() {
     const a = positions[rel.from];
     const b = positions[rel.to];
     if (!a || !b) continue;
-    const dashed = /inferred|likely|speculative|later/.test(rel.type);
+    const dashed = /inferred|likely|probable|speculative|later/.test(`${rel.type} ${rel.confidence || ""}`);
     if (rel.type.startsWith("parent")) {
       const x1 = a.x + a.w / 2;
       const y1 = a.y + a.h;
