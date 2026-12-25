@@ -1,4 +1,11 @@
-import { useCallback, useEffect, useMemo, useState, type KeyboardEvent } from "react";
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent,
+} from "react";
 import {
   GOTSPORT_AS_OF,
   formatPoints,
@@ -15,13 +22,16 @@ import {
   DEFAULT_PAGE_VIEW,
   readPageView,
   standingsOverlayNonce,
+  tableScopeKey,
   writePageView,
   type LeagueTableRow,
   type PageView,
 } from "./league-tables";
 import {
+  openRefreshScopes,
   refreshLiveStandings,
   type LiveRefreshPrioritize,
+  type LiveRefreshResult,
 } from "./live-standings";
 import { loadRankedAge } from "./load";
 import { homeSearchAliases } from "./home";
@@ -80,6 +90,20 @@ export function sosMedianLabel(sos?: SosSummary): string {
     ? `#${sos.medianOpponentUsRank}`
     : "—";
 }
+
+function liveScopeKey(scope: LiveRefreshPrioritize): string {
+  return tableScopeKey({
+    pathway: scope.pathway,
+    tier: scope.tier,
+    conference: scope.conference,
+    ageBand: scope.ageBand,
+  });
+}
+
+/** Survives React Strict Mode remounts so open does not start the same pull twice. */
+const openedLiveScopes = new Set<string>();
+let liveRefreshChain: Promise<void> = Promise.resolve();
+let liveRefreshJobs = 0;
 
 export function teamMatchesQuery(t: RankedTeam, q: string): boolean {
   if (!q) return true;
@@ -307,6 +331,9 @@ export function useSoccerRankings() {
     );
   }
 
+  const yearRef = useRef(year);
+  yearRef.current = year;
+
   const reloadRanked = useCallback(
     (age: AgeBand) => {
       try {
@@ -323,31 +350,72 @@ export function useSoccerRankings() {
     [],
   );
 
-  async function refreshStandings(prioritize?: LiveRefreshPrioritize) {
-    setRefreshingStandings(true);
-    setStandingsNote(null);
-    setStandingsFailed(false);
-    try {
-      const result = await refreshLiveStandings({
-        prioritize,
-        onPartial: () => reloadRanked(year),
-      });
-      reloadRanked(year);
-      setMatchRefreshNonce((n) => n + 1);
-      if (result.ok) setStandingsAsOf(result.asOf);
-      setStandingsScopeLabel(result.scopeLabel);
-      setStandingsFailed(!result.ok);
-      setStandingsNote(result.note);
-      return result;
-    } catch (e) {
-      const message = e instanceof Error ? e.message : "Standings refresh failed";
-      setStandingsFailed(true);
-      setStandingsNote(message);
-      throw e;
-    } finally {
-      setRefreshingStandings(false);
+  const refreshStandings = useCallback(
+    async (prioritize?: LiveRefreshPrioritize) => {
+      setRefreshingStandings(true);
+      setStandingsNote(null);
+      setStandingsFailed(false);
+      try {
+        const result = await refreshLiveStandings({
+          prioritize,
+          onPartial: () => reloadRanked(yearRef.current),
+        });
+        reloadRanked(yearRef.current);
+        setMatchRefreshNonce((n) => n + 1);
+        if (result.ok) setStandingsAsOf(result.asOf);
+        setStandingsScopeLabel(result.scopeLabel);
+        setStandingsFailed(!result.ok);
+        setStandingsNote(result.note);
+        if (prioritize && result.ok) openedLiveScopes.add(liveScopeKey(prioritize));
+        return result;
+      } catch (e) {
+        const message = e instanceof Error ? e.message : "Standings refresh failed";
+        setStandingsFailed(true);
+        setStandingsNote(message);
+        throw e;
+      } finally {
+        if (liveRefreshJobs === 0) setRefreshingStandings(false);
+      }
+    },
+    [reloadRanked],
+  );
+
+  const enqueueLiveRefresh = useCallback(
+    (scope: LiveRefreshPrioritize, opts?: { force?: boolean }) => {
+      const key = liveScopeKey(scope);
+      if (!opts?.force && openedLiveScopes.has(key)) return liveRefreshChain;
+      openedLiveScopes.add(key);
+      liveRefreshJobs += 1;
+      setRefreshingStandings(true);
+      liveRefreshChain = liveRefreshChain
+        .catch(() => undefined)
+        .then(async () => {
+          try {
+            const result: LiveRefreshResult = await refreshStandings(scope);
+            if (!result.ok) openedLiveScopes.delete(key);
+          } catch {
+            openedLiveScopes.delete(key);
+          } finally {
+            liveRefreshJobs = Math.max(0, liveRefreshJobs - 1);
+            if (liveRefreshJobs === 0) setRefreshingStandings(false);
+          }
+        });
+      return liveRefreshChain;
+    },
+    [refreshStandings],
+  );
+
+  useEffect(() => {
+    if (status !== "ready") return;
+    for (const scope of openRefreshScopes(year)) {
+      void enqueueLiveRefresh(scope);
     }
-  }
+  }, [status, year, enqueueLiveRefresh]);
+
+  useEffect(() => {
+    if (status !== "ready" || !liveTableScope) return;
+    void enqueueLiveRefresh(liveTableScope);
+  }, [status, liveTableScope, enqueueLiveRefresh]);
 
   async function refreshFromGotsport() {
     setRefreshingMatches(true);

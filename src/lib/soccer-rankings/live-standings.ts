@@ -158,6 +158,40 @@ export type LiveRefreshResult = {
   note: string;
 };
 
+/** Default CA tables to pull when Soccer Rankings opens, for the current age. */
+export function openRefreshScopes(ageBand: AgeBand): LiveRefreshPrioritize[] {
+  if (ageBand === "U12") {
+    return [
+      {
+        pathway: "ecnl",
+        tier: "pre-ecnl",
+        conference: "Northern Cal",
+        ageBand,
+      },
+    ];
+  }
+  return [
+    {
+      pathway: "ecnl",
+      tier: "ecnl",
+      conference: "Northern Cal",
+      ageBand,
+    },
+    {
+      pathway: "mls-next",
+      tier: "homegrown",
+      conference: "Northwest",
+      ageBand,
+    },
+    {
+      pathway: "mls-next",
+      tier: "academy",
+      conference: "Northern California Coast",
+      ageBand,
+    },
+  ];
+}
+
 export function tableScopeLabel(scope: LiveRefreshPrioritize): string {
   if (scope.tier === "pre-mls") return "Pre-MLS NEXT · U12";
   if (scope.tier === "pre-ecnl") {
