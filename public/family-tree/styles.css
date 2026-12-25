@@ -256,6 +256,7 @@ code { font-size: 0.9em; }
 .story-toc a { color: var(--wine); }
 .story-body { font-size: 1.08rem; line-height: 1.7; padding-bottom: 24px; }
 .story-body h2 { margin: 2.2rem 0 0.8rem; font-size: 1.85rem; }
+.story-body h3 { margin: 1.6rem 0 0.6rem; font-size: 1.25rem; }
 .story-body p { margin: 0 0 1rem; }
 .story-body blockquote {
   margin: 0 0 1rem;

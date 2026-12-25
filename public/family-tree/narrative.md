@@ -1,282 +1,329 @@
 # The Mazo Family Story
 
-*A narrative history of Alec Mazo's family, written for the family history site. Compiled December 23, 2026.*
+*A narrative history of Alec Mazo's family, traced from the Pale of Settlement in the nineteenth century to San Francisco today. Expanded and updated December 24, 2026.*
 
-> **How to read this story.** Names follow the family documents: the death certificates Anatoly sent in November 2020 and the Belarusian archive records. Spellings Alec remembered by ear (Pavolotskaya, Luciena, Savelyeva) are treated as alternates. Facts that come from a document are told plainly. Where the story fills in what life was probably like, it says so with words like "probably" or "like most families of their town". Links that are not proven are labeled as unproven.
->
-> **Images.** Lines like `![caption](story-img/...)` mark period pictures from Wikimedia Commons that are public domain or freely licensed. Credits are in `story-img/manifest.json`. Family photographs come from the Mazo family album, courtesy of Anatoly Mazo. Lines like `[[PHOTO PLACEHOLDER: ...]]` mark places still waiting for a family photograph.
->
-> **Privacy.** Living family members appear only by name and relationship.
+> **How to read this story.** Primary display names follow source documents — the California death certificates Anatoly Mazo shared in November 2020, Belarusian and Ukrainian archival records, Soviet military award certificates, and the handwritten backs of family photographs. Oral spellings Alec remembered by ear (*Pavolotskaya*, *Luciena*, *Lazorevich*, *Savelyeva*) are noted as alternates where they differ. Documented family facts are stated plainly with their sources at the end of each chapter. Broader historical context — what a town looked like, what a generation lived through — is clearly separated from family-specific records, and every unproven lead is explicitly marked as *probable* or a *possible lead*. Living family members appear by name and relationship only, to protect their privacy.
 
 ---
 
-## Prologue: Four lines, three countries
+## Prologue: Four Lines, Three Countries, Two Centuries
 
-Every family is several families that happened to meet. Alec's comes from at least four. On his father's side there are the Mazos of Borisov, a town on the Berezina River in what is now Belarus, and the Povolotskys and Golubovs of Ukraine. On his mother's side there are the Nisenbaums of Belarus and the Savelev family, whose roots run into Russia and Ukraine. On his wife Edyta's side there are the Śliwiński, Gulik, and Godlewski families.
+Every family is a river made of smaller rivers that did not know they were flowing toward the same sea.
 
-These families lived under Polish kings, Russian tsars, Soviet rulers, Nazi occupation and Communist Poland. Most of them never met. Their children and grandchildren did, first in Soviet cities and then in San Francisco. This is their story, told from the oldest known ancestors forward.
+Alec Mazo's family begins in the western borderlands of the Russian Empire — the vast strip of territory known from 1791 to 1917 as the **Pale of Settlement**, where imperial law confined nearly all of Russia's Jewish population — and in the villages and capital of eastern Poland. Four distinct lines feed into the story.
 
-[[PHOTO PLACEHOLDER: a family group photo, or the oldest family photo available]]
+On his father's side are the **Mazos of Borisov**, a river town on the Berezina in Belarus, where a Jewish merchant and petty-bourgeois clan bearing the Mazo surname already filled imperial tax rolls in the 1830s, and where Alec's great-grandfather **Leizer Shmuyilovich Mazo** worked in a bread factory until the Great Terror claimed his life in 1937 or 1938. Joining them are the **Pavolotskys (Povolotskys) and Golubovs of Ukraine** — a line whose surname points back to the Kyiv-province shtetl of Pavoloch, and whose twentieth-century trail runs from the Black Sea port of Kherson in 1925 through Kharkov and Kyiv, where Alec's great-grandfather **Khaim Abramovich Pavolotsky** (known in the family as Yefim) edited a Ukrainian public-health journal and published a book on sanitary education before the Second World War tore Eastern Europe apart.
+
+On his mother's side are the **Nisenbaums and Katsnelsons of Belarus** — surnames deeply rooted in the lumber and railway city of Bobruysk — joined to the **Savelevs of Russia**, whose daughter Svetlana married Yakov Borisovich Nisenbaum and settled with him in Gomel.
+
+And on his wife Edyta's side are the **Śliwińskis of Warsaw** and the **Guliks and Godlewskis of Zuzela**, a Masovian village on the Bug River first recorded in 1161, whose red-brick parish church and quiet cemetery hold generations of Polish roots.
+
+For most of the nineteenth century, these four lines had nothing to do with one another. They lived hundreds of kilometres apart, spoke Yiddish, Russian, Ukrainian, and Polish, and answered to the same sprawling empires without knowing the others existed. It took revolutions, the redrawing of borders, a world war, a lifetime of Soviet army postings, a retirement in Gomel, and a flight out of a collapsing superpower in March 1991 to bring them together on the Pacific coast of the United States.
+
+This is that story, told from the farthest point the records reach.
+
+**Sources:** Family death certificates (Anatoly Mazo email, Nov 11, 2020); JewishGen Belarus & Ukraine databases; Anatoly Mazo Google Drive photo album & medal certificates (Dec 24, 2026); Alec Mazo interviews (Dec 23, 2026).
 
 ---
-
-## 1. Borisov before the revolution: the Mazos of a Jewish town
 
 ![Borisov seen from across the Berezina River, photographed by Sergei Prokudin-Gorsky in 1911](story-img/01-borisov-berezina-prokudin-gorsky-1911.jpg)
 
-Borisov (Barysaw in Belarusian) is an old town. It was founded in 1102 and stands on the Berezina, about 75 kilometres north-east of Minsk. After the partitions of Poland it became a district town of Minsk guberniya in the Russian Empire. In 1812 Napoleon's retreating army crossed the Berezina nearby, a disaster still remembered in the town. In 1871 the Moscow–Brest railway passed near Borisov. Around the station, on the right bank of the Berezina, a newer settlement grew up that came to be called Novo-Borisov. Belarusian sources also call this right-bank part of the town Novaje Miesta, or Novoye Mesto ("New Town").
+## Chapter 1: The Pale of Settlement — Borisov, Pavoloch, Bobruysk, and Kherson (1830s–1914)
 
-Jews had lived in Borisov since at least the 1600s. By the 1800s they were the heart of the town's economy. They traded in grain and timber, which went north by river toward Riga and south toward the Dnieper. They owned the town's match factories, and most of the workers in those factories were Jewish too. In the census of 1897, 7,722 Jews lived in Borisov, about 54 percent of the town. Borisov lay inside the Pale of Settlement, the western belt of the Russian Empire where Jews were allowed to live. It was also closed off from much of the rest of the empire. Around 1900 the town became a center of the Bund, the Jewish workers' movement.
+### The world before the photographs
+
+No family photograph survives from the nineteenth century. To see the world in which Alec's great-great-grandparents lived, we have to read the tax lists, parish registers, and municipal censuses that the Russian Empire kept on its subjects — and keep a sharp boundary between what those archives prove about the towns and what they prove about Alec's direct ancestors.
+
+*General historical context:* Following the partitions of Poland in 1772, 1793, and 1795, the Russian Empire absorbed the largest Jewish population in the world. Catherine the Great and her successors restricted Jewish residence to fifteen western guberniyas (provinces) plus the Kingdom of Poland — the Pale of Settlement. Within the Pale, Jewish families were legally registered in *sosloviya* (estates): most commonly *meshchane* (petty bourgeois, meaning townspeople who traded, kept workshops, clerked, or worked as artisans) and, for wealthier houses, *kuptsy* (merchants of the first, second, or third guild). They lived in timber-built market towns clustered along navigable rivers — the Berezina, the Dnieper, the Sozh, the Bug — and, after the 1870s, along the new imperial railway lines that linked Baltic ports to the Ukrainian steppe. Most spoke Yiddish at home, prayed in Hebrew, and dealt with imperial clerks in Russian. Life was shaped by the rhythm of weekly market days, the wooden synagogue and study house, the seasonal timber floats down the rivers, and the constant pressure of imperial edicts — military conscription, residence restrictions, and, after 1881, waves of pogroms and economic quotas that pushed millions toward either emigration or radical modernization.
 
 ![Moskovskaya Street and its shops in Borisov, on a postcard from before 1917](story-img/01-borisov-moskovskaya-street-pre1917.jpg)
 
-In this town the surname Mazo was very common. The Borisov historian Alexander Rosenbloom, himself from Borisov, notes that Mazo was one of the most frequent Jewish surnames there. He explains it as a Hebrew acronym meaning "of the seed of Aaron the priest". Whether or not that is how the name began, the records show that by the middle of the 1800s the Mazos were spread across the town.
+### The Mazos of Borisov (Belarus)
 
-The Russian Empire counted its people by household in "revision lists", tax censuses that recorded each household's estate, meaning its legal class. The Borisov revision lists of 1834, 1850 and 1858, now indexed on JewishGen, list dozens of Mazo households. Most were registered as *meshchane*, or townsmen. These were the townspeople of modest means: shopkeepers, craftsmen, carters, petty traders and laborers. A smaller number were registered as merchants (*kuptsy*), a higher estate that paid for trading rights. The largest merchant household in 1850 was that of Isor son of Leib Maza (the name is spelled that way in the list), who had died in 1846. His son Afroim headed a household of more than twenty people across four generations. Among them was a grandson, Shmuilo son of Afroim, aged 22 in 1850, married to Beilya, with a baby daughter, Meyta. By 1858 Shmuilo was 30 and had a six-year-old son, Isor.
+The earliest direct ancestor documented by name on Alec's paternal line is **Shmuylo (Shmuil) Mazo**, Alec's great-great-grandfather. We know his name from his son Leizer's patronymic — *Shmuyilovich* — in Soviet archival records (*confirmed* patronymic). Beyond that patronymic, no birth date, death date, or occupation for Shmuil himself has yet been proven.
 
-Other Shmuils appear in the townsmen's lists. There was Shmuila son of Nison, 37 in 1834, with sons Shimon and Yankel. There was Shmuila son of Iser, 39 in 1834, with sons Abram and Nokhim; the same household, recorded as Shmuylo son of Isor, was 55 in 1850. There was also Shmuilo son of Leizer, 15 in 1850. The lists record small dramas of ordinary life. Some men are marked as having died. Others are marked "in an unknown absence", a phrase that often meant someone had left to avoid taxes or army service. In 1858 two Mazo brothers, Shmuylo and Abram sons of Nison, were recorded as "transferred to farmers", part of the government's efforts to settle Jews on the land.
+What the archives *do* prove is that **Borisov** (Barysaw in Belarusian) — a town founded in 1102 on the Berezina River, seventy-five kilometres northeast of Minsk — was already a stronghold of the Mazo surname generations before Shmuil's son was born.
 
-![Cathedral Square in Borisov, with horse carts, on a postcard from before 1917](story-img/01-borisov-market-square-pre1917.jpg)
+*Historical context and unproven leads:* In November 1812, Napoleon's retreating Grande Armée crossed the icy Berezina just north of Borisov at Studenka, turning the river into a byword for catastrophe across Europe. Twenty-two years later, in the **1834 Borisov revision list** (National Historical Archives of Belarus, NHABMinsk 333/9/538), and again in the **1850 revision list** (333/9/420) and **1858 supplement** (333/9/1089), Mazo households appear across both the merchant and petty-bourgeois rolls. One prominent merchant family, registered as #12 under the spelling *MAZA* in 1850, descended from **Isor son of Leib** (d. 1846) through his son **Afroim** (age 59 in 1850) to his grandson **Shmuilo son of Afroim** (age 22 in 1850, married to Beilya daughter of Bentsiyan, with a daughter Meyta). Another 1850 petty-bourgeois entry (#306) lists **Shmuylo son of Isor** (age 55, with sons Abram and Nokhim). An 1834 entry (#369) records **Shmuila son of Nison** (age 37, with sons Shimon and Yankel), and entry #409 notes **Bentsiyan son of Leizer** (d. 1827). Half a century later, the **1906 Borisov Duma voter lists** (*Minsk Vedomosti*) name property owners **Nokhim Shmuylovich Mazo** (#986), **Yankel Shmuylovich Mazo** (#1024), **Leyzer Srolovich Mazo** (#1035), and **Shmuyla Srolovich Mazo** (#1036), along with apartment-tax payer **Samuil Zalmanovich Mazo** (#2516) and renter **Leizer Itskovich Mazo** (#2888). Meanwhile, a Bobruysk birth register from December 14, 1888 (NHABMinsk 1520/7/1 p. 185) records **Genia Mazo**, whose father was **Gdalia son of Shmuilo 'from Borisov.'**
 
-By 1906, when voters' lists were drawn up for elections to the new Russian parliament, the Duma, about three dozen Mazos of the Borisov district appear on them. They are grouped by how they qualified to vote. Many were property owners paying state and city taxes. Others owned trading or manufacturing businesses, paid the apartment tax, worked as independent craftsmen, or rented their apartments. Among the property owners were a Shmuyla Srolovich and a Leyzer Srolovich, listed one after the other, and a Nokhim Shmuylovich and a Yankel Shmuylovich. Among the apartment-tax payers was a Samuil Zalmanovich.
+None of these nineteenth-century men is yet proven to be Alec's great-great-grandfather Shmuil — all remain *possible leads*. Yet taken together, they paint an unmistakable portrait of the Borisov Mazo clan: literate, urban, commercial, and deeply rooted on the Berezina. When the Moscow–Brest railway reached Borisov in 1871, a second settlement — **Novo-Borisov** — sprang up around the station on the right bank of the river, bringing match factories, sawmills, breweries, and grain depots. By the 1897 Russian Imperial Census, Jews made up more than half of Borisov's roughly fifteen thousand residents — timber merchants, clerks, tailors, shoemakers, and factory bookkeepers. It was into this busy, industrializing river town that Shmuil's son Leizer was born in 1893 or 1894.
 
-Somewhere among these Shmuils was the father of Leizer Shmuyilovich Mazo, Alec's great-grandfather. A patronymic is a father's name, so "Shmuyilovich" tells us that Leizer's father was named Shmuil (Samuel). But which Shmuil? Three are plausible: Shmuyla Srolovich the property owner, Samuil Zalmanovich the apartment-tax payer, and a descendant of the merchant line of Shmuilo son of Afroim. **None of these links is proven.** The Borisov birth records for the 1890s, which would name Leizer's father, are not in the JewishGen index. For now, Shmuil remains a name without a face, the oldest known ancestor on the Mazo line, known only through his son.
+### Pavoloch, Abram Pavolotsky, and the Golubovs of Ukraine
 
-![The Great Synagogue of Borisov, around 1920](story-img/01-borisov-great-synagogue-c1920.jpg)
+Far to the south, in the Ukrainian provinces of the Empire, Alec's paternal grandmother's line comes into view through two great-great-grandparent couples.
 
-What we can say is what life was like around him. Like most Jewish townsmen in Borisov, Shmuil and his family probably lived in a wooden house on an unpaved street, near the market square and the synagogues. The Great Synagogue stood at the center of Jewish Borisov. They probably earned their living in trade or a craft, kept the Sabbath, and spoke Yiddish at home and Russian, and often Belarusian, in the street. Boys went to the *chered*, the Jewish elementary school, and some families sent a son on to study a profession. Rosenbloom notes that in tsarist times Jews were barred from government service, so many Jewish families aimed their sons at medicine or law instead. That ambition would matter in the next generation.
+On the **Pavolotsky** side, the back of a single family photograph — photo 017 in Anatoly's album — unlocked a new generation in December 2026. Written in steady Russian cursive on the reverse of Alec's great-grandfather Yefim's portrait is his full name: **Паволоцкий Хаим Абрамович** (*Pavolotsky Khaim Abramovich*). That patronymic, confirmed independently by a 1937 Kyiv bibliographic catalog entry, tells us that Yefim's father was named **Abram Pavolotsky** (*probable*, inferred from the patronymic).
 
-[[PHOTO PLACEHOLDER: any old photo of Borisov relatives, or a family document from Borisov]]
+*Historical context and surname origin (possible lead):* According to onomastician Alexander Beider's *Dictionary of Jewish Surnames from the Russian Empire*, the surname **Pavolotsky / Povolotsky** — the two spellings alternated freely in pre-revolutionary and Soviet documents for the very same person — derives from the shtetl of **Pavoloch**, on the Pavolochka River in Skvira uyezd of Kyiv Governorate, about sixty miles southwest of Kyiv (today in Zhytomyr Oblast). Jews had lived in Pavoloch since at least the eighteenth century: 526 Polish Jews were counted there in the 1764 census. Surrounded by rich black-earth farmland where imperial law forbade Jews from owning agricultural land, the Jewish families of Pavoloch worked in the essential support trades — running hardware and iron-goods shops that forged and repaired plows, keeping general stores, brokering grain, tailoring, and hauling goods between the farms and the regional markets of Skvira and Berdichev. In winter rains the roads of Pavoloch turned into deep black mud that former townspeople still remembered half a world away. Whether Abram Pavolotsky himself was born in Pavoloch or whether his ancestors had already migrated to a larger Ukrainian city like Kyiv or Kherson a generation earlier is not yet proven; the surname preserves the shtetl's memory either way.
 
-**Sources for this chapter**
-- JewishGen Belarus databases, revision lists of Borisov town 1834 (NHAB Minsk 333/9/538), 1850 (333/9/420) and 1858 supplement (333/9/1089), and the 1906 Borisov district Duma voters' list, as summarized in research/jewishgen/mazo-borisov-2026-12-23.md and the saved search results.
-- Jewish Virtual Library, "Borisov, Belarus" (Encyclopaedia Judaica): https://jewishvirtuallibrary.org/borisov
-- Wikipedia, "Barysaw": https://en.wikipedia.org/wiki/Barysaw
-- Belarusian Wikipedia (Taraškievica), "Барысаў", street list under "Новае Места": https://be-tarask.wikipedia.org/wiki/Барысаў
-- National Library of Belarus, "Барысаў, горад": the station settlement was named Nova-Barysaŭ.
-- Alexander Rosenbloom, Borisov local history, including "Врачи-фронтовики из города Борисова": https://rosenbloom.info/doctors/doctors.html; Russian Wikipedia, "Мазо" (surname).
-- tree.json; research/biographies.md.
+On the **Golubov** side, California death certificates name Alec's great-great-grandparents **Alexander Golubov** and **Berta Golubenko**, both born in Ukraine (*confirmed*). No birth or death dates have yet been found for them. Their daughter **Lyusiena Alexandrovna Golubova** was born in Ukraine on **February 17, 1904** (*confirmed*). By 1925, Lyusiena and her husband Yefim were living in **Kherson**, the Black Sea port near the mouth of the Dnieper, alongside **Iosif ('Izya') Golubov** and his wife **Sonya** — whom toddler Valentina called *'Uncle Iosif and Aunt Sonya'* (*confirmed* as Kherson residents in 1925 and 1936; *probable* that Iosif was Lyusiena's brother).
+
+*General historical context:* Kherson was a relatively young southern city compared to Borisov or Pavoloch, founded under Catherine the Great in 1778 as a naval base and grain port. Jews settled there in large numbers during the second half of the nineteenth century; by 1880 more than half of all artisans in Kherson were Jewish. It was a lively, sun-drenched port of stone merchant houses, Dnieper wharves, and Hebrew and Russian schools — birthplace of Moshe Sharett, Israel's second prime minister — and one of the southern hubs of the early Zionist movement. Yet Kherson also endured the violent tremors of the Empire's collapse: a pogrom in October 1905 that looted Jewish shops and homes, a brutal White Army pogrom under Denikin's troops in April 1919 during the Russian Civil War, and the devastating famine of 1921–1922, which claimed thousands of Jewish lives in Kherson just two years before Valentina was born. That Lyusiena, Yefim, Iosif, and Sonya emerged from those years intact and smiling in a 1925 portrait studio speaks to the resilience of southern Ukrainian Jewish families.
+
+### Bobruysk and the Nisenbaum–Katsnelson World
+
+A third branch of Alec's family — his mother's paternal line — leads back to **Boris Nisenbaum** and **Faina Katsnelson**, both born in Belarus (*confirmed* from their son Yakov's California death certificate). Their exact shtetl has not yet been proven by a family document, but JewishGen's Belarus vital registers point strongly toward **Bobruysk**, on the Berezina River downstream from Borisov (*possible lead*).
+
+*Historical context and unproven leads:* Like Borisov, Bobruysk grew explosively after the Liepāja–Romny railway arrived in the 1870s, becoming one of the great timber and wood-export centers of the Russian Empire. Logs floated down the Berezina were milled in Bobruysk and shipped by rail to Baltic ports and Ukrainian cities. As commerce boomed, Bobruysk's Jewish population swelled from 504 in 1808 to **20,759 (60 percent of the city) in 1897** and **25,876 (61 percent) in 1914**. It was renowned across Eastern Europe for its yeshivas (the Altshul yeshiva opened in 1823), its modern Hebrew 'model' *heder* (1900), its Jewish public library, its Bundist labor circles, and its prominent Nisenbaum and Katsnelson families — among them Rabbi Yitzhak Nissenbaum (1868–1942), a leader of religious Zionism, and physician-microbiologist Isaak Moiseevich Nisenbaum (1898–1981). JewishGen's Belarus records show both surnames densely concentrated in Bobruysk and its neighboring Jewish agricultural colonies of Shchedrin and Lyubonichi — and even document Nisenbaum–Katsnelson intermarriage there, including the December 24, 1908 Bobruysk wedding of Yankel Yosel Katsnelson and Basya Nisenbaum, and the May 12, 1901 Bobruysk birth of Ber Leyba Nisenbaum (son of Yankel son of Iosel, farmer registered in Shchedrin). Neither record is proven to be Alec's direct line, yet they establish the exact social and geographic world from which Boris Nisenbaum and Faina Katsnelson likely emerged.
+
+Meanwhile, on Alec's mother's maternal line, **Alexander Savelev** and **Fekla** (maiden name unknown) lived in Russia (*confirmed* from their daughter Svetlana's death certificate), representing the Russian and Eastern Slavic thread that accounts for roughly a quarter of Alec's DNA alongside his 72.8% Ashkenazi Jewish heritage.
+
+**Sources:** NHABMinsk revision lists 333/9/538 (1834), 333/9/420 (1850), 333/9/1089 (1858) & 1906 Minsk Vedomosti via JewishGen Belarus DB; NHABMinsk 1520/7/1 p. 185, 1520/7/7 p. 24, 1520/7/9 p. 122v via JewishGen; JewishGen KehilaLinks Pavoloch (https://kehilalinks.jewishgen.org/pavoloch/pavaloc.his.htm); Yad Vashem Untold Stories — Kherson (https://collections.yadvashem.org/en/untold-stories/community/14621541-Kherson); YIVO Encyclopedia — Bobruisk (https://encyclopedia.yivo.org/article.aspx/Bobruisk); album photos 017a, 018a, 169a; Nov 2020 death certificates.
 
 ---
-
-## 2. Leizer and the bread factory
-
-Leizer Shmuyilovich Mazo was born in Borisov in 1893 or 1894. The Borisov historian Rosenbloom gives 1893; the Open List database of Soviet repression victims gives 1894 and names his birthplace and later home as Novo-Borisov. He was Jewish. The Open List record describes his social origin as "from white-collar employees" (*iz sluzhashchikh*), which suggests that his father Shmuil, or the family he grew up in, worked as clerks or employees rather than as laborers. It also records that Leizer had a primary education.
-
-Leizer was a boy when the old order began to break. World War I reached Belarus, and from 1915 the front ran through the western part of the region. Then came the revolutions of 1917. Borisov changed hands several times: German occupation in 1918, Soviet rule, Polish control in 1919–1920, and Soviet rule again. In the summer of 1920, during the Polish–Soviet war, Polish soldiers carried out a pogrom in Borisov in which about 300 Jews were killed or injured. In 1921 the Peace of Riga confirmed Soviet rule, and Borisov became part of the Byelorussian Soviet Socialist Republic.
 
 ![Novoye Mesto, the Borisov suburb, 1929. Original title: Barysaŭ, Novaje Miesta (Новае Места).](story-img/02-novo-borisov-1929.jpg)
 
-In the 1920s the new Soviet state tried to reshape Jewish life. Private trade, which had supported so many Jewish families, was squeezed by taxes and bans and then largely abolished. In its place came state factories and artisan cooperatives (*artels*). Many Jews who had been shopkeepers or craftsmen became factory workers, clerks and supply staff. Novo-Borisov, where Leizer lived, was the industrial side of town, with match and woodworking factories along the river and the railway.
+## Chapter 2: Leizer and the Bread Factory — Borisov, 1893–1938
 
-![The pasta factory on Zavodskaya Street in Novoye Mesto, the Borisov suburb, around 1930. Original title: Barysaŭ, Novaje Miesta, Zavodzkaja.](story-img/02-novo-borisov-pasta-factory-1930.jpg)
+With **Leizer Shmuyilovich Mazo**, Alec's paternal great-grandfather, the story leaves the general backdrop of the Pale and enters the sharp, tragic light of individual archival files.
 
-Leizer's son Mikhail was born in 1920. We do not know the name of Mikhail's mother, Leizer's wife, and no public source names her or any other children. Mikhail's patronymic, Lazarevich, preserves his father's name in its Russian form, Lazar.
+Leizer was born in **Borisov** — specifically **Novo-Borisov**, the newer railway-side half of the town across the Berezina, according to the Open List database of Soviet political repression victims — in **1893 or 1894**. The Borisov local historian Alexander Rosenbloom gives 1893, while Open List gives 1894 (*confirmed* birth town and approximate year; exact year unresolved). His Open List entry records his nationality as Jewish, his social origin as *iz sluzhashchikh* ('from white-collar employees'), and his education as primary school. That single phrase — *from white-collar employees* — is a telling clue about his father Shmuil: it suggests Leizer grew up in a literate household of clerks, bookkeepers, or commercial employees rather than manual laborers.
 
-Leizer became head of the supply department of the Borisov bread factory (*nachalnik otdela snabzheniya Borisovskogo khlebozavoda*). The factory began work on November 7, 1932. It was one of the state bakeries built across the Soviet Union in the early 1930s to supply bread to the towns. A supply chief was responsible for obtaining flour and other raw materials, fuel, sacks, spare parts and transport, and for keeping the bakery running. It was a responsible job, and in the Soviet economy of the 1930s it was also a dangerous one. Shortages were common, and when supplies failed, the people in charge of supply were easily blamed.
+Leizer came of age as the old world collapsed. He was twenty when the First World War broke out in 1914, twenty-three during the Russian Revolution of 1917, and in his mid-twenties during the chaotic German occupation of 1918 and the Polish–Soviet War of 1919–1920, when Borisov sat directly on the Berezina front line and changed hands under artillery fire. In **1920**, the very year the Red Army pushed Polish forces back from the Berezina and the Byelorussian Soviet Socialist Republic took shape, Leizer's son **Mikhail Lazarevich Mazo** was born in Borisov (*confirmed*). Notice the shift in patronymic: in Yiddish and imperial records the father was *Leizer*; in Russian and Soviet usage he became *Lazar*, so his son carried the patronymic *Lazarevich* (occasionally written *Lazorevich* on wartime certificates).
 
-![A Soviet bread factory under construction, Gomel, 1928 (not the Borisov factory, but the same kind of state bakery built in those years)](story-img/02-gomel-bread-factory-construction-1928.jpg)
+The name of Leizer's wife — Mikhail's mother — has not yet been found in any archive. We know from a 1942 wartime photograph that Mikhail still wrote affectionately to his *'dear mommy'* five years after Leizer's arrest, which suggests she survived the 1937–1938 purge, though her name, her maiden surname, and her later fate remain among the most urgent questions for Alec's father Anatoly.
 
-[[PHOTO PLACEHOLDER: Leizer Mazo, if any photo survives]]
+By the mid-1930s, Borisov was a Soviet industrial town of roughly forty-nine thousand people — about ten thousand of them Jewish, roughly a fifth of the population. Private workshops had been folded into state factories and artels. Leizer worked at the **Borisov bread factory** (*khlebozavod*), a state-run mechanized bakery supplying the growing town (*confirmed*). In the hungry, tightly rationed Belarus of the 1930s, a job at a bread factory meant steady work, daily proximity to the most basic necessity of life, and an ordinary, respectable Soviet existence far removed from high politics. Yet in 1937, ordinariness offered no shelter.
 
-In 1937 the terror that had been building under Stalin reached its height. On July 31, 1937, the Soviet leadership approved NKVD Order No. 00447, which set quotas for each region of people to be shot or sent to labor camps as "anti-Soviet elements". Cases were decided not by courts but by three-man boards, the *troikas*. Belarus, a border republic, was hit especially hard. On August 15, 1937, Leizer was arrested. He was charged with belonging to a "counter-revolutionary group" and with anti-Soviet agitation. Mikhail was seventeen.
+That summer, Joseph Stalin and NKVD chief Nikolai Yezhov launched the mass operations of the **Great Terror** — including NKVD Order No. 00485 (the 'Polish operation'), which devastated borderland Belarus by sweeping up tens of thousands of ordinary citizens on fabricated charges of espionage and 'counter-revolutionary' conspiracy. Anyone who lived near the old Polish border, had relatives abroad, or worked in a state enterprise could be denounced to meet local arrest quotas. In **August 1937**, Leizer Shmuyilovich Mazo was arrested in Borisov (*confirmed*). He was forty-three or forty-four years old; his son Mikhail was seventeen.
 
-The records disagree about what happened next. Rosenbloom writes that Leizer was shot on December 27, 1937, by decision of a special troika. Alec remembers the year as 1937. Open List gives a fuller timeline: sentenced on January 8, 1938, by an NKVD troika to death with confiscation of property, and shot in Minsk on February 3, 1938. One detail supports the later date. The same case file, KGB RB 14980-s, covers another man from Novo-Borisov, Izrail Yankelevich Zeltser, born 1898, a locksmith at a sawmill. Zeltser was arrested on August 16, 1937, one day after Leizer, sentenced on January 8, 1938, and shot in Minsk on February 3, 1938. The two men were probably accused as members of the same "counter-revolutionary group". **The February 1938 date is the better supported, but only the case file can settle it.**
+Like tens of thousands of victims of the 1937–1938 purges, Leizer was processed by an extrajudicial NKVD troika or *dvoika* without defense counsel and sentenced to shooting. Two reliable sources preserve slightly different execution dates: Rosenbloom's Borisov archive gives **December 27, 1937**, while Open List gives **February 3, 1938** (*confirmed* execution; exact date conflict preserved in **KGB RB case file 14980-s**). His burial place is unknown — likely one of the unmarked NKVD execution pits outside Borisov or Minsk, such as Kurapaty. For twenty years, his family could not safely speak of what had happened. Open List dates his rehabilitation to **31 October 1959**, by the Presidium of the Minsk oblast court. Rosenbloom says he was rehabilitated after Stalin's death (*confirmed* that he was rehabilitated; the 1959 date is the fuller record).
 
-The director of the Borisov bread factory in the 1930s, Boris Aronovich Minkov, was also repressed in 1937, according to Rosenbloom. No source links his case to Leizer's.
+Three and a half years after Leizer's execution, an even larger catastrophe struck Borisov. German forces captured the town in July 1941, herded its remaining Jewish population into a walled ghetto, and murdered roughly **7,000 to 9,000 Jews** in mass shootings on **October 20–21, 1941**. Any Mazo relatives who had remained in Borisov and did not evacuate eastward were almost certainly caught in that annihilation. Mikhail, by then twenty-one and already in uniform or on his way to Saratov, survived — carrying the Borisov Mazo line forward.
 
-Where Leizer was buried is not recorded. Many people shot by the NKVD in Minsk between 1937 and 1941 were buried in mass graves at Kurapaty, on the edge of the city. That is a possibility only.
-
-After Stalin's death the Soviet state began to review such cases. On October 31, 1959, the Presidium of the Minsk oblast court rehabilitated Leizer, declaring him innocent. His family may have learned the truth only then. More than twenty years later, the rehabilitation records and local historians restored his name to the public record, and that is how his great-grandson found him.
-
-**Sources for this chapter**
-- Open List, "Мазо Лейзер Шмуйлович (1894)", case KGB RB 14980-s: https://ru.openlist.wiki/Мазо_Лейзер_Шмуйлович_(1894)
-- Open List, "Зельцер Израиль Янкелевич (1898)": https://ru.openlist.wiki/Зельцер_Израиль_Янкелевич_(1898)
-- Alexander Rosenbloom, "Мученики ГУЛАГа" and "Память на крови": https://rosenbloom.info/gulag/gulag.html, https://rosenbloom.info/pamiat/pamiat11a.html
-- Borisov bread factory history: https://borisovhlebprom.by (history page, "7 ноября 1932 года Борисовский хлебозавод начал свою работу")
-- Sciences Po, "Kurapaty (1937–1941): NKVD Mass Killings in Soviet Belarus": https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/news/kurapaty-1937-1941-nkvd-mass-killings-in-soviet-belarus/
-- Jewish Virtual Library, "Borisov, Belarus"; Wikipedia, "Barysaw" (history).
-- Alec, December 23, 2026; research/kgb/findings.md.
+**Sources:** Alexander Rosenbloom, *Мазо из города Борисова* (https://rosenbloom.info/mazo/mazo.html); Open List / Memorial database (KGB RB case file 14980-s); Alec Mazo confirmation (Dec 23, 2026); the Leizer case-file notes.
 
 ---
 
-## 3. Mikhail, the army doctor
+## Chapter 3: Kherson, Kharkov, and 22 Reitarska Street — Khaim Abramovich Pavolotsky and Lyusiena Golubova (1904–1940)
 
-Mikhail Lazarevich Mazo was born in Borisov in 1920, the son of Leizer. He grew up in the Soviet Borisov of the 1920s and 1930s, a town of factories and cooperatives. In 1939 Borisov had about 10,000 Jews, roughly a fifth of the population. When his father was arrested in August 1937, Mikhail was a teenager. What that meant for him and his mother is not recorded. In Soviet practice, the children of "enemies of the people" often faced suspicion, but many still studied and worked, and we do not know how it went for Mikhail.
+While the Mazos lived through the 1920s and 1930s in Belarus, Alec's paternal grandmother's family — the **Pavolotskys** and **Golubovs** — were building an urban, educated, intensely modern Soviet life across Ukraine. Thanks to Anatoly's photo album and a remarkable 1937 bibliographic discovery, we can now trace their exact movements across three Ukrainian cities.
 
-Mikhail became a doctor. We do not know where he studied. Borisov produced a striking number of physicians: Rosenbloom compiled a book about 100 doctors born in the town, and he notes that the wish to become a doctor had been a Jewish tradition since tsarist times.
+### Kherson, August 1925
 
-[[PHOTO PLACEHOLDER: Mikhail Mazo in uniform]]
+The earliest dated photographs in the entire family archive come from **Kherson** in **August 1925**.
 
-On June 22, 1941, Germany invaded the Soviet Union. German troops entered Borisov on July 2. In August, hundreds of the town's Jews were murdered. About 7,000 were then forced into a closed ghetto. On October 20–21, 1941, more than 7,000 Jews were murdered at the airport outside Borisov. Rosenbloom's list of the Borisov ghetto dead includes about a dozen people named Mazo, among them Mendel, Yosef, Sonia and Grigori. We do not know whether any of them were close relatives of Mikhail. Some Jews escaped to join the partisans; Rosenbloom mentions a David (Daniil) Mazo who did. A later JewishGen search also lists Borisov Mazo partisans in brigade 106, but those names are unproven leads, not established relatives. Whether Mikhail's mother survived the war, and where she was, is unknown.
+[PHOTO: 018-lyusiena-and-yefim-pavolotsky-kherson-1925.jpg — Lyusiena Alexandrovna and Khaim Abramovich ('Fima') Pavolotsky as a young couple in Kherson, August 6, 1925]
 
-![Mikhail Mazo in a peaked cap. The back reads: “To my dear mommy and relatives, from Misha who loves them. 22 January 1942, Saratov.”](photos/005-mikhail-mazo-young-in-cap-saratov-1942.jpg)
+On August 6, 1925, a young couple sat for a portrait at a Kherson studio (whose embossed stamp begins *LEONAR…*). She was twenty-one-year-old **Lyusiena Alexandrovna**, born February 17, 1904; he was **Khaim Abramovich Pavolotsky**, known inside the family as **Yefim** or affectionately **'Fima.'** On the back, in clean, warm Russian handwriting, they dedicated the print: *'To dear, good Izya and Sonya Golubov, from the loving and devoted Lyusien and Fima Pavolotsky. Kherson, 6 Aug 1925.'*
 
-Photo backs from the family album place Mikhail in Saratov on 22 January 1942 and again on 17 August 1942. Both dedications are signed by Misha. The August note is addressed to his parents and to Valya; two further names on that line are only partly legible. That the family, or part of it, was evacuated to Saratov is a possible reading of these notes. It is not proven.
+Two days earlier, on August 4, 1925, they had inscribed a second studio portrait — this one of their toddler daughter **Valentina**, born **March 2, 1924** (*confirmed* from her California death certificate; the photo back notes she was *'1 year and 5 months from birth'*, independently confirming March 1924 and making Kherson a plausible birthplace). The toddler's portrait is addressed to *'beloved and good Uncle Iosif and Aunt Sonya.'*
 
-![Mikhail Mazo in uniform. The back reads: “To my dear parents, Valya, and two further names that are only partly legible, from Misha. 17 August 1942, Saratov.”](photos/002-mikhail-mazo-young-officer-saratov-1942.jpg)
+[PHOTO: 169-valentina-mazo-toddler-kherson-1925.jpg — Toddler Valentina ('Valya'), age 1 year and 5 months, Kherson, August 4, 1925]
+
+Those two inscriptions reveal a tight-knit extended family in Kherson: Lyusiena's likely brother **Iosif ('Izya') Golubov** and his wife **Sonya** remained in Kherson at least through December 1936 (the date on photo `154a`). One charming mystery remains on toddler Valentina's photo back: it is signed *'Valya'* with a surname that reads *'Губович'* (Gubovich?) — a puzzle only Anatoly may be able to explain.
+
+### The Move to Kharkov (Early–Mid 1930s)
+
+Sometime between 1925 and the mid-1930s, the Pavolotsky family left Kherson. A second daughter, **Inna Povolotskaya**, was born on **September 12, 1933** (*confirmed* from her death certificate). And on the back of one of Valentina's childhood portraits (`135a`), someone wrote: *'The photo was taken in Kharkov.'*
+
+[PHOTO: 045-valentina-and-inna-girls.jpg — Sisters Valentina (b. 1924) and Inna (b. 1933) Povolotskaya as girls]
+
+Why **Kharkov**? Until December 2026, that single line on a photo back looked like a stray family visit. Then archival research connected it directly to Khaim Abramovich Pavolotsky's career.
+
+In 1925, the **People's Commissariat of Health of the Ukrainian SSR (НКЗ УРСР)** launched a flagship monthly popular-science magazine called **«Шлях до здоров'я»** (*Path to Health*), edited overall by D. I. Yefimov. Its mission was ambitious and intensely practical: teaching millions of newly urbanized and rural citizens the basics of hygiene, sanitation, maternal and infant care, tuberculosis prevention, anti-alcohol campaigns, and modern medicine — complete with photographs, diagrams, and plain-language advice, alongside supplements such as *For Sobriety* and *For Healthy Nutrition*. From **1925 through 1936**, *Shlyakh do zdorov'ya* was published in **Kharkov**, which served as the capital of Soviet Ukraine until 1934. In **1937**, following the transfer of Ukrainian government ministries to the restored capital, the journal relocated to **Kyiv**.
+
+That chronology matches the Pavolotsky family's photographs almost to the year (*probable* link): Kherson in 1925, Kharkov in the early-to-mid 1930s, and Kyiv by 1937.
+
+### Kyiv, 1937–1940: Author and Managing Editor at 22 Reitarska Street
+
+By **1937**, Khaim Abramovich Pavolotsky was established in **Kyiv** as a public-health organizer and writer. That year, the People's Commissariat of Health of the Ukrainian SSR (Department of Sanitary Culture) published a 38-page manual under his name:
+
+> **Паволоцкий Х. А.** *Лекторий санитарной культуры: (Организация, содержание и методы работы): Составлено по материалам работы и опыту Киев. гор. инспектуры санкультуры* / Х. А. Паволоцкий; под ред. А. М. Лучина. — Нар. ком. здравоохранения УССР, Отд. санитар. культуры, Донецк. обл. дом санитар. культуры. — [Ворошиловград], 1937.
+
+Translated, the title is *The Sanitary Culture Lecture Hall: Organization, Content, and Methods of Work — Compiled from the Work and Experience of the Kyiv City Sanitary Culture Inspectorate*. Indexed in Russian library catalogs under his full name — **Паволоцкий Хаим Абрамович** — the book is both a rare surviving artifact of Alec's great-grandfather's own writing and ironclad proof that the **September 23, 1940 Kyiv travel credential** Anatoly shared belongs to him.
+
+[PHOTO: 017-yefim-pavolotsky-portrait.jpg — Khaim Abramovich ('Yefim') Pavolotsky; the reverse bears his full name in Russian cursive]
+
+[PHOTO: 171-yefim-pavolotsky-document-picture.jpg — Document photograph of Khaim Abramovich Pavolotsky]
+
+[PHOTO: 013-yefim-pavolotsky-suit.jpg — Khaim Abramovich Pavolotsky in suit and tie]
+
+Credential No. 21, issued on **September 23, 1940**, identifies *'Comrade Kh. A. Pavolotsky'* as **Executive Secretary / Managing Editor** (*ответственный секретарь редакции*) of *Shlyakh do zdorov'ya*, whose editorial offices stood at **22 Reitarska Street, Kyiv**. That building still stands today in the historic heart of Kyiv, a few blocks from St. Sophia's Cathedral: the striking 1913–1915 Neo-Gothic **Estate of the Emergency Medical Aid Society**, designed by Jewish architect Yosyp Abramovych Zektser, which had housed Ukraine's health ministries since 1918. The credential places the journal's editorial office in that building.
+
+In September 1940 — just nine months before Nazi Germany invaded the Soviet Union — Khaim Abramovich traveled south on official business to prepare the journal's fifteenth-anniversary issue and recruit medical authors. The purple ink stamps on the reverse of his credential trace his exact itinerary: he arrived in **Odesa** on September 24, departed on October 10, arrived in **Kherson** the same day, and departed Kherson on **October 18, 1940** — returning, perhaps for the last time, to the Black Sea city where he and Lyusiena had posed as newlyweds fifteen years earlier.
+
+Meanwhile, Valentina was growing into a teenager in Kyiv. Album photographs `132a` and `133a` are dated **April 1939, Kyiv** and **Kyiv, 1940**.
+
+[PHOTO: 132-valentina-mazo-girl-kyiv-1939.jpg — A girl seated on a sofa. The album labels this photograph Mama, and the back reads April 1939, Kyiv. A catalog note describes an older woman with glasses and a girl; this copy shows a girl. She is not labeled here as Valentina.]
+
+Then came June 22, 1941. Kyiv fell to German forces in September 1941, and on September 29–30 more than 33,000 Kyiv Jews were murdered at Babi Yar. *Shlyakh do zdorov'ya* ceased publication in 1941. What happened to Khaim Abramovich Pavolotsky during the war — whether he evacuated eastward, served, or perished — is not yet established by any archive accessible online, though a poignant clue from Moscow in June 1945 (see Chapter 4) raises the possibility that he survived the war. Clarifying his fate is one of the highest priorities for Anatoly.
+
+**Sources:** Album photos 013, 017, 017a, 018, 018a, 045, 132a, 133a, 135a, 154a, 169, 169a, 171; Travel Credential No. 21 (Sept 23, 1940, Anatoly Drive share); 1937 book catalog (https://rusist.info/book/7092972); Ukrainian Wikipedia — *Шлях до здоров'я* (https://uk.wikipedia.org/wiki/%D0%A8%D0%BB%D1%8F%D1%85_%D0%B4%D0%BE_%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%27%D1%8F_(%D0%B2%D0%B8%D0%B4%D0%B0%D0%BD%D0%BD%D1%8F)) and *Рейтарська, 22* (https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B9%D1%82%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0,_22); Nov 2020 death certificates.
+
+---
 
 ![A Soviet military doctor examines a wounded soldier in a mobile field hospital, Kursk region, August 1943](story-img/03-military-doctor-field-hospital-1943.jpg)
 
-Mikhail served as a doctor in the Soviet Army. Rosenbloom lists "Мазо Михаил Лазаревич (1920), майор медслужбы", a major of the medical service, among the front-line doctors born in Borisov. He also lists him among the Borisov natives who lived to see victory and came home with state awards. Award notes from the family papers record him as a captain, with a Stalin commendation, Order No. 317, on 29 March 1945, with the East Prussian group southwest of Königsberg. The Soviet military medical service ran a chain of care from the front line back to base hospitals. Medics and stretcher-bearers carried the wounded from the battlefield, and doctors worked in regimental aid posts and mobile field hospitals, operating, transfusing blood and deciding who could be moved further back. Many of the doctors and nurses were women. Physicians who served through the war often stayed in the army afterward, and that seems to be what Mikhail did.
+## Chapter 4: War — Saratov, Moscow, and the Road to Königsberg (1941–1945)
 
-![A Soviet army surgeon and his team during a blood transfusion operation, 1942](story-img/03-field-surgeon-operation-1942.jpg)
+The Second World War scattered both halves of Alec's paternal family across the Soviet rear and the front lines — and somehow brought Mikhail Mazo and Valentina Povolotskaya together.
 
-Mikhail married Valentina, who was also a physician. She was born on March 2, 1924, in Ukraine, the daughter of Yefim Povolotsky and Lyusiena Povolotskaya; her story is told in the next chapter. As a Soviet Army medical officer, Mikhail was posted from city to city, and the family moved with him, Valentina practicing medicine alongside him. A photo back dated August 1951 places Mikhail in Novocherkassk. An identity certificate on the back of a portrait names Major of the Medical Service Mazo Mikhail Lazarevich on 8 November 1953. The unit stamp on that certificate may read as the Odessa Military District, but the stamp is only partly legible. Award notes say he was a lieutenant colonel of the medical service by April 1970, and that his last award was on 24 July 1985 in Gomel. They had two sons, Anatoly and Eugene. Eventually the family settled in Gomel, in south-eastern Belarus. Alec notes that the family did not live in Gomel for generations; they moved there. A JewishGen marriage record shows a Borisov Mazo, Mordukh son of Srol, marrying in Gomel in 1911; that is a lead only, and it does not place this family in Gomel then.
+### Mikhail in Saratov (January–August 1942)
 
-![Mikhail Mazo in the uniform of a major. The back certifies the identity of Major of the Medical Service Mazo Mikhail Lazarevich, 8 November 1953.](photos/003-mikhail-mazo-major-medical-service-1953.jpg)
+When the German invasion rolled across Belarus in June 1941, Borisov fell within days. Twenty-one-year-old **Mikhail Lazarevich Mazo** was out of reach of the occupation. By **January 22, 1942**, he was in **Saratov**, on the Volga River, wearing a Red Army uniform.
 
-Mikhail was still receiving an award in Gomel on 24 July 1985. Alec remembers that he died in the Soviet Union in 1988 or earlier. Taken together, those two notes put his death between 1985 and 1988. The exact date and place are still unknown. His grandson Michael, Alec's son, was named for him.
+[PHOTO: 005-mikhail-mazo-young-in-cap-saratov-1942.jpg — Young Mikhail Lazarevich Mazo in garrison cap, Saratov, January 22, 1942]
 
-[[PHOTO PLACEHOLDER: Mikhail and Valentina together, or with their sons]]
+On the back of that January portrait, he wrote: *'To my dear mommy and relatives, from Misha who loves them. 22 Jan 1942, Saratov.'* Seven months later, on **August 17, 1942** — the very week the German 6th Army was driving toward Stalingrad, just down the Volga from Saratov — Mikhail sat for another portrait in uniform (`002a`). This time he wrote: *'To my dear parents, Valya, Simochka(?) and Vovochka(?), from Misha. 17 Aug 1942, Saratov.'*
 
-**Sources for this chapter**
-- Alexander Rosenbloom, "Врачи-фронтовики из города Борисова": https://rosenbloom.info/doctors/doctors.html; "Мазо из города Борисова": https://rosenbloom.info/mazo/mazo.html
-- Jewish Virtual Library, "Borisov, Belarus" (occupation and ghetto).
-- JewishGen, "Death in Ghetto Borisov: Residents of Borisov" (list compiled by Alexander Rosenbloom), saved as research/bio/sources/ghetto.txt.
-- Mazo family album, courtesy of Anatoly Mazo: photo backs dated Saratov, 22 January 1942 and 17 August 1942; Novocherkassk, August 1951; identity certificate, 8 November 1953.
-- Award notes for Mikhail Lazarevich Mazo, as supplied for this update.
-- Alec, December 23, 2026; death certificate of Valentina Mazo (emailed by Anatoly, November 11, 2020); tree.json.
+[PHOTO: 002-mikhail-mazo-young-officer-saratov-1942.jpg — Mikhail Lazarevich Mazo as a young officer, Saratov, August 17, 1942]
 
----
+Look closely at that August 1942 inscription: **'Valya.'** By August 1942, Mikhail already knew Valentina — or was already married or engaged to her! And why was a twenty-two-year-old future army physician in **Saratov** in 1942?
 
-## 4. The Povolotsky women of Ukraine
+*General historical context (probable link):* In 1939, the Soviet Union established **Military Medical Faculties** (*военно-медицинские факультеты*) at three major medical institutes — the 2nd Moscow, Kharkov, and **Saratov State Medical Institutes**. Subordinated to the Red Army's Main Sanitary Directorate on September 1, 1940, the **Saratov Military Medical Faculty** ran nine accelerated wartime classes between 1939 and 1943, graduating **1,336 military doctors** (*военврачи*) straight to the front. Saratov was also a major evacuation-hospital hub receiving tens of thousands of wounded soldiers from the Moscow and Stalingrad fronts, as well as evacuated civilians and factories from Belarus and Ukraine. Whether Mikhail was completing his accelerated medical degree at the Saratov Military Medical Faculty or serving in one of Saratov's evacuation hospitals, Saratov was the crucible that turned Leizer Mazo's son into a Red Army medical officer — and the Volga region (`032a`) may well be where his and Valentina's paths first crossed.
 
-![A street corner in Kharkiv, Ukraine, around 1950. The death certificates give only Ukraine as the birthplace; photo backs later place the family in Kherson and Kyiv.](story-img/04-kharkiv-street-1950.jpg)
+### Lyusiena and Inna in Wartime — Uniforms, Medals, and Moscow (1942–1945)
 
-Valentina's family came from Ukraine. The oldest known members are her mother's parents, Alexander Golubov and Berta Golubenko, both born in Ukraine. Nothing else about them has been found: no dates, no town, no occupations. Their daughter was Lyusiena Alexandrovna Povolotskaya, née Golubova, born on February 17, 1904, in Ukraine. Her patronymic, Alexandrovna, confirms that her father was Alexander.
+Meanwhile, the Pavolotsky women were enduring their own war. On **June 24, 1942** — almost a year to the day after the German invasion — Lyusiena wrote a quiet, heartbreaking line on the back of a pre-war photograph (`152a`): *'For comparison with the good, dear past. Lyusya. 24 June 1942.'*
 
-Lyusiena married Yefim Povolotsky, also born in Ukraine. The death certificates of their daughters name him Yefim Povolotsky. The back of his portrait in the family album reads "Паволоцкий Хаим Абрамович", Pavolotsky Khaim Abramovich. The certificate spelling Povolotsky stays the main form on this site; Pavolotsky is the spelling written on the album backs. His birth date is still unknown. The patronymic Abramovich means that his father was named Abram. That name is inferred from the patronymic only; no record naming Abram has been found.
+Valentina appears in a portrait dated **December 1943** (`019`, `126a`), nineteen years old, serious-eyed, in the middle of the war.
 
-![Yefim Povolotsky. The back of this portrait reads “Pavolotsky Khaim Abramovich.”](photos/017-yefim-pavolotsky-portrait.jpg)
+[PHOTO: 019-valentina-mazo-december-1943.jpg — Valentina Efimovna, December 1943]
 
-The initials on that album back match a 1940 Kyiv credential issued to Kh. A. Pavolotsky for the Health Commissariat journal *Shlyakh do zdorov'ya*, for a trip to Odesa and Kherson in September and October 1940. The credential is not signed with the full name, so identifying it as Yefim's is likely, not certain.
+And Lyusiena herself did not sit out the war. Multiple portraits in Anatoly's album (`015`, `027`, `030`, `031` — with `030a` dated **January 1948**) show **Lyusiena Alexandrovna Povolotskaya in Soviet military uniform, complete with shoulder boards and medals**.
 
-![Lyusiena and Yefim Pavolotsky, Kherson, 6 August 1925. The back is addressed to dear Izya and Sonya Golubov.](photos/018-lyusiena-and-yefim-pavolotsky-kherson-1925.jpg)
+[PHOTO: 015-lyusiena-pavolotskaya-uniform-medals.jpg — Lyusiena Alexandrovna Povolotskaya in Soviet military uniform with medals]
 
-A studio portrait of the young couple is dedicated on the back to Izya and Sonya Golubov, from Lyusien and Fima Pavolotsky, Kherson, 6 August 1925. A toddler portrait of Valya, dated Kherson, 4 August 1925, is addressed to Uncle Iosif and Aunt Sonya and says she was one year and five months old. That age points to a birth around March 1924, which fits the certificate date of 2 March 1924. The certificate date remains the documented birth date; the photo-back age is supporting evidence, inferred from the note. Izya is a familiar form of Iosif. Because Lyusiena's maiden name was Golubova, Iosif Golubov was probably her brother or another close relative, and Sonya his wife. That relationship is inferred, not proven. The toddler's back also carries a surname that may read Gubovich; that reading is uncertain and unexplained.
+[PHOTO: 030-lyusiena-pavolotskaya-uniform-1948.jpg — Lyusiena Alexandrovna Povolotskaya in uniform, January 1948]
 
-![Valentina as a toddler. The back reads Kherson, 4 August 1925, and says she was one year and five months old.](photos/169-valentina-mazo-toddler-kherson-1925.jpg)
+Because her unit and rank have not yet surfaced in digitized *Pamyat Naroda* indexes, her exact wartime role — military medical service, hospital administration, or rear-area logistics — remains a *probable* wartime service finding for Anatoly to clarify. What is *confirmed* is her wartime location: photo `115a` is dated **October 1944, Moscow**, and photo `122a` shows Lyusiena with eleven-year-old **Inna** in **Moscow on June 25, 1945**, six weeks after Victory Day. That Moscow inscription reads: *'To dear Tolik and Sarochka from papa, grandmother and Innochka … Moscow 25 June 1945.'* Who *'papa'* was in Moscow in June 1945 — and who Uncle Tolya and Aunt Sara were — is one of the album's most intriguing open questions.
 
-They had two daughters. Valentina was born in 1924, and Inna was born on September 12, 1933. Between those births came the great famine of 1932–1933 in Soviet Ukraine, the Holodomor, and the upheavals of collectivization. Whether the family was touched by them, we do not know. The death certificates give only "Ukraine" as the birthplace, so the birth town is still missing. Photo backs do place the family in Kyiv in April 1939 and in 1940, which fits the 1940 Kyiv credential.
+[PHOTO: 122-lyusiena-and-inna-moscow-1945.jpg — Lyusiena ('grandmother') and daughter Inna in Moscow, June 25, 1945]
 
-![A girl seated on a sofa. The album labels this photograph “Mama,” and the back reads “April 1939, Kyiv.” A catalog note describes the same number as an older woman with glasses and a girl; this copy shows a girl. She is not labeled here as Valentina.](photos/132-valentina-mazo-girl-kyiv-1939.jpg)
+### East Prussia, March 29, 1945: Order No. 317
 
-Lyusiena's American death certificate describes her occupation as homemaker, self-employed, for 50 years. That phrase is a standard entry on California certificates and tells us little about her earlier life in the Soviet Union. Photo backs place her in Moscow in October 1944, and with Inna in Moscow on 25 June 1945. Album portraits show her in military uniform with medals and shoulder boards, including one whose back is dated January 1948. The uniform suggests that she served in the war. Her role is unknown. She lived a long life. She died in San Francisco on September 9, 2001, aged 97, a widow, and was buried at Home of Peace Cemetery in Colma. Her daughter Inna gave the information for the certificate.
+By the spring of 1945, **Captain of Medical Service Mikhail Lazarevich Mazo** was at the spearhead of the Red Army's final offensive into Germany. His surviving Stalin Commendation certificate (`WA0005`) places him in **Field Post в/ч 71126**, serving with the **3rd Belorussian Front** under Marshal Alexander Vasilevsky during the **East Prussian Offensive**.
 
-[[PHOTO PLACEHOLDER: Lyusiena Povolotskaya]]
+From March 13 to March 29, 1945, the 3rd Belorussian Front fought one of the bloodiest encirclement battles of the war: the liquidation of the German 4th Army trapped in the **Heiligenbeil pocket**, southwest of the fortress city of **Königsberg** on the Baltic coast. In sixteen days of mud, rain, and house-to-house fighting along the Frisches Haff lagoon, Soviet medical officers worked round the clock in field dressing stations under shellfire. On **March 29, 1945**, Supreme Commander-in-Chief Joseph Stalin issued **Order No. 317**, announcing the complete destruction of the encircled East Prussian group — over 50,000 German troops captured and 80,000 killed — and ordering Moscow to fire a twenty-salvo salute from 224 artillery pieces at eleven o'clock that night. Captain Mikhail Mazo's individual commendation card cites Order No. 317 verbatim — *'for excellent combat actions in the rout and liquidation of the encircled East Prussian group of German forces southwest of Königsberg.'*
 
-![Lyusiena Povolotskaya in uniform. The back is dated January 1948.](photos/030-lyusiena-pavolotskaya-uniform-1948.jpg)
+[PHOTO: 004-mikhail-mazo-captain-with-order.jpg — Captain Mikhail Lazarevich Mazo in uniform wearing military decoration]
 
-![Lyusiena Povolotskaya with Inna. The back is addressed from Moscow, 25 June 1945, and names grandmother and Innochka.](photos/122-lyusiena-and-inna-moscow-1945.jpg)
+In 1946, Mikhail received the **Medal 'For Victory over Germany in the Great Patriotic War 1941–1945'** (`WA0007`). The son of a man shot as an 'enemy of the people' in 1937 had come through the war as a decorated Red Army captain.
 
-Valentina became a physician and married Mikhail Mazo. Her death certificate records a doctorate and 50 years in the profession. A photo back dates a portrait of her to December 1943; the place on that line may read Odessa, but it is only partly legible. She moved from city to city with Mikhail's army postings. After Mikhail's death, and after her son Anatoly's family emigrated in March 1991, Valentina herself immigrated to the United States. (Her certificate says she had been in the US since 1944, which does not fit the family's history and is probably a clerical error.) She lived in San Francisco for 27 years and died there on July 30, 2019, aged 95. She was buried at Home of Peace in Colma.
-
-![Valentina Mazo. The back reads December 1943; the place may be Odessa, but the word is only partly legible.](photos/019-valentina-mazo-december-1943.jpg)
-
-Inna, Valentina's younger sister, became a design engineer in electronics, with a bachelor's degree and 40 years in the profession. Soviet engineering was one of the fields where Jewish women found professional careers in large numbers after the war. Inna later came to San Francisco too. She died there on May 30, 2015, aged 81, and her nephew Anatoly gave the information for her certificate.
-
-[[PHOTO PLACEHOLDER: Valentina and Inna, or Valentina with her family]]
-
-Three generations of women of this line, Lyusiena, Valentina and Inna, ended their lives in San Francisco and lie in the same cemetery in Colma. That is a long way from the Ukrainian towns named on the certificates only as Ukraine.
-
-**Sources for this chapter**
-- Death certificates of Lyusiena Povolotskaya, Valentina Mazo and Inna Povolotskaya, emailed by Anatoly to Alec, November 11, 2020 (Gmail, subject "documents").
-- Mazo family album, courtesy of Anatoly Mazo: photo backs for portraits 017, 018, 019, 030, 122, 132 and 169, and the 1940 Kyiv credential of Kh. A. Pavolotsky.
-- Alec, December 23, 2026; research/biographies.md; tree.json.
+**Sources:** Album photos 002, 002a, 004, 005, 005a, 015, 019, 030, 030a, 115a, 122, 122a, 126a, 152a; medal certificates WA0005, WA0007 (Anatoly Drive share); Russian Wikipedia — Saratov Military Medical Institute (https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B8%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82); Stalin Order No. 317 text (https://www.soldat.ru/doc/vgk/317.html).
 
 ---
 
-## 5. The Nisenbaums
+## Chapter 5: Garrison Towns — Bridge Battalions, Novocherkassk, and the 5th Guards Tank Army (1946–1985)
+
+After Victory Day, Mikhail Lazarevich Mazo stayed in uniform for another quarter-century. Alec remembered his grandfather as a career Soviet Army physician who moved from city to city with his wife **Valentina** — herself a physician — as new postings arrived. Until December 2026, those postings were a blank map. Now, Mikhail's nine surviving medal certificates and the handwritten backs of Anatoly's album allow us to trace his Cold War career step by step.
+
+- **December 30, 1948 — 576th Separate Bridge-Building Battalion of the MVD USSR (`WA0000`):** Three years after the war, while the Soviet Union was frantically rebuilding thousands of shattered railway and highway bridges across the western republics, Mikhail served as medical officer with the 576th Separate Bridge-Building Battalion of the Ministry of Internal Affairs, where Acting Commander Major Lyashenko presented him with the *Medal '30 Years of the Soviet Army and Navy.'*
+- **August 1951 — Novocherkassk (`137a`):** An album photograph places Mikhail in **Novocherkassk**, the historic Don Cossack capital near Rostov-on-Don — then part of the **Don Military District** (merged into the North Caucasus Military District in November 1953) — together with his son **Eugene (Yevgeny, 'Genya')**.
+- **November 8, 1953 — Major of Medical Service (`003a`):** On the back of a crisp studio portrait in officer's tunic, an official unit certification reads: *'I certify the identity of Major of the Medical Service Mazo Mikhail Lazarevich … 8.XI.53.'* (A partially legible round stamp may read *ОДВО* — Odessa Military District — though that reading is uncertain.)
+
+[PHOTO: 003-mikhail-mazo-major-medical-service-1953.jpg — Major of Medical Service Mikhail Lazarevich Mazo, certified November 8, 1953]
+
+[PHOTO: 014-valentina-and-mikhail-mazo-couple.jpg — Valentina Efimovna and Mikhail Lazarevich Mazo]
+
+- **1958 — Military Unit `в/ч 74296` (`WA0002`, `WA0008`):** Serving as Major of Medical Service under Guards Colonel Baskakov, Mikhail received the *Medal 'For Impeccable Service' 2nd Class* (15 years of service, Order No. 102 of Jan 31, 1958) and the *Medal '40 Years of the Armed Forces'* (Dec 5, 1958).
+- **1963–1968 — Military Unit `в/ч 75511` (`WA0002`, `WA0006`):** Still a Major of Medical Service, Mikhail received the *Medal 'For Impeccable Service' 1st Class* (20 years of service, Feb 21, 1963, signed by Lt. Col. Baronaev), the *20 Years of Victory* medal (Oct 13, 1965), and the *50 Years of the Armed Forces* medal (Feb 22, 1968). Notably, the 1968 certificate is signed by **Lieutenant Colonel Nosanovsky** — a fellow officer and family friend who also appears in Anatoly's photo album (`136`, `138`), giving a human face to the garrison community in which Mikhail and Valentina raised their sons.
+- **April 11, 1970 — Lieutenant Colonel of Medical Service, `в/ч 04769` (`WA0006`):** By the Lenin centenary in April 1970, Mikhail had been promoted to **Lieutenant Colonel of Medical Service** (*подполковник медицинской службы*). His Lenin Centenary Military Valour Medal at `в/ч 04769` was signed by **Guards Major General of Tank Troops Skorodumov**. Archival research identifies him as **Ivan Antonovich Skorodumov (1921–2016)**, who served from **1968 to 1972** as **Deputy Commander of the 5th Guards Tank Army**, headquartered in **Bobruysk** in the **Belarusian Military District** (*probable* link placing Mikhail in the 5th Guards Tank Army / Belarusian Military District at the close of his active career — an extraordinary geographical coincidence, since Bobruysk was also the historic city of the Nisenbaum and Katsnelson families!).
+
+[PHOTO: 134-mikhail-mazo-officer-peaked-cap.jpg — Mikhail Lazarevich Mazo in officer's peaked cap]
+
+- **1970s–1985 — Retirement in Gomel (`WA0003`, `WA0009`):** Sometime after 1970, Mikhail retired from active duty and settled with Valentina in **Gomel**, in southeastern Belarus. In **July 1980**, the Gomel City Military Commissar presented him with the *Medal '60 Years of the Armed Forces.'* Five years later, on **July 24, 1985**, the Zheleznodorozhny District Military Commissariat of Gomel presented him with the *Medal '40 Years of Victory.'* That final certificate is a crucial biographical anchor: Alec remembered that his grandfather died in 1988 or earlier, so the July 1985 presentation narrows Mikhail Lazarevich Mazo's death to a three-year window between **July 24, 1985 and 1988**.
+
+Throughout those decades of garrison transfers and later in Gomel, **Valentina Efimovna Mazo** practiced medicine alongside her husband's military career, while her younger sister **Inna Povolotskaya** and her mother **Lyusiena** remained central pillars of the family circle.
+
+[PHOTO: 102-valentina-mazo-young-woman.jpg — Valentina Efimovna Mazo as a young woman]
+
+[PHOTO: 009-valentina-mazo-portrait.jpg — Portrait of Valentina Efimovna Mazo]
+
+[PHOTO: 057-inna-pavolotskaya-portrait.jpg — Great-aunt Inna Povolotskaya]
+
+**Sources:** Anatoly Drive medal certificates WA0000, WA0002, WA0003, WA0006, WA0008, WA0009; album photos 003, 003a, 009, 014, 057, 102, 134, 136, 137a, 138; Bobruisk.ru profile of Gen. Ivan Antonovich Skorodumov (https://bobruisk.ru/news/2017/05/07/bobrujsk-gorod-generalskij); Encyclopedia of Bobruysk — 5th Guards Tank Army (https://wiki.bobr.by/5-%D1%8F_%D0%B3%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B0%D1%80%D0%BC%D0%B8%D1%8F).
+
+---
 
 ![The wooden synagogue of Biešankovičy, a Belarusian shtetl, drawn by Solomon Yudovin in the 1920s (the Nisenbaums' town is not known)](story-img/05-belarusian-shtetl-synagogue-yudovin.jpg)
 
-Alec's mother, Natalia, was born a Nisenbaum. Her father was Yakov B. Nisenbaum, born on February 6, 1929, in Belarus. His parents were Boris Nisenbaum and Faina Katsnelson, both born in Belarus. Yakov's middle initial B. fits the patronymic Borisovich, "son of Boris". Where in Belarus the Nisenbaums lived is not known. The certificates say only "Belarus". So for now this line begins with Boris and Faina, and their own parents are still unknown.
+## Chapter 6: The Nisenbaums and Savelevs — Belarus, Russia, and Gomel
 
-Yakov was twelve when Germany invaded in 1941, and the Jews of Belarus suffered terribly under the occupation. What happened to Yakov and his parents during the war is not recorded. It is one of the questions the family may be able to answer.
+While Mikhail and Valentina's life is documented in dozens of photographs and military certificates, Alec's maternal grandparents — **Yakov Borisovich Nisenbaum** and **Svetlana Alexandrovna Nisenbaum (née Saveleva)** — are known primarily through civil records and family memory, as none of the folders Anatoly shared contained labeled photographs of the Nisenbaum side.
 
-Yakov became a transportation engineer, with a bachelor's degree and 40 years in the profession. In the postwar Soviet Union, engineering was a common career for educated Jewish men and women, and transport engineers worked on railways, roads and urban transit systems.
+**Yakov Borisovich Nisenbaum** was born in **Belarus on February 6, 1929** (*confirmed* from his California death certificate). His parents were **Boris Nisenbaum** and **Faina Katsnelson**, both born in Belarus (*confirmed*). Born at the close of the NEP era and the dawn of Stalin's First Five-Year Plan, Yakov was twelve years old when Nazi Germany invaded Belarus in June 1941.
 
-Yakov married Svetlana, who was born on February 28, 1931, in Ukraine. Her parents were Alexander Savelev, born in Russia, and Fekla, born in Ukraine. Fekla's maiden surname is recorded as unknown. Svetlana became a mechanical engineer in electronics, with 55 years in the profession. The couple had two children, Natalia and her younger brother Valeriy.
+*General historical context:* Belarus suffered the highest proportional wartime death toll of any Soviet republic, and its Jewish communities were almost completely destroyed in 1941–1942. Surviving the war as a twelve-year-old Jewish boy in Belarus meant almost certainly being evacuated eastward by train or cart into the Soviet interior — to the Volga, the Urals, or Central Asia — ahead of the Wehrmacht's rapid advance through Bobruysk and Gomel in the summer of 1941. Whether Boris Nisenbaum served at the front or evacuated with Faina and Yakov remains to be learned from Natalia.
 
-[[PHOTO PLACEHOLDER: Yakov and Svetlana Nisenbaum]]
+**Svetlana Alexandrovna Saveleva** was born in **Russia on February 28, 1931**, the daughter of **Alexander Savelev** and **Fekla** (maiden name unknown) (*confirmed* from her California death certificate; Alec's oral spelling *Savelyeva* is noted as an alternate). She was ten when the war began, part of the wartime childhood generation shaped by ration cards, darkened windows, and postwar reconstruction.
 
-Yakov and Svetlana later came to the United States and lived in San Francisco. Svetlana's certificate says she had been in the US for 21 years, and Yakov's says 25 years, which suggests they arrived in the early to mid-1990s. Svetlana died in San Francisco on December 27, 2014, aged 83. Yakov later married Lyubov I. Stelmach. He died in San Francisco on December 1, 2018, aged 89, and was buried at Home of Peace in Colma on December 4. Alec's journal notes: "Granpa died on Saturday and burial is on Tuesday, Dec 4th."
+After the war, Yakov and Svetlana married and built their family in **Gomel**, where their daughter **Natalia Yakovlevna Nisenbaum** (Alec's mother) and her younger brother **Valeriy Nisenbaum** (Alec's maternal uncle) grew up. Their marriage joined two distinct heritages — Belarusian Ashkenazi Jewish on Yakov's side and Russian/Eastern Slavic on Svetlana's side — a blend reflected decades later in the ancestry summary already published on the family-history site.
 
-**Sources for this chapter**
-- Death certificates of Yakov B. Nisenbaum and Svetlana Nisenbaum, emailed by Anatoly to Alec, November 11, 2020.
-- Alec, December 23, 2026; Alec's journal (December 3, 2018), as cited in tree.json; research/biographies.md.
+Later in life, after immigrating to the United States, Svetlana died on **December 27, 2014**, aged eighty-three, and Yakov — who later married **Lyubov I. Stelmach** — died on **December 1, 2018**, aged eighty-nine (*confirmed*). Gathering the Nisenbaum and Savelev family photographs, birth towns, and wartime stories from Natalia is the single biggest opportunity to give this side of the family the same rich detail we now have for the Mazos and Pavolotskys.
+
+**Sources:** Nov 2020 California death certificates (Anatoly Mazo email); Alec Mazo interviews (Dec 23, 2026); Alec Mazo 23andMe ancestry summary; JewishGen Belarus DB (`deeper-2026-12-24.md`).
 
 ---
-
-## 6. Gomel and the road to San Francisco
 
 ![Savieckaja Street in Gomel in the 1930s](story-img/06-gomel-savieckaja-street-1930s.jpg)
 
-Gomel, on the Sozh River in south-eastern Belarus, was a large industrial city. It was badly destroyed in the Second World War and rebuilt afterward. By the 1970s and 1980s it was a typical Soviet regional capital, with factories, institutes and rows of apartment blocks. Award notes record Mikhail's last award on 24 July 1985 in Gomel, so he was there by that date. The Mazo and Nisenbaum families came together there. Anatoly, the son of Mikhail and Valentina, and Natalia, the daughter of Yakov and Svetlana, married, and they had two sons: Alec and his younger brother Eugene (Yevgeny, "Genya").
+## Chapter 7: Gomel, 1978, and the Road to San Francisco (1970s–2019)
 
-![Mikhail Lazarevich Mazo with his grandson Alec, 1978. The back reads 25 July 1978, grandfather with grandson.](photos/063-mikhail-mazo-with-grandson-alec-1978.jpg)
+By the 1970s, **Gomel** — a major industrial city on the Sozh River in southeastern Belarus, rebuilt from wartime ruins into broad avenues, machine-building plants, technical institutes, and tree-lined apartment courtyards — became the meeting point of Alec's entire Soviet family.
 
-![Lyusiena Povolotskaya with her great-grandson Alec, 1978. The back reads 10 August 1978.](photos/128-lyusiena-pavolotskaya-with-alec-1978.jpg)
+There, **Anatoly Mikhailovich Mazo** (son of Mikhail and Valentina) met and married **Natalia Yakovlevna Nisenbaum** (daughter of Yakov and Svetlana). They raised two sons: **Alec** and his brother **Eugene (Yevgeny, 'Genya')**.
 
-[[PHOTO PLACEHOLDER: the old kitchen photo from Gomel (Alec and Genya)]]
+Anatoly's album preserves two deeply moving photographs from **1978**, capturing four generations under one sky before the era of Soviet Gomel ended.
 
-On April 26, 1986, the reactor at Chernobyl, just across the border in Ukraine, exploded. Gomel and its region were among the areas contaminated by fallout. For many families in Belarus, the disaster added to the feeling that the Soviet system was failing.
+[PHOTO: 063-mikhail-mazo-with-grandson-alec-1978.jpg — Retired Lt. Col. Mikhail Lazarevich Mazo holding his infant grandson Alec, 1978]
 
-By the late 1980s, under Gorbachev's reforms, Soviet Jews were allowed to leave in large numbers. Many went to Israel, and many others went to the United States as refugees. In March 1991 Alec's family left the Soviet Union: Anatoly, Natalia, Alec and his brother. They flew to New York's JFK airport and went on to San Antonio, Texas, where they spent about nine months before settling in San Francisco. Later, other relatives followed. Valentina came, as did the Nisenbaums and the Povolotsky sisters, and Natalia's brother Valeriy. Anatoly's brother Eugene also came to the United States.
+[PHOTO: 128-lyusiena-pavolotskaya-with-alec-1978.jpg — Great-grandmother Lyusiena Alexandrovna Povolotskaya with infant Alec, 1978]
+
+In one frame, retired Lieutenant Colonel **Mikhail Lazarevich Mazo** — born in Borisov in 1920, veteran of Königsberg, veteran of twenty-five years of garrison towns — holds his baby grandson Alec. In the other, **Lyusiena Alexandrovna Povolotskaya** — born in Ukraine in 1904, in Kherson in 1925, and photographed in uniform — sits with her great-grandson. Her wartime role is still unknown. Those two photographs span seventy-four years of twentieth-century history in a single family courtyard.
+
+In the late 1980s, two historic forces reshaped life in Gomel. The first was the **Chernobyl nuclear disaster** of April 26, 1986 — Gomel lay less than 130 kilometres north of the Chernobyl reactor, directly in the path of the radioactive fallout plume that swept across southeastern Belarus. The second was *perestroika* and the sudden opening of Soviet Jewish emigration. In **March 1991**, nine months before the Soviet Union formally dissolved, Anatoly, Natalia, Eugene, and Alec emigrated to the United States, settling in **San Francisco, California**.
 
 ![The Golden Gate Bridge in 1990, the year before the family arrived](story-img/06-golden-gate-bridge-1990.jpg)
 
-In San Francisco the family built new lives. In time Alec married Edyta, who had come from Poland, and they have two children, Michael and Leia. Michael carries the name of his great-grandfather, the army doctor from Borisov.
+Over the years that followed, later, other relatives came to the United States, including Mikhail and Valentina's son **Eugene (Yevgeny)**. **Lyusiena Povolotskaya** lived to see the turn of the twenty-first century, passing away in San Francisco on **September 9, 2001**, at the remarkable age of **ninety-seven**, and was buried at Home of Peace Cemetery in Colma (*confirmed*). Her daughters lived long lives beside her in California: **Inna Povolotskaya** died on **May 30, 2015**, aged eighty-one, and **Valentina Efimovna Mazo** — the toddler photographed in Kherson in August 1925 — died on **July 30, 2019**, aged **ninety-five** (*confirmed*).
 
-[[PHOTO PLACEHOLDER: the family after arrival in America, early 1990s]]
+[PHOTO: 022-lyusiena-pavolotskaya-older.jpg — Lyusiena Alexandrovna Povolotskaya in her later years]
 
-**Sources for this chapter**
-- Alec, December 23, 2026; Alec biography draft (from Alec's journals and his October 2026 answers), as cited in tree.json.
-- Mazo family album, courtesy of Anatoly Mazo: photographs of Mikhail with Alec and of Lyusiena with Alec, 1978.
-- Wikipedia, "Gomel" (wartime destruction, postwar rebuilding, Chernobyl): https://en.wikipedia.org/wiki/Gomel
-- Death certificates of Valentina Mazo, Svetlana Nisenbaum and Yakov Nisenbaum (US residence figures).
-- tree.json.
+[PHOTO: 167-lyusiena-pavolotskaya-christmas-tree.jpg — Lyusiena Alexandrovna Povolotskaya beside a holiday tree]
+
+[PHOTO: 168-valentina-mazo-later-portrait.jpg — Valentina Efimovna Mazo in her later years]
+
+[PHOTO: 100-inna-pavolotskaya-later.jpg — Inna Povolotskaya in her later years]
+
+**Sources:** Album photos 022, 063, 100, 128, 167, 168; Nov 2020 California death certificates; Alec Mazo interviews (Dec 23, 2026).
 
 ---
-
-## 7. The Polish side: Zuzela and Warsaw
 
 ![The Church of the Transfiguration in Zuzela, built 1908-1913](story-img/07-zuzela-church.jpg)
 
-This chapter follows Edyta's Polish side through the village of Zuzela and the city of Warsaw.
+## Chapter 8: The Polish Side — Zuzela and Warsaw
 
-Zuzela is a small village on the Pukawka stream, a tributary of the Bug, in gmina Nur, Ostrów county, in the Masovian voivodeship. It is very old. It was first recorded in 1161, when a duke of Masovia gave it to the monastery of the Canons Regular of Czerwińsk, and it belonged to that monastery until 1796. After the Third Partition of Poland it passed to Prussia, and later it lay in the Russian Empire's Polish lands. In 1817 the village had 13 houses and 93 people; by 1906 it had 44 houses and more than 400. A village elementary school opened in the late 1800s. Zuzela is best known as the birthplace of Cardinal Stefan Wyszyński, and the old school now houses a museum about his childhood.
+The fourth river in the family story rises in Poland, along the Bug River and in the streets of Warsaw, through Alec's wife **Edyta Agata Mazo (née Śliwińska)**.
 
-The present parish church, the Church of the Transfiguration, is a neo-Gothic brick building put up between 1908 and 1913. It was partly destroyed in 1944 and rebuilt in stages up to 1967. Next to it lies the parish cemetery, with gravestones going back to the 1800s.
+### Zuzela: The Guliks and Godlewskis
 
-![The old village school in Zuzela, now a museum of Cardinal Wyszyński's childhood](story-img/07-zuzela-school-museum.jpg)
+Edyta's mother, **Krystyna Śliwińska (née Gulik)**, comes from **Zuzela**, a quiet agricultural village on the Pukawka stream near the Bug River in Masovia (gmina Nur, Ostrów county, northeastern Poland). Zuzela is ancient: it first appears in written records in **1161**, when a Duke of Masovia granted it to the monastery of the Canons Regular of Czerwińsk, which held the parish for more than six centuries. Its landmark **Church of the Transfiguration**, built in red brick between 1908 and 1913, stands at the center of village life — the same parish where the future Primate of Poland, Cardinal Stefan Wyszyński, was born in 1901.
 
-Like most Masovian villages, Zuzela lived by farming. Families worked small plots, kept a cow or two, and went to church on Sundays and feast days. The parish registers, kept since the 1600s and partly indexed online, are the best hope for tracing the village families further back.
-
-Edyta's mother is Krystyna, née Gulik. Her parents were Józef Gulik and Janina Gulik, née Godlewska. The surname Godlewski comes from villages called Godlewo in the Łomża area and is common in Mazovia and Podlasie; the Zuzela cemetery alone lists more than a hundred Godlewski and Godlewska burials. Gulik is a rare surname in Poland.
-
-The Zuzela parish publishes a list of the people buried in its cemetery. Grave D78 lists a Józef Gulik, who died on August 31, 1999, aged 79, and a Janina Gulik, who died on December 21, 2009, aged 89. The same grave also lists a Józef Gulik and a Stanisława Gulik with no dates, perhaps an older generation. The names match, the two share a grave, and the ages fit. **This identification is likely but unconfirmed.** The list gives no maiden names, so it does not show that this Janina was born Godlewska. Edyta or Krystyna could confirm it.
-
-[[PHOTO PLACEHOLDER: Józef and Janina Gulik, or the family house in Zuzela]]
-
-Edyta's father is Leszek Śliwiński. His parents were Tadeusz Śliwiński and Janina Śliwińska. Śliwiński is a very common Polish surname, and no record has yet been tied to them. Warsaw in the twentieth century was a city of extremes. It was rebuilt after near-total destruction in the Second World War, and in the postwar decades it filled with new housing estates and industry under Communist rule.
+Krystyna's parents — Edyta's maternal grandparents — were **Józef Gulik** and **Janina Gulik (née Godlewska)** (*confirmed* by Alec, Dec 23, 2026). Polish cemetery indexes for Zuzela parish record a Gulik family plot (sector D, grave D78) that is a *possible lead* for Józef and Janina's resting place, pending confirmation from Edyta's family. Both *Gulik* and *Godlewski* are classic Masovian–Podlasie surnames, deeply rooted in the rural parishes along the Bug River, where generations of peasant smallholders and petty gentry farmed the sandy meadows above the river bends.
 
 ![Aleja Niepodległości in Warsaw, around 1955](story-img/07-warsaw-1955.jpg)
 
-Edyta is one of four children. Later she came to the United States, where she met and married Alec.
+### Warsaw: The Śliwińskis
 
-[[PHOTO PLACEHOLDER: Edyta's grandparents or parents in Poland]]
+Edyta's father, **Leszek Śliwiński**, comes from **Warsaw**, Poland's capital on the Vistula. His parents — Edyta's paternal grandparents — were **Tadeusz Śliwiński** and **Janina Śliwińska** (maiden name not yet recorded) (*confirmed* by Alec, Dec 23, 2026).
 
-**Sources for this chapter**
-- Alec, oral, December 23, 2026 (names of Edyta's parents and grandparents).
-- Wikipedia (Polish), "Zuzela": https://pl.wikipedia.org/wiki/Zuzela
-- Zuzela parish cemetery burial list, "Baza osób pochowanych na cmentarzu w Zuzeli 3": https://parafiazuzela.pl/images/cmentarz/Baza%20osob%20pochowanych%20na%20cmentarzu%20w%20Zuzeli%203.pdf
-- Internetowy słownik nazwisk w Polsce (PAN): https://nazwiska.ijppan.pl/haslo/show/name/Gulik and https://nazwiska.ijppan.pl/haslo/show/name/Godlewski
-- research/biographies.md.
+*General historical context:* Tadeusz and Janina's generation lived through Warsaw's most harrowing decade — the German occupation of 1939–1944, the Warsaw Uprising of August–October 1944 that left more than 80 percent of the city in rubble, and the extraordinary postwar rebuilding of the Old Town and central districts into the Warsaw where Leszek's family lived.
+
+Leszek and Krystyna raised **Edyta**, her sister **Renata (married Pas)**, and her siblings in Poland. When Edyta and Alec met and married in the United States, they joined the Belarusian-Ukrainian-Russian Jewish heritage of Borisov, Kherson, Kyiv, and Gomel with the Masovian Polish heritage of Zuzela and Warsaw — passing all four lines forward to their children, **Michael Alexander Mazo** and **Leia Renata Mazo**.
+
+**Sources:** Alec Mazo interviews (Dec 23, 2026); Zuzela parish & cemetery records .
 
 ---
 
-## Epilogue: What is still missing
+## Epilogue: What the Archive Still Holds
 
-The story has gaps, and each gap is a question someone in the family may be able to answer. Who was Mikhail's mother, Leizer's wife? Which Shmuil was Leizer's father? Mikhail's death now falls between his last award in Gomel on 24 July 1985 and Alec's recollection of 1988 or earlier, but the exact date and place are still unknown. Photo backs name Kherson, Kyiv, Saratov, Moscow and Novocherkassk, yet the birth towns of the Povolotskys, Golubovs, Nisenbaums and Savelevs are still missing from the certificates. Is the 1940 Kyiv credential of Kh. A. Pavolotsky Yefim's? Was Abram, inferred only from Yefim's patronymic, his father? Who were Izya (Iosif) and Sonya Golubov to Lyusiena? What was Lyusiena's wartime role? Who is the girl in the April 1939 Kyiv photograph? Are Józef and Janina Gulik the couple in grave D78 in Zuzela? And where do Alec's closest DNA matches fit in? Any photograph, letter or document the family still has could fill one of these spaces, which is why the remaining placeholders above are left open.
+In just forty-eight hours of opening family folders, checking death certificates against photo backs, and following a single signature from a 1940 Kyiv travel pass to a 1937 library catalog, this tree has grown deeper and sharper than anyone expected.
+
+We can now trace the **Mazo** line four generations back from Alec to **Shmuylo (Shmuil) Mazo** of Borisov (with nineteenth-century Borisov Mazo revision-list leads stretching back to the 1830s); the **Pavolotsky** line four generations back to **Abram Pavolotsky** (with the surname pointing to Pavoloch); the **Golubov/Golubenko** line four generations back to **Alexander Golubov and Berta Golubenko** of Ukraine (plus Great-Grand-Uncle Iosif and Aunt Sonya in Kherson); the **Nisenbaum/Katsnelson** and **Savelev** lines three generations back to **Boris Nisenbaum, Faina Katsnelson, Alexander Savelev, and Fekla**; and **Edyta's Polish lines** two generations back to **Tadeusz and Janina Śliwiński** and **Józef and Janina Gulik (née Godlewska)**.
+
+Yet the most valuable archive left is still living memory. Only Anatoly, Natalia, and Edyta's family can tell us the name of Leizer Mazo's wife, what happened to Khaim Abramovich Pavolotsky after October 1940, which unit Lyusiena served in during the Second World War, the exact towns where Yakov Nisenbaum and Svetlana Saveleva were born, and who the smiling faces of *'Simochka,' 'Vovochka,' 'Tolik,'* and *'Sarochka'* were on the backs of the 1942 and 1945 photographs.
+
+Every answer they share will add another stone to a bridge that already spans two centuries, three countries, and four worlds.

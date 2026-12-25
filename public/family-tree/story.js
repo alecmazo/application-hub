@@ -91,6 +91,13 @@ function render(markdown, manifest, photos) {
       html.push(`<h2 id="${esc(id)}">${esc(title)}</h2>`);
       continue;
     }
+    if (line.startsWith("### ")) {
+      flushPara();
+      flushList();
+      const title = line.slice(4).trim();
+      html.push(`<h3 id="${esc(slug(title))}">${esc(title)}</h3>`);
+      continue;
+    }
     if (line.trim() === "---") {
       flushPara();
       flushList();
@@ -105,6 +112,13 @@ function render(markdown, manifest, photos) {
         ? image[2]
         : `story-img/${image[2]}`;
       html.push(figure(src, image[1], manifest));
+      continue;
+    }
+    const slot = line.match(/^\[PHOTO:\s*([^\]\s]+)\s+[—-]\s*(.+?)\]$/);
+    if (slot) {
+      flushPara();
+      flushList();
+      html.push(figure(`photos/${slot[1]}`, slot[2], manifest));
       continue;
     }
     const hole = line.match(/^\[\[PHOTO PLACEHOLDER:\s*(.+?)\]\]$/);
