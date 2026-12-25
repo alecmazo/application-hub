@@ -61,13 +61,46 @@
           "fact": "Named as father YEFIM POVOLOTSKY on the death certificates of Valentina Mazo and Inna Povolotskaya; husband of Lyusiena",
           "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
           "confidence": "confirmed"
+        },
+        {
+          "fact": "The back of his album portrait reads Паволоцкий Хаим Абрамович (Pavolotsky Khaim Abramovich). Death certificates of his daughters use the spelling Yefim Povolotsky, which remains the main form on this site.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, back of photo 017",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "The initials Kh. A. match a 1940 Kyiv credential issued to Kh. A. Pavolotsky for the Health Commissariat journal Shlyakh do zdorov'ya, for a trip to Odesa and Kherson in September–October 1940. The credential is not signed with the full name.",
+          "source": "1940 Kyiv credential of Kh. A. Pavolotsky; album back of photo 017",
+          "confidence": "likely"
+        },
+        {
+          "fact": "His father was named Abram. The name is inferred from the patronymic Abramovich only; no record naming Abram has been found.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, back of photo 017",
+          "confidence": "inferred from patronymic"
+        },
+        {
+          "fact": "A studio portrait with Lyusiena is dedicated on the back from Lyusien and Fima Pavolotsky, Kherson, 6 Aug 1925.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, back of photo 018",
+          "confidence": "confirmed"
         }
       ],
-      "biography": "Father of Valentina Mazo and Inna Povolotskaya, husband of Lyusiena, born in Ukraine. Named YEFIM POVOLOTSKY on their death certificates. No dates, town, or occupation were found. A Kyiv-born pilot named Povolotsky is a different person. Alec's oral spelling Pavolotsky is an alternate only. Source: death certificates. Confidence: confirmed.",
-      "photos": [],
+      "biography": "Father of Valentina Mazo and Inna Povolotskaya, husband of Lyusiena, born in Ukraine. Named YEFIM POVOLOTSKY on their death certificates. The back of his album portrait reads Pavolotsky Khaim Abramovich. The certificate spelling Povolotsky remains the main form; Pavolotsky is the spelling written on the album backs. Those initials match a 1940 Kyiv credential of Kh. A. Pavolotsky for the Health Commissariat journal Shlyakh do zdorov'ya (trip to Odesa and Kherson, Sep–Oct 1940); the credential is not signed with the full name, so the link is likely, not certain. His father Abram is inferred from the patronymic Abramovich only. A 1925 portrait places him and Lyusiena in Kherson. Birth date and occupation are still unknown. A Kyiv-born pilot named Povolotsky is a different person. Sources: death certificates; Mazo family album. Confidence: identity confirmed; credential link likely; father's name inferred.",
+      "photos": [
+        {
+          "src": "photos/017-yefim-pavolotsky-portrait.jpg",
+          "caption": "Yefim Povolotsky. The back reads “Pavolotsky Khaim Abramovich.”",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        },
+        {
+          "src": "photos/018-lyusiena-and-yefim-pavolotsky-kherson-1925.jpg",
+          "caption": "Lyusiena and Yefim, Kherson, 6 August 1925.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        }
+      ],
       "birth_place": "Ukraine",
       "alternate_spellings": [
-        "Pavolotsky / Pavolotskiy (Alec's oral spelling, a guess)"
+        "Pavolotsky Khaim Abramovich (handwritten on the back of album photo 017)",
+        "Pavolotsky / Pavolotskiy (also Alec's oral spelling)",
+        "Fima (familiar form on the 1925 dedication)"
       ]
     },
     {
@@ -101,17 +134,54 @@
           "fact": "Full name with patronymic Lyusiena Alexandrovna, née Golubova; Alexandrovna confirms her father Alexander",
           "source": "Alec, Dec 23 2026",
           "confidence": "confirmed"
+        },
+        {
+          "fact": "A 1925 dedication from Lyusien and Fima Pavolotsky was written in Kherson on 6 Aug 1925, to Izya and Sonya Golubov.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, back of photo 018",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Izya (Iosif) and Sonya Golubov are named on the 1925 dedications. Because Lyusiena's maiden name was Golubova, Iosif was probably her brother or another close relative, and Sonya his wife. That relationship is inferred.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, backs of photos 018 and 169",
+          "confidence": "inferred"
+        },
+        {
+          "fact": "Photo backs place her in Moscow in October 1944, and with Inna in Moscow on 25 Jun 1945.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, backs of photos 115 and 122",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Album portraits show her in military uniform with medals and shoulder boards, including one dated January 1948. The uniform suggests war service. Her role is unknown.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, photos 015 and 030",
+          "confidence": "medium"
         }
       ],
-      "biography": "Lyusiena Povolotskaya, née Golubova, was born Feb 17, 1904 in Ukraine and died Sep 9, 2001 in San Francisco, aged 97. She was widowed and buried at Home of Peace Cemetery, Colma. The certificate lists her occupation as homemaker. Her parents were Alexander Golubov and Berta Golubenko. Her maiden name is written Golubov on Valentina's certificate and Golubova on Inna's. Alec's oral spelling Luciena is an alternate only. The patronymic Alexandrovna comes from Alec and is not on the certificate. Source: death certificate; Alec, Dec 23 2026. Confidence: confirmed.",
-      "photos": [],
+      "biography": "Lyusiena Povolotskaya, née Golubova, was born Feb 17, 1904 in Ukraine and died Sep 9, 2001 in San Francisco, aged 97. She was widowed and buried at Home of Peace Cemetery, Colma. The certificate lists her occupation as homemaker. Her parents were Alexander Golubov and Berta Golubenko. Her maiden name is written Golubov on Valentina's certificate and Golubova on Inna's. A 1925 album dedication places her and Yefim in Kherson and is addressed to Izya and Sonya Golubov; that Iosif was her brother is inferred. Photo backs place her in Moscow in October 1944 and June 1945. Portraits in military uniform with medals suggest war service; her role is unknown. Alec's oral spelling Luciena is an alternate only. The patronymic Alexandrovna comes from Alec and is not on the certificate. Sources: death certificate; Alec, Dec 23 2026; Mazo family album. Confidence: identity confirmed; Golubov relationship inferred; war service suggested, role unknown.",
+      "photos": [
+        {
+          "src": "photos/015-lyusiena-pavolotskaya-uniform-medals.jpg",
+          "caption": "Lyusiena Povolotskaya in military uniform with medals. War service is suggested; her role is unknown.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        },
+        {
+          "src": "photos/018-lyusiena-and-yefim-pavolotsky-kherson-1925.jpg",
+          "caption": "Lyusiena and Yefim, Kherson, 6 August 1925.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        },
+        {
+          "src": "photos/122-lyusiena-and-inna-moscow-1945.jpg",
+          "caption": "Lyusiena with Inna, Moscow, 25 June 1945.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        }
+      ],
       "birth": "1904-02-17",
       "death": "2001-09-09",
       "birth_place": "Ukraine",
       "alternate_spellings": [
         "Mother's maiden name written GOLUBOV on Valentina's certificate and GOLUBOVA on Inna's certificate",
         "Luciena Alexandrovna Pavolotskaya, Golubova (Alec's oral spelling, a guess)",
-        "Lyusiena Alexandrovna (patronymic from Alec, not on the certificate)"
+        "Lyusiena Alexandrovna (patronymic from Alec, not on the certificate)",
+        "Pavolotskaya (spelling on the 1925 album dedication)"
       ]
     },
     {
@@ -218,11 +288,6 @@
           "confidence": "confirmed"
         },
         {
-          "fact": "Paternal grandfather; died in the USSR in 1988 or earlier",
-          "source": "Alec, Dec 23 2026",
-          "confidence": "confirmed (year is Alec's recollection)"
-        },
-        {
           "fact": "Physician in the Soviet Army; the family moved between cities with his army postings, together with his wife Valentina, also a physician",
           "source": "Alec, Dec 23 2026",
           "confidence": "confirmed"
@@ -236,14 +301,65 @@
           "fact": "Mother's name (Leizer's wife) unknown",
           "source": "not found",
           "confidence": "unknown"
+        },
+        {
+          "fact": "Photo backs place him in Saratov on 22 Jan 1942 and 17 Aug 1942. That the family was evacuated there is a possible reading, not proven.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, backs of photos 005 and 002",
+          "confidence": "confirmed (Saratov dates); evacuation inferred"
+        },
+        {
+          "fact": "Captain, with a Stalin commendation, Order No. 317, on 29 Mar 1945, East Prussian group southwest of Königsberg.",
+          "source": "Award notes for Mikhail Lazarevich Mazo, supplied with the Dec 24 2026 album findings",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "A photo back dated August 1951 places him in Novocherkassk.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, back of photo 137",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "An identity certificate names Major of the Medical Service Mazo Mikhail Lazarevich on 8 Nov 1953. The unit stamp may read Odessa Military District, but it is only partly legible.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, back of photo 003",
+          "confidence": "confirmed (name and rank); stamp uncertain"
+        },
+        {
+          "fact": "Lieutenant Colonel of the Medical Service by April 1970.",
+          "source": "Award notes for Mikhail Lazarevich Mazo, supplied with the Dec 24 2026 album findings",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Last award 24 Jul 1985, Gomel.",
+          "source": "Award notes for Mikhail Lazarevich Mazo, supplied with the Dec 24 2026 album findings",
+          "confidence": "confirmed"
+        },
+        {
+          "fact": "Died between 24 Jul 1985, the date of his last award, and 1988 or earlier, Alec's recollection. Exact date and place unknown.",
+          "source": "Award notes for Mikhail Lazarevich Mazo, supplied with the Dec 24 2026 album findings; Alec, Dec 23 2026",
+          "confidence": "inferred"
         }
       ],
-      "biography": "Mikhail Lazarevich (Michael) Mazo was born in 1920 in Borisov. His patronymic shows his father was Leizer. He was a Soviet Army medical-service major and a physician. Rosenbloom lists him among Borisov-born front-line doctors and among decorated Borisov natives who returned from the front. Specific awards, units, and medical school were not found. The family, including his wife Valentina, also a physician, moved between cities with his postings and later lived in Gomel. He died in the USSR in 1988 or earlier; that year is Alec's recollection. His mother's name is unknown. Sources: Rosenbloom; Alec, Dec 23 2026. Confidence: confirmed, except the death year.",
-      "photos": [],
+      "biography": "Mikhail Lazarevich (Michael) Mazo was born in 1920 in Borisov. His patronymic shows his father was Leizer. He was a Soviet Army physician. Photo backs place him in Saratov in January and August 1942. Award notes record him as a captain with a Stalin commendation, Order No. 317, on 29 Mar 1945, with the East Prussian group southwest of Königsberg. Rosenbloom lists him as a major of the medical service. An identity certificate names him Major of the Medical Service on 8 Nov 1953. A photo back places him in Novocherkassk in August 1951. Award notes say he was a lieutenant colonel of the medical service by April 1970, and that his last award was on 24 Jul 1985 in Gomel. He died between that 1985 award and 1988 or earlier; the window is inferred from those two notes, and the place is unknown. His mother's name is unknown. Sources: Rosenbloom; Alec, Dec 23 2026; Mazo family album; award notes. Confidence: service and ranks confirmed; death window inferred.",
+      "photos": [
+        {
+          "src": "photos/004-mikhail-mazo-captain-with-order.jpg",
+          "caption": "Mikhail Mazo in uniform, with an order. The faded back names a captain of the medical service.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        },
+        {
+          "src": "photos/003-mikhail-mazo-major-medical-service-1953.jpg",
+          "caption": "Mikhail Mazo as a major. The back certifies Major of the Medical Service Mazo Mikhail Lazarevich, 8 November 1953.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        },
+        {
+          "src": "photos/014-valentina-and-mikhail-mazo-couple.jpg",
+          "caption": "Valentina and Mikhail Mazo.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        }
+      ],
       "birth": "1920",
-      "death": "1988 or earlier",
+      "death": "between 1985 and 1988",
       "birth_place": "Borisov (Barysaw), Belarus",
-      "occupation": "Physician; Soviet Army medical-service major",
+      "occupation": "Physician; Soviet Army medical officer, lieutenant colonel of the medical service by April 1970",
       "alternate_spellings": [
         "Mikhail Lazorevich Mazo (Alec's oral spelling, a guess)"
       ],
@@ -285,10 +401,41 @@
           "fact": "Full name with patronymic Valentina Efimovna; née Povolotskaya (maiden surname from her father's and sister's certificate surname; her own certificate lists no maiden name). Efimovna confirms her father Yefim.",
           "source": "Alec, Dec 23 2026; Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
           "confidence": "confirmed"
+        },
+        {
+          "fact": "A toddler portrait back dated Kherson, 4 Aug 1925, says she was 1 year and 5 months old, which points to a birth around March 1924. This supports the certificate date of 2 Mar 1924; the March 1924 month is inferred from the photo note.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, back of photo 169; death certificate",
+          "confidence": "inferred"
+        },
+        {
+          "fact": "Photo backs place the family in Kyiv in April 1939 and in 1940. Album photo 132 is labeled Mama and dated April 1939, Kyiv, but the web copy shows a girl, while a catalog note describes an older woman with glasses and a girl. The subject is not treated as certainly Valentina.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, backs of photos 132 and 133",
+          "confidence": "confirmed (Kyiv dates); identification of photo 132 uncertain"
+        },
+        {
+          "fact": "A portrait back reads December 1943. The place may be Odessa, but the word is only partly legible.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, back of photo 019",
+          "confidence": "confirmed (date); place uncertain"
         }
       ],
-      "biography": "Valentina Mazo, née Povolotskaya, was born Mar 2, 1924 in Ukraine and died Jul 30, 2019 in San Francisco, aged 95. She was a physician, with a doctorate, and the certificate records 50 years in the profession. She moved between cities with her husband Mikhail's army postings and immigrated after the family's 1991 arrival. The certificate also says she had been in the US since 1944; that date is treated as unreliable. She lived in San Francisco 27 years and was buried at Home of Peace Cemetery, Colma, on Aug 2, 2019. Parents: Yefim Povolotsky and Lyusiena Golubov. WWII service, medical school, and awards were not found. The patronymic Efimovna comes from Alec and is not on the certificate. Source: death certificate; Alec, Dec 23 2026. Confidence: confirmed, except the 1944 date.",
-      "photos": [],
+      "biography": "Valentina Mazo, née Povolotskaya, was born Mar 2, 1924 in Ukraine and died Jul 30, 2019 in San Francisco, aged 95. A 1925 photo-back note that she was 1 year and 5 months old on 4 Aug 1925 independently points to a birth around March 1924. She was a physician, with a doctorate, and the certificate records 50 years in the profession. Photo backs place the family in Kherson in 1925 and in Kyiv in 1939–1940. A portrait back dates December 1943; the place may be Odessa, but that reading is uncertain. She moved between cities with her husband Mikhail's army postings and immigrated after the family's 1991 arrival. The certificate also says she had been in the US since 1944; that date is treated as unreliable. She lived in San Francisco 27 years and was buried at Home of Peace Cemetery, Colma, on Aug 2, 2019. Parents: Yefim Povolotsky and Lyusiena Golubov. Medical school and awards were not found. The patronymic Efimovna comes from Alec and is not on the certificate. Sources: death certificate; Alec, Dec 23 2026; Mazo family album. Confidence: confirmed, except the 1944 date and the uncertain place on the 1943 photo.",
+      "photos": [
+        {
+          "src": "photos/168-valentina-mazo-later-portrait.jpg",
+          "caption": "Valentina Mazo. The album labels the photograph “Mama.”",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        },
+        {
+          "src": "photos/169-valentina-mazo-toddler-kherson-1925.jpg",
+          "caption": "Valentina as a toddler, Kherson, 4 August 1925.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        },
+        {
+          "src": "photos/102-valentina-mazo-young-woman.jpg",
+          "caption": "Valentina Mazo as a young woman. The album labels the photograph “Mama.”",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        }
+      ],
       "birth": "1924-03-02",
       "death": "2019-07-30",
       "birth_place": "Ukraine",
@@ -313,10 +460,31 @@
           "fact": "Parents Yefim Povolotsky and Lyusiena Golubova, so Valentina's sister",
           "source": "Death certificates emailed by Anatoly to Alec, Nov 11 2020, subject 'documents' (Gmail)",
           "confidence": "confirmed"
+        },
+        {
+          "fact": "A photo back dated Moscow, 25 Jun 1945, names grandmother and Innochka. The album labels the photograph as grandmother and Inna.",
+          "source": "Mazo family album, courtesy of Anatoly Mazo, back of photo 122",
+          "confidence": "confirmed"
         }
       ],
-      "biography": "Inna Povolotskaya was born Sep 12, 1933 in Ukraine and died May 30, 2015 in San Francisco, aged 81. She was a design engineer in electronics, with a bachelor's degree and 40 years in the profession. She was divorced and buried at Home of Peace. Parents: Yefim Povolotsky and Lyusiena Golubova, so she was Valentina's sister. Source: death certificate. Confidence: confirmed.",
-      "photos": [],
+      "biography": "Inna Povolotskaya was born Sep 12, 1933 in Ukraine and died May 30, 2015 in San Francisco, aged 81. She was a design engineer in electronics, with a bachelor's degree and 40 years in the profession. She was divorced and buried at Home of Peace. Parents: Yefim Povolotsky and Lyusiena Golubova, so she was Valentina's sister. A 1945 album photograph shows her with Lyusiena in Moscow. Sources: death certificate; Mazo family album. Confidence: confirmed.",
+      "photos": [
+        {
+          "src": "photos/100-inna-pavolotskaya-later.jpg",
+          "caption": "Inna Povolotskaya. The album labels the photograph “Inna.”",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        },
+        {
+          "src": "photos/045-valentina-and-inna-girls.jpg",
+          "caption": "Valentina and Inna as girls.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        },
+        {
+          "src": "photos/057-inna-pavolotskaya-portrait.jpg",
+          "caption": "Inna Povolotskaya.",
+          "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+        }
+      ],
       "birth": "1933-09-12",
       "death": "2015-05-30",
       "birth_place": "Ukraine"
@@ -1203,6 +1371,18 @@
       "confidence": "confirmed"
     },
     {
+      "date": "Aug 4–6, 1925",
+      "sort": "1925-08-04",
+      "event": "Album dedications place Lyusiena and Yefim, and toddler Valentina, in Kherson, and address Izya (Iosif) and Sonya Golubov. A note that Valentina was 1 year and 5 months old points to a birth around March 1924.",
+      "people": [
+        "lyusiena_povolotskaya",
+        "yefim_povolovsky",
+        "valentina_mazo"
+      ],
+      "source": "Mazo family album, backs of photos 018 and 169",
+      "confidence": "confirmed (Kherson and names); March 1924 inferred from the age note"
+    },
+    {
       "date": "Feb 6, 1929",
       "sort": "1929-02-06",
       "event": "Yakov B. Nisenbaum born, Belarus (certificate; one biography note says Feb 8)",
@@ -1273,6 +1453,109 @@
       "confidence": "conflict noted"
     },
     {
+      "date": "Apr 1939 and 1940",
+      "sort": "1939-04",
+      "event": "Photo backs place the family in Kyiv. The 1940 Kyiv credential of Kh. A. Pavolotsky is likely Yefim's, but it is not signed with his full name.",
+      "people": [
+        "valentina_mazo",
+        "yefim_povolovsky",
+        "lyusiena_povolotskaya"
+      ],
+      "source": "Mazo family album, backs of photos 132 and 133; 1940 credential",
+      "confidence": "confirmed (Kyiv); credential link likely"
+    },
+    {
+      "date": "Sep–Oct 1940",
+      "sort": "1940-09",
+      "event": "Kyiv credential of Kh. A. Pavolotsky for the Health Commissariat journal Shlyakh do zdorov'ya, trip to Odesa and Kherson. Identification with Yefim is likely, not certain.",
+      "people": [
+        "yefim_povolovsky"
+      ],
+      "source": "1940 Kyiv credential; album back of photo 017",
+      "confidence": "likely"
+    },
+    {
+      "date": "Jan 22 and Aug 17, 1942",
+      "sort": "1942-01-22",
+      "event": "Mikhail Mazo writes from Saratov. Evacuation of the family is a possible reading, not proven.",
+      "people": [
+        "mikhail_mazo"
+      ],
+      "source": "Mazo family album, backs of photos 005 and 002",
+      "confidence": "confirmed (Saratov); evacuation inferred"
+    },
+    {
+      "date": "Dec 1943",
+      "sort": "1943-12",
+      "event": "A portrait back dates Valentina to December 1943. The place may be Odessa, but the word is only partly legible.",
+      "people": [
+        "valentina_mazo"
+      ],
+      "source": "Mazo family album, back of photo 019",
+      "confidence": "confirmed (date); place uncertain"
+    },
+    {
+      "date": "Oct 1944",
+      "sort": "1944-10",
+      "event": "A photo back places Lyusiena in Moscow.",
+      "people": [
+        "lyusiena_povolotskaya"
+      ],
+      "source": "Mazo family album, back of photo 115",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Mar 29, 1945",
+      "sort": "1945-03-29",
+      "event": "Mikhail Mazo, then a captain, receives a Stalin commendation, Order No. 317, with the East Prussian group southwest of Königsberg.",
+      "people": [
+        "mikhail_mazo"
+      ],
+      "source": "Award notes for Mikhail Lazarevich Mazo, supplied with the Dec 24 2026 album findings",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Jun 25, 1945",
+      "sort": "1945-06-25",
+      "event": "A dedication from Moscow names Lyusiena and Inna.",
+      "people": [
+        "lyusiena_povolotskaya",
+        "inna_povolotskaya"
+      ],
+      "source": "Mazo family album, back of photo 122",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Jan 1948",
+      "sort": "1948-01",
+      "event": "A portrait of Lyusiena in military uniform is dated January 1948. The uniform suggests war service; her role is unknown.",
+      "people": [
+        "lyusiena_povolotskaya"
+      ],
+      "source": "Mazo family album, photo 030 and its back",
+      "confidence": "medium"
+    },
+    {
+      "date": "Aug 1951",
+      "sort": "1951-08",
+      "event": "A photo back places Mikhail in Novocherkassk.",
+      "people": [
+        "mikhail_mazo"
+      ],
+      "source": "Mazo family album, back of photo 137",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Nov 8, 1953",
+      "sort": "1953-11-08",
+      "event": "An identity certificate names Major of the Medical Service Mazo Mikhail Lazarevich.",
+      "people": [
+        "mikhail_mazo"
+      ],
+      "source": "Mazo family album, back of photo 003",
+      "confidence": "confirmed"
+    },
+    {
       "date": "Oct 31, 1959",
       "sort": "1959-10-31",
       "event": "Open List: Leizer Shmuyilovich Mazo rehabilitated by the Presidium of the Minsk oblast court, case KGB RB 14980-s. Rosenbloom says he was rehabilitated after Stalin's death.",
@@ -1283,14 +1566,34 @@
       "confidence": "confirmed"
     },
     {
-      "date": "1988 or earlier",
-      "sort": "1988",
-      "event": "Mikhail Lazarevich Mazo dies in the USSR (year is Alec's recollection)",
+      "date": "Apr 1970",
+      "sort": "1970-04",
+      "event": "Mikhail is a Lieutenant Colonel of the Medical Service by this date.",
       "people": [
         "mikhail_mazo"
       ],
-      "source": "Alec, Dec 23 2026",
-      "confidence": "confirmed (year is Alec's recollection)"
+      "source": "Award notes for Mikhail Lazarevich Mazo, supplied with the Dec 24 2026 album findings",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "Jul 24, 1985",
+      "sort": "1985-07-24",
+      "event": "Mikhail's last award, in Gomel.",
+      "people": [
+        "mikhail_mazo"
+      ],
+      "source": "Award notes for Mikhail Lazarevich Mazo, supplied with the Dec 24 2026 album findings",
+      "confidence": "confirmed"
+    },
+    {
+      "date": "between Jul 24, 1985 and 1988",
+      "sort": "1985-07-25",
+      "event": "Mikhail Lazarevich Mazo dies between his last award in Gomel on Jul 24, 1985 and 1988 or earlier. The window is inferred; the place is unknown.",
+      "people": [
+        "mikhail_mazo"
+      ],
+      "source": "Award notes; Alec, Dec 23 2026",
+      "confidence": "inferred"
     },
     {
       "date": "Mar 1991",
@@ -1383,7 +1686,7 @@
       "id": "gomel",
       "name": "Gomel",
       "also": "Byelorussian SSR; passport place of birth recorded as Belarus",
-      "summary": "Gomel is the city where Alec grew up. The family did not live in Gomel for generations; they moved there. Mikhail's Soviet Army postings took the household between cities; which cities, and when they moved to Gomel, are still open questions.",
+      "summary": "Gomel is the city where Alec grew up. The family did not live in Gomel for generations; they moved there. Mikhail's last award was on 24 Jul 1985 in Gomel, so he was there by that date. Earlier postings named on album backs and award notes include Saratov, Novocherkassk, and the 1945 East Prussian front; when the household moved to Gomel is still open.",
       "people": [
         "alec_mazo",
         "mikhail_mazo",
@@ -1393,8 +1696,8 @@
     {
       "id": "ukraine",
       "name": "Ukraine",
-      "also": "Certificates give the republic, not towns",
-      "summary": "Death certificates name Ukraine as the birthplace of Alexander Golubov, Berta Golubenko, Yefim Povolotsky, Lyusiena Povolotskaya, Valentina Mazo, Inna Povolotskaya, Fekla, and Svetlana Nisenbaum. The shtetl or town is not given.",
+      "also": "Certificates give the republic; album backs name Kherson and Kyiv",
+      "summary": "Death certificates name Ukraine as the birthplace of Alexander Golubov, Berta Golubenko, Yefim Povolotsky, Lyusiena Povolotskaya, Valentina Mazo, Inna Povolotskaya, Fekla, and Svetlana Nisenbaum. The birth town is not given on the certificates. Album backs place Lyusiena, Yefim and toddler Valentina in Kherson in August 1925, and place the family in Kyiv in 1939–1940. A 1940 Kyiv credential of Kh. A. Pavolotsky records a trip to Odesa and Kherson; identifying that credential as Yefim's is likely, not certain.",
       "people": [
         "alexander_golubov",
         "berta_golubenko",
@@ -1450,21 +1753,78 @@
         "jozef_gulik",
         "janina_gulik"
       ]
+    },
+    {
+      "id": "kherson",
+      "name": "Kherson",
+      "also": "Ukraine",
+      "summary": "Album dedications dated 4 and 6 August 1925 place toddler Valentina, and Lyusiena and Yefim, in Kherson. The dedications are addressed to Izya (Iosif) and Sonya Golubov. This does not by itself prove Kherson as a birthplace.",
+      "people": [
+        "lyusiena_povolotskaya",
+        "yefim_povolovsky",
+        "valentina_mazo"
+      ]
+    },
+    {
+      "id": "kyiv",
+      "name": "Kyiv",
+      "also": "Kiev; Ukraine",
+      "summary": "Photo backs record Kyiv in April 1939 and in 1940. A 1940 Kyiv credential was issued to Kh. A. Pavolotsky. Identifying that credential as Yefim Povolotsky is likely, because the album back gives his name as Khaim Abramovich, but the credential is not signed with the full name.",
+      "people": [
+        "yefim_povolovsky",
+        "valentina_mazo",
+        "lyusiena_povolotskaya"
+      ]
+    },
+    {
+      "id": "saratov",
+      "name": "Saratov",
+      "also": "Russia",
+      "summary": "Photo backs place Mikhail Mazo in Saratov on 22 January 1942 and 17 August 1942. Whether the family was evacuated there is a possible reading, not proven.",
+      "people": [
+        "mikhail_mazo"
+      ]
+    },
+    {
+      "id": "moscow",
+      "name": "Moscow",
+      "also": "Russia",
+      "summary": "Photo backs place Lyusiena in Moscow in October 1944, and Lyusiena with Inna in Moscow on 25 June 1945.",
+      "people": [
+        "lyusiena_povolotskaya",
+        "inna_povolotskaya"
+      ]
+    },
+    {
+      "id": "novocherkassk",
+      "name": "Novocherkassk",
+      "also": "Russia",
+      "summary": "A photo back dated August 1951 places Mikhail Mazo in Novocherkassk.",
+      "people": [
+        "mikhail_mazo"
+      ]
     }
   ],
   "open_questions": [
     "Mikhail's mother (Leizer's wife): her name.",
-    "Mikhail's death date and place (Alec thinks 1988 or earlier).",
-    "Which cities did Mikhail's army postings take the family through, and when did they move to Gomel?",
+    "Mikhail's death: the window is between his last award in Gomel on 24 Jul 1985 and Alec's recollection of 1988 or earlier. The exact date and place are still unknown.",
+    "When did the household move to Gomel? Album backs and award notes name Saratov in 1942, Novocherkassk in 1951, and Gomel by the 1985 award.",
     "Leizer: resolve the date conflict (shot Dec 27, 1937 per Rosenbloom, or Feb 3, 1938 per Open List) and birth year (1893 or 1894); case file KGB RB 14980-s.",
     "Leizer's father Shmuil: any dates or records.",
     "Does the family know of Solomon Samoylovich Mazo or other Borisov Mazos?",
-    "Birth towns (shtetls) of the other grandparents and great-grandparents; the certificates give only the republic (Belarus, Ukraine, Russia).",
+    "Birth towns of the Povolotskys, Golubovs, Nisenbaums and Savelevs. Certificates give only the republic. Album backs name Kherson in 1925 and Kyiv in 1939–1940, but those are residences, not proven birthplaces.",
+    "Is the 1940 Kyiv credential of Kh. A. Pavolotsky Yefim's? The album back names him Khaim Abramovich, but the credential is not signed with the full name.",
+    "Was Abram Povolotsky, inferred only from Yefim's patronymic Abramovich, his father?",
+    "Who were Izya (Iosif) and Sonya Golubov to Lyusiena? A brother and his wife is an inference.",
+    "What was Lyusiena's wartime role? Uniform portraits suggest service; the role is unknown.",
+    "Who is the girl in album photo 132, labeled Mama and dated April 1939, Kyiv? A catalog note describes an older woman with glasses and a girl; the web copy shows a girl.",
+    "What does the uncertain surname on the 1925 toddler dedication, possibly Gubovich, mean?",
+    "Who are the two partly legible names on Mikhail's August 1942 Saratov dedication?",
     "When Valentina, Valeriy, Yakov, Svetlana and the Povolotsky family immigrated to the US.",
     "DNA relatives: does Alec know how Dora Gelfand (half 1st cousin once removed), Yevgeniy Slavin (half 2nd cousin) and S Piller (half 2nd cousin) connect, and on which side?",
-    "Old family photos and any Soviet birth, marriage or emigration papers: Alec will share older pictures later and ask his father Anatoly.",
     "Valeriy Nisenbaum: whether any public record is the same person. Relationship is confirmed; identity of a possible business listing is not.",
-    "Edyta's 23andMe kit was not on Alec's account, so her side has no DNA summary yet."
+    "Edyta's 23andMe kit was not on Alec's account, so her side has no DNA summary yet.",
+    "No album photo of Leizer, of Borisov relatives, or of Yakov and Svetlana Nisenbaum was in the shortlist used here."
   ],
   "sources": {
     "alec": "Alec, Dec 23 2026",
@@ -1480,7 +1840,10 @@
     "duma1906": "JewishGen Belarus SIG, 1906 Borisov Uyezd Duma List",
     "rosenbloom_gulag": "Alexander Rosenbloom, 'Мученики ГУЛАГа' and 'Память на крови'",
     "openlist": "Open List (ru.openlist.wiki), 'Мазо Лейзер Шмуйлович (1894)', case KGB RB 14980-s",
-    "naming": "Document spellings are the main form; Alec's oral spellings (which he said were guesses) are alternates. Patronymics Alexandrovna, Efimovna and Borisovich come from Alec and are not on the death certificates, so they are kept as alternates."
+    "naming": "Document spellings are the main form; Alec's oral spellings (which he said were guesses) are alternates. Patronymics Alexandrovna, Efimovna and Borisovich come from Alec and are not on the death certificates, so they are kept as alternates.",
+    "album": "Mazo family album, courtesy of Anatoly Mazo (photo backs transcribed Dec 24 2026)",
+    "awards": "Award notes for Mikhail Lazarevich Mazo, supplied with the Dec 24 2026 album findings",
+    "credential": "1940 Kyiv credential of Kh. A. Pavolotsky for Shlyakh do zdorov'ya"
   },
   "research_findings": [
     {
@@ -1512,6 +1875,26 @@
       "finding": "Edyta's maternal grandparents Józef Gulik and Janina Gulik née Godlewska may be buried in grave D78 at the Zuzela parish cemetery (Józef d. 31 Aug 1999 aged 79; Janina d. 21 Dec 2009 aged 89). Identification is likely but unconfirmed.",
       "source": "Zuzela parish cemetery burial list, 'Baza osób pochowanych na cmentarzu w Zuzeli 3' (PDF, parish site parafiazuzela.pl, dated Jun 2026), grave D78: https://parafiazuzela.pl/images/cmentarz/Baza%20osob%20pochowanych%20na%20cmentarzu%20w%20Zuzeli%203.pdf",
       "confidence": "likely (unconfirmed)"
+    },
+    {
+      "finding": "The back of Yefim's album portrait reads Pavolotsky Khaim Abramovich. Death certificates use Yefim Povolotsky. His father Abram is inferred from the patronymic only.",
+      "source": "Mazo family album, back of photo 017",
+      "confidence": "confirmed (name on the back); father inferred from patronymic"
+    },
+    {
+      "finding": "A 1940 Kyiv credential of Kh. A. Pavolotsky for Shlyakh do zdorov'ya, trip to Odesa and Kherson in Sep–Oct 1940, is likely Yefim's. The credential is not signed with the full name.",
+      "source": "1940 Kyiv credential; album back of photo 017",
+      "confidence": "likely"
+    },
+    {
+      "finding": "Album backs place the family in Kherson in August 1925 and in Kyiv in 1939–1940; Mikhail in Saratov in January and August 1942 and in Novocherkassk in August 1951; Lyusiena in Moscow in October 1944 and June 1945.",
+      "source": "Mazo family album photo backs",
+      "confidence": "confirmed"
+    },
+    {
+      "finding": "Award notes: Mikhail was a captain with Stalin commendation Order No. 317 on 29 Mar 1945, East Prussian group southwest of Königsberg; lieutenant colonel of the medical service by Apr 1970; last award 24 Jul 1985 in Gomel. Death between 1985 and 1988 is inferred.",
+      "source": "Award notes for Mikhail Lazarevich Mazo, supplied with the Dec 24 2026 album findings",
+      "confidence": "confirmed (awards and ranks); death window inferred"
     }
   ],
   "borisov_mazo_cluster": {

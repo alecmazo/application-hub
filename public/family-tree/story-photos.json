@@ -1,1 +1,27 @@
-{}
+{
+  "a-family-group-photo-or-the-oldest-family-photo-available": {
+    "src": "photos/018-lyusiena-and-yefim-pavolotsky-kherson-1925.jpg",
+    "caption": "Lyusiena and Yefim (Fima) Pavolotsky, Kherson, 6 August 1925. The back is addressed to Izya and Sonya Golubov.",
+    "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+  },
+  "mikhail-mazo-in-uniform": {
+    "src": "photos/004-mikhail-mazo-captain-with-order.jpg",
+    "caption": "Mikhail Lazarevich Mazo in uniform, with an order on his tunic. The faded back names Mazo and a captain of the medical service.",
+    "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+  },
+  "mikhail-and-valentina-together-or-with-their-sons": {
+    "src": "photos/014-valentina-and-mikhail-mazo-couple.jpg",
+    "caption": "Valentina and Mikhail Mazo. The album labels the photograph “Mama, papa.” No date is written on the copy used here.",
+    "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+  },
+  "lyusiena-povolotskaya": {
+    "src": "photos/015-lyusiena-pavolotskaya-uniform-medals.jpg",
+    "caption": "Lyusiena Povolotskaya in military uniform, with shoulder boards and medals. The uniform suggests war service; her role is unknown.",
+    "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+  },
+  "valentina-and-inna-or-valentina-with-her-family": {
+    "src": "photos/045-valentina-and-inna-girls.jpg",
+    "caption": "Valentina and Inna as girls. The album labels the photograph “Valya i Inna.” No date is written on the copy used here.",
+    "credit": "Mazo family album (courtesy of Anatoly Mazo)"
+  }
+}
