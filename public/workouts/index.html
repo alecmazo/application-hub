@@ -7,6 +7,13 @@
   <meta name="description" content="Gym companion: search exercises, see muscles worked on a body map, log sets, and check weekly muscle coverage.">
   <title>Muscle Map</title>
   <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js"
+      }
+    }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -33,7 +40,7 @@
         <button type="button" class="seg-btn active" data-body-view="front">Front</button>
         <button type="button" class="seg-btn" data-body-view="back">Back</button>
       </div>
-      <p class="muted">Tap a muscle to list exercises that train it.</p>
+      <p class="muted">Tap a muscle on the figure to list exercises that train it. Drag to rotate.</p>
       <div id="body-map-browse" class="map-wrap"></div>
       <div class="chip-row" id="body-equipment" aria-label="Filter by equipment"></div>
       <h2 id="body-heading">Choose a muscle</h2>
@@ -98,10 +105,10 @@
   </nav>
 
   <footer class="credit">
-    Exercise data from <a href="https://github.com/yuhonas/free-exercise-db">Free Exercise DB</a>, public domain under <a href="DATA-LICENSE.txt">The Unlicense</a>. Images omitted. Muscle maps drawn for this app.
+    Exercise data from <a href="https://github.com/yuhonas/free-exercise-db">Free Exercise DB</a> (Unlicense). Body model: Grab3D Human Muscles, CC0, AI-assisted then cleaned in Blender. Viewer: Three.js, MIT.
   </footer>
 
   <div id="toast" class="toast hidden" role="status"></div>
-  <script src="app.js"></script>
+  <script type="module" src="app.js"></script>
 </body>
 </html>

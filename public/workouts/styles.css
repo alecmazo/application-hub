@@ -36,7 +36,7 @@ a { color: var(--accent); }
 .skip:focus { left: 8px; top: 8px; background: var(--accent); color: var(--accent-ink); padding: 8px; z-index: 20; }
 
 .top, main, .credit {
-  width: min(720px, 100%);
+  width: min(980px, 100%);
   margin: 0 auto;
   padding-left: 16px;
   padding-right: 16px;
@@ -160,7 +160,21 @@ h2 { margin: 18px 0 10px; font-size: 1.15rem; }
   padding: 8px;
   margin: 8px 0 12px;
 }
-.map-wrap svg { width: min(280px, 82vw); height: auto; display: block; margin: 0 auto; }
+.map-wrap { min-height: 340px; position: relative; }
+.body-canvas { width: 100%; height: auto; display: block; touch-action: none; border-radius: 12px; }
+.viewer-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  background: rgba(20, 18, 16, 0.55);
+  border-radius: 18px;
+  z-index: 2;
+}
+.demo-caption { margin: 8px 0 0; color: var(--muted); font-size: 0.92rem; }
+details.notes { margin-top: 12px; color: var(--muted); }
+details.notes summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--text); }
 .muscle { cursor: pointer; }
 .muscle .hit {
   fill: #4a433a;
@@ -296,4 +310,6 @@ ol.steps li { margin: 6px 0; }
 
 @media (min-width: 720px) {
   h1 { font-size: 2.2rem; }
+  .map-wrap { min-height: 480px; }
+  body { padding-bottom: 96px; }
 }
