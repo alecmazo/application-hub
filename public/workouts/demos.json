@@ -1,0 +1,2272 @@
+{
+  "exercises": [
+    {
+      "id": "ex-001",
+      "name": "Barbell Bench Press",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Plant your feet and keep your shoulder blades pulled together.",
+        "Lower the bar to the lower chest with elbows under the wrists.",
+        "Press up without bouncing the bar off the chest."
+      ],
+      "video": {
+        "id": "rT7DgCr-3pg",
+        "title": "How To: Barbell Bench Press",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 253,
+        "url": "https://www.youtube.com/watch?v=rT7DgCr-3pg"
+      }
+    },
+    {
+      "id": "ex-002",
+      "name": "Dumbbell Bench Press",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Lie back with both dumbbells over the chest.",
+        "Lower until the upper arms are about level with the bench.",
+        "Press up and slightly in without clanking the weights."
+      ],
+      "video": {
+        "id": "VmB1G1K7v94",
+        "title": "How To: Dumbbell Chest Press",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 131,
+        "url": "https://www.youtube.com/watch?v=VmB1G1K7v94"
+      }
+    },
+    {
+      "id": "ex-003",
+      "name": "Incline Dumbbell Press",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Set the bench to a low incline and keep your back on the pad.",
+        "Lower the dumbbells to the upper chest.",
+        "Press up without shrugging the shoulders."
+      ],
+      "video": {
+        "id": "8iPEnn-ltC8",
+        "title": "How To: Dumbbell Incline Chest Press",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 163,
+        "url": "https://www.youtube.com/watch?v=8iPEnn-ltC8"
+      }
+    },
+    {
+      "id": "ex-004",
+      "name": "Incline Barbell Press",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Use a moderate incline and a grip a bit wider than the shoulders.",
+        "Lower the bar to the upper chest.",
+        "Press back over the shoulders."
+      ],
+      "video": {
+        "id": "DbFgADa2PL8",
+        "title": "How To: Barbell Incline Chest Press",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 235,
+        "url": "https://www.youtube.com/watch?v=DbFgADa2PL8"
+      }
+    },
+    {
+      "id": "ex-005",
+      "name": "Dumbbell Fly",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Keep a soft bend in the elbows the whole time.",
+        "Open the arms until you feel a chest stretch.",
+        "Bring the dumbbells back together over the chest."
+      ],
+      "video": {
+        "id": "eozdVDA78K0",
+        "title": "How To: Dumbbell Flys On A Flat Bench",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 139,
+        "url": "https://www.youtube.com/watch?v=eozdVDA78K0"
+      }
+    },
+    {
+      "id": "ex-006",
+      "name": "Cable Chest Fly",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Stand in a staggered stance between the high pulleys.",
+        "Sweep the handles down and together in front of the hips.",
+        "Return slowly without letting the shoulders roll forward."
+      ],
+      "video": {
+        "id": "Iwe6AmxVf7o",
+        "title": "How To: High Cable Chest Fly",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 132,
+        "url": "https://www.youtube.com/watch?v=Iwe6AmxVf7o"
+      }
+    },
+    {
+      "id": "ex-007",
+      "name": "Pec Deck",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Set the seat so the handles are at chest height.",
+        "Keep a slight elbow bend and bring the pads together.",
+        "Open slowly until the chest is stretched, not yanked."
+      ],
+      "video": {
+        "id": "H4mVGHaK2f4",
+        "title": "How to PERFECT The Pec Deck | (CHEST FLY MISTAKES & TIPS)",
+        "channel": "Colossus Fitness",
+        "start": 0,
+        "end": 183,
+        "url": "https://www.youtube.com/watch?v=H4mVGHaK2f4"
+      }
+    },
+    {
+      "id": "ex-008",
+      "name": "Push-Up",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Make a straight line from head to heels.",
+        "Lower the chest between the hands.",
+        "Press the floor away and keep the hips from sagging."
+      ],
+      "video": {
+        "id": "wxhNoKZlfY8",
+        "title": "How To: Push-Up",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 103,
+        "url": "https://www.youtube.com/watch?v=wxhNoKZlfY8"
+      }
+    },
+    {
+      "id": "ex-009",
+      "name": "Chest Press Machine",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Set the seat so the handles are at mid-chest.",
+        "Press forward without locking the elbows hard.",
+        "Return until the hands are about at chest level."
+      ],
+      "video": {
+        "id": "xUm0BiZCWlQ",
+        "title": "How To: Chest Press (Cybex)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 158,
+        "url": "https://www.youtube.com/watch?v=xUm0BiZCWlQ"
+      }
+    },
+    {
+      "id": "ex-010",
+      "name": "Decline Barbell Press",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Secure your legs on the decline bench.",
+        "Lower the bar to the lower chest.",
+        "Press up over the shoulders."
+      ],
+      "video": {
+        "id": "LfyQBUKR8SE",
+        "title": "How To: Barbell Decline Bench Press",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 124,
+        "url": "https://www.youtube.com/watch?v=LfyQBUKR8SE"
+      }
+    },
+    {
+      "id": "ex-011",
+      "name": "Pull-Up",
+      "primaryMuscles": [
+        "lats"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Hang with an overhand grip a bit wider than the shoulders.",
+        "Pull the elbows down until the chin clears the bar.",
+        "Lower all the way without swinging."
+      ],
+      "video": {
+        "id": "VHt8ulfWtzY",
+        "title": "How To: Beginner Pull-Up",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 126,
+        "url": "https://www.youtube.com/watch?v=VHt8ulfWtzY"
+      }
+    },
+    {
+      "id": "ex-012",
+      "name": "Chin-Up",
+      "primaryMuscles": [
+        "lats"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Use an underhand grip about shoulder width.",
+        "Pull until the chin is over the bar.",
+        "Lower under control to a full hang."
+      ],
+      "video": {
+        "id": "fNZ8Ty7jSFA",
+        "title": "Chin-Up - Back Exercise - Bodybuilding.com",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=fNZ8Ty7jSFA"
+      }
+    },
+    {
+      "id": "ex-013",
+      "name": "Lat Pulldown",
+      "primaryMuscles": [
+        "lats"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Sit tall and take a wide overhand grip.",
+        "Pull the bar to the upper chest by driving the elbows down.",
+        "Let the bar rise until the arms are long again."
+      ],
+      "video": {
+        "id": "S0no-Q03h74",
+        "title": "Wide Grip Lat Pulldown - Back Exercise - Bodybuilding.com",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=S0no-Q03h74"
+      }
+    },
+    {
+      "id": "ex-014",
+      "name": "Straight-Arm Pulldown",
+      "primaryMuscles": [
+        "lats"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Hold the bar with arms nearly straight.",
+        "Sweep the bar down to the thighs using the lats.",
+        "Return slowly without turning it into a pushdown."
+      ],
+      "video": {
+        "id": "wcVDItawocI",
+        "title": "Straight Arm Pulldown - Back Exercise - Bodybuilding.com",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=wcVDItawocI"
+      }
+    },
+    {
+      "id": "ex-015",
+      "name": "One-Arm Dumbbell Row",
+      "primaryMuscles": [
+        "lats"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Brace one hand and knee on the bench.",
+        "Pull the dumbbell toward the hip, not the shoulder.",
+        "Lower until the arm is long and the lat is stretched."
+      ],
+      "video": {
+        "id": "KRN38chlkds",
+        "title": "How To: Dumbbell Single-Arm Row (On Bench)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 177,
+        "url": "https://www.youtube.com/watch?v=KRN38chlkds"
+      }
+    },
+    {
+      "id": "ex-016",
+      "name": "Barbell Bent-Over Row",
+      "primaryMuscles": [
+        "lats"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Hinge until the torso is near parallel and keep the back flat.",
+        "Pull the bar to the lower ribs.",
+        "Lower without standing up between reps."
+      ],
+      "video": {
+        "id": "9efgcAjQe7E",
+        "title": "How To: Barbell Bent-Over Row",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 185,
+        "url": "https://www.youtube.com/watch?v=9efgcAjQe7E"
+      }
+    },
+    {
+      "id": "ex-017",
+      "name": "Inverted Row",
+      "primaryMuscles": [
+        "lats"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Set the bar at hip height and hang underneath it.",
+        "Keep the body straight and pull the chest to the bar.",
+        "Lower until the arms are straight."
+      ],
+      "video": {
+        "id": "11F_O_sZ1Z4",
+        "title": "How to Perform the Inverted Row | Back | Exercise Tutorial",
+        "channel": "Buff Dudes Workouts",
+        "start": 0,
+        "end": 76,
+        "url": "https://www.youtube.com/watch?v=11F_O_sZ1Z4"
+      }
+    },
+    {
+      "id": "ex-018",
+      "name": "Seated Cable Row",
+      "primaryMuscles": [
+        "mid-back"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Sit tall with a soft bend in the knees.",
+        "Pull the handle to the stomach and squeeze the shoulder blades.",
+        "Reach forward without rounding the lower back."
+      ],
+      "video": {
+        "id": "GZbfZ033f74",
+        "title": "How To: Seated Low Row (LF Cable)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 127,
+        "url": "https://www.youtube.com/watch?v=GZbfZ033f74"
+      }
+    },
+    {
+      "id": "ex-019",
+      "name": "Chest-Supported Row",
+      "primaryMuscles": [
+        "mid-back"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Lie chest-down on an incline bench.",
+        "Row the dumbbells toward the hips.",
+        "Lower until the arms hang straight."
+      ],
+      "video": {
+        "id": "0-DXJiceG-0",
+        "title": "Chest Supported Incline Dumbbell Row - OPEX Exercise Library",
+        "channel": "OPEX Fitness",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=0-DXJiceG-0"
+      }
+    },
+    {
+      "id": "ex-020",
+      "name": "T-Bar Row",
+      "primaryMuscles": [
+        "mid-back"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Hinge over the bar and keep the chest up.",
+        "Pull the handles to the lower chest.",
+        "Lower until the arms are long."
+      ],
+      "video": {
+        "id": "j3Igk5nyZE4",
+        "title": "How To: T-Bar Row",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 146,
+        "url": "https://www.youtube.com/watch?v=j3Igk5nyZE4"
+      }
+    },
+    {
+      "id": "ex-021",
+      "name": "Machine Row",
+      "primaryMuscles": [
+        "mid-back"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Set the chest pad so the handles start at arm's length.",
+        "Pull the handles back and squeeze the mid-back.",
+        "Return slowly without shrugging."
+      ],
+      "video": {
+        "id": "8MKGArS7w7c",
+        "title": "How To: Row/Rear Delt (Cybex) \"Row\"",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 149,
+        "url": "https://www.youtube.com/watch?v=8MKGArS7w7c"
+      }
+    },
+    {
+      "id": "ex-022",
+      "name": "Band Pull-Apart",
+      "primaryMuscles": [
+        "mid-back"
+      ],
+      "equipment": "bands",
+      "cues": [
+        "Hold the band at shoulder height with arms straight.",
+        "Pull the band apart until it touches the chest.",
+        "Return slowly and keep the ribs down."
+      ],
+      "video": {
+        "id": "bYsgk9SrJ48",
+        "title": "How to Do Band Pull Aparts: A Guide from Physical Therapists",
+        "channel": "Hinge Health",
+        "start": 0,
+        "end": 72,
+        "url": "https://www.youtube.com/watch?v=bYsgk9SrJ48"
+      }
+    },
+    {
+      "id": "ex-023",
+      "name": "Barbell Shrug",
+      "primaryMuscles": [
+        "traps"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Stand tall and hold the bar at arm's length.",
+        "Shrug the shoulders straight up toward the ears.",
+        "Lower slowly. Do not roll the shoulders."
+      ],
+      "video": {
+        "id": "pqYr_lb04O4",
+        "title": "How To: Wide-Grip Barbell Shrug",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 87,
+        "url": "https://www.youtube.com/watch?v=pqYr_lb04O4"
+      }
+    },
+    {
+      "id": "ex-024",
+      "name": "Dumbbell Shrug",
+      "primaryMuscles": [
+        "traps"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold a dumbbell in each hand at your sides.",
+        "Lift the shoulders straight up.",
+        "Pause, then lower under control."
+      ],
+      "video": {
+        "id": "cJRVVxmytaM",
+        "title": "How To: Dumbbell Shrugs",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 102,
+        "url": "https://www.youtube.com/watch?v=cJRVVxmytaM"
+      }
+    },
+    {
+      "id": "ex-025",
+      "name": "Farmer Carry",
+      "primaryMuscles": [
+        "traps"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Pick up a heavy dumbbell in each hand.",
+        "Stand tall and walk with short, steady steps.",
+        "Keep the ribs down and the shoulders from rounding."
+      ],
+      "video": {
+        "id": "NH7Xv-7NQNQ",
+        "title": "How To Perform Farmer Walks Exercise Tutorial",
+        "channel": "Buff Dudes Workouts",
+        "start": 0,
+        "end": 90,
+        "url": "https://www.youtube.com/watch?v=NH7Xv-7NQNQ"
+      }
+    },
+    {
+      "id": "ex-026",
+      "name": "Upright Row",
+      "primaryMuscles": [
+        "side-delts"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Hold the bar with hands about shoulder width.",
+        "Pull the bar up the body to about chest height.",
+        "Stop before the shoulders shrug up to the ears."
+      ],
+      "video": {
+        "id": "amCU-ziHITM",
+        "title": "How To: Barbell Upright Row",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 173,
+        "url": "https://www.youtube.com/watch?v=amCU-ziHITM"
+      }
+    },
+    {
+      "id": "ex-027",
+      "name": "Overhead Press",
+      "primaryMuscles": [
+        "front-delts"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Hold the bar at the shoulders with wrists stacked.",
+        "Press overhead until the arms are straight.",
+        "Lower back to the shoulders without leaning way back."
+      ],
+      "video": {
+        "id": "2yjwXTZQDDI",
+        "title": "How To: Standing Straight-Bar Military / Overhead Press",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 168,
+        "url": "https://www.youtube.com/watch?v=2yjwXTZQDDI"
+      }
+    },
+    {
+      "id": "ex-028",
+      "name": "Dumbbell Shoulder Press",
+      "primaryMuscles": [
+        "front-delts"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Start with the dumbbells at shoulder height.",
+        "Press overhead without banging the weights together.",
+        "Lower until the elbows are about level with the shoulders."
+      ],
+      "video": {
+        "id": "qEwKCR5JCog",
+        "title": "How To: Dumbbell Shoulder Press",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 144,
+        "url": "https://www.youtube.com/watch?v=qEwKCR5JCog"
+      }
+    },
+    {
+      "id": "ex-029",
+      "name": "Arnold Press",
+      "primaryMuscles": [
+        "front-delts"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Start with palms facing you at shoulder height.",
+        "Rotate the palms forward as you press overhead.",
+        "Reverse the rotation on the way down."
+      ],
+      "video": {
+        "id": "3ml7BH7mNwQ",
+        "title": "How to do the Arnold Press",
+        "channel": "Men's Health",
+        "start": 0,
+        "end": 155,
+        "url": "https://www.youtube.com/watch?v=3ml7BH7mNwQ"
+      }
+    },
+    {
+      "id": "ex-030",
+      "name": "Front Raise",
+      "primaryMuscles": [
+        "front-delts"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold the dumbbells in front of the thighs.",
+        "Raise them to shoulder height with a soft elbow.",
+        "Lower slowly. Do not swing."
+      ],
+      "video": {
+        "id": "-t7fuZ0KhDA",
+        "title": "How To: Dumbbell Front Raise",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 111,
+        "url": "https://www.youtube.com/watch?v=-t7fuZ0KhDA"
+      }
+    },
+    {
+      "id": "ex-031",
+      "name": "Push Press",
+      "primaryMuscles": [
+        "front-delts"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Dip a few inches by bending the knees.",
+        "Drive up and press the bar overhead.",
+        "Catch the bar with the arms straight and the ribs down."
+      ],
+      "video": {
+        "id": "fFY7CGKjGNM",
+        "title": "How To: Barbell Push-Press (Increase Upper & Lower Body Explosive Strength!)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 296,
+        "url": "https://www.youtube.com/watch?v=fFY7CGKjGNM"
+      }
+    },
+    {
+      "id": "ex-032",
+      "name": "Shoulder Press Machine",
+      "primaryMuscles": [
+        "front-delts"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Set the seat so the handles start at shoulder height.",
+        "Press up without shrugging.",
+        "Lower until the elbows are near shoulder level."
+      ],
+      "video": {
+        "id": "Wqq43dKW1TU",
+        "title": "How To: Overhead Press (Cybex)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 137,
+        "url": "https://www.youtube.com/watch?v=Wqq43dKW1TU"
+      }
+    },
+    {
+      "id": "ex-033",
+      "name": "Lateral Raise",
+      "primaryMuscles": [
+        "side-delts"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold the dumbbells at your sides with a slight elbow bend.",
+        "Raise the arms out to shoulder height.",
+        "Lower slowly and keep the traps quiet."
+      ],
+      "video": {
+        "id": "3VcKaXpzqRo",
+        "title": "How To: Dumbbell Side Lateral Raise",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 115,
+        "url": "https://www.youtube.com/watch?v=3VcKaXpzqRo"
+      }
+    },
+    {
+      "id": "ex-034",
+      "name": "Cable Lateral Raise",
+      "primaryMuscles": [
+        "side-delts"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Stand side-on to the low pulley.",
+        "Raise the handle out to shoulder height.",
+        "Lower slowly across the body."
+      ],
+      "video": {
+        "id": "PPrzBWZDOhA",
+        "title": "Two Ways to Do Cable Lateral Raises",
+        "channel": "Testosterone Nation",
+        "start": 0,
+        "end": 62,
+        "url": "https://www.youtube.com/watch?v=PPrzBWZDOhA"
+      }
+    },
+    {
+      "id": "ex-035",
+      "name": "Machine Lateral Raise",
+      "primaryMuscles": [
+        "side-delts"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Sit with the pads against the outer arms.",
+        "Raise the arms out to shoulder height.",
+        "Lower without letting the stack slam."
+      ],
+      "video": {
+        "id": "dTwa2piwU-A",
+        "title": "How To Do A SEATED MACHINE LATERAL RAISE | Exercise Demonstration Video and Guide",
+        "channel": "Live Lean TV Daily Exercises",
+        "start": 0,
+        "end": 51,
+        "url": "https://www.youtube.com/watch?v=dTwa2piwU-A"
+      }
+    },
+    {
+      "id": "ex-036",
+      "name": "Band Lateral Raise",
+      "primaryMuscles": [
+        "side-delts"
+      ],
+      "equipment": "bands",
+      "cues": [
+        "Stand on the band and hold the ends at your sides.",
+        "Raise the arms out to shoulder height.",
+        "Lower with control."
+      ],
+      "video": {
+        "id": "yfNg5sFndbw",
+        "title": "Band Lateral Raise",
+        "channel": "Men's Health",
+        "start": 0,
+        "end": 47,
+        "url": "https://www.youtube.com/watch?v=yfNg5sFndbw"
+      }
+    },
+    {
+      "id": "ex-037",
+      "name": "Reverse Pec Deck",
+      "primaryMuscles": [
+        "rear-delts"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Face the pad and set the handles in front of you.",
+        "Sweep the arms out and back.",
+        "Stop when the hands are in line with the shoulders."
+      ],
+      "video": {
+        "id": "JQsEq37gJbY",
+        "title": "How To: Row/Rear Delt (Cybex) \"Rear Delt\"",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 107,
+        "url": "https://www.youtube.com/watch?v=JQsEq37gJbY"
+      }
+    },
+    {
+      "id": "ex-038",
+      "name": "Rear Delt Fly",
+      "primaryMuscles": [
+        "rear-delts"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hinge forward with a flat back.",
+        "Raise the dumbbells out to the sides.",
+        "Keep the elbows soft and the neck relaxed."
+      ],
+      "video": {
+        "id": "ttvfGg9d76c",
+        "title": "How To: Dumbbell Bent-Over Raise",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 102,
+        "url": "https://www.youtube.com/watch?v=ttvfGg9d76c"
+      }
+    },
+    {
+      "id": "ex-039",
+      "name": "Face Pull",
+      "primaryMuscles": [
+        "rear-delts"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Set the rope at about face height.",
+        "Pull the rope toward the face and separate the hands.",
+        "Finish with the hands beside the ears."
+      ],
+      "video": {
+        "id": "rep-qVOkqgk",
+        "title": "How To: Face Pull",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 163,
+        "url": "https://www.youtube.com/watch?v=rep-qVOkqgk"
+      }
+    },
+    {
+      "id": "ex-040",
+      "name": "Barbell Curl",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Stand tall with the bar at arm's length.",
+        "Curl without swinging the torso.",
+        "Lower until the arms are straight."
+      ],
+      "video": {
+        "id": "LY1V6UbRHFM",
+        "title": "How To: Straight-Bar Bicep Curl",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 113,
+        "url": "https://www.youtube.com/watch?v=LY1V6UbRHFM"
+      }
+    },
+    {
+      "id": "ex-041",
+      "name": "Dumbbell Curl",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Keep the elbows close to the sides.",
+        "Curl one dumbbell at a time and turn the palm up.",
+        "Lower fully before the next rep."
+      ],
+      "video": {
+        "id": "sAq_ocpRh_I",
+        "title": "How To: Alternating Dumbbell Curl",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 80,
+        "url": "https://www.youtube.com/watch?v=sAq_ocpRh_I"
+      }
+    },
+    {
+      "id": "ex-042",
+      "name": "Hammer Curl",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold the dumbbells with palms facing each other.",
+        "Curl without rotating the wrists.",
+        "Lower under control."
+      ],
+      "video": {
+        "id": "zC3nLlEvin4",
+        "title": "How To: Dumbbell Hammer Curl",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 123,
+        "url": "https://www.youtube.com/watch?v=zC3nLlEvin4"
+      }
+    },
+    {
+      "id": "ex-043",
+      "name": "Incline Dumbbell Curl",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Sit back on an incline bench with arms hanging.",
+        "Curl without letting the elbows drift forward.",
+        "Lower to a full stretch."
+      ],
+      "video": {
+        "id": "soxrZlIl35U",
+        "title": "How To: Seated Incline Dumbbell Bicep Curl",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 105,
+        "url": "https://www.youtube.com/watch?v=soxrZlIl35U"
+      }
+    },
+    {
+      "id": "ex-044",
+      "name": "Cable Curl",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Face the low pulley and hold the bar underhand.",
+        "Curl while keeping the elbows still.",
+        "Lower until the arms are straight."
+      ],
+      "video": {
+        "id": "AsAVbj7puKo",
+        "title": "How To: Outside Grip Cable EZ-Curls (LF Cable)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 111,
+        "url": "https://www.youtube.com/watch?v=AsAVbj7puKo"
+      }
+    },
+    {
+      "id": "ex-045",
+      "name": "Preacher Curl",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Set the upper arms on the preacher pad.",
+        "Curl the bar up without lifting the elbows.",
+        "Lower until the arms are nearly straight."
+      ],
+      "video": {
+        "id": "sxA__DoLsgo",
+        "title": "EZ Bar Preacher Curl",
+        "channel": "Renaissance Periodization",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=sxA__DoLsgo"
+      }
+    },
+    {
+      "id": "ex-046",
+      "name": "Concentration Curl",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Sit and brace the elbow against the inner thigh.",
+        "Curl the dumbbell toward the shoulder.",
+        "Lower slowly to a full stretch."
+      ],
+      "video": {
+        "id": "Jvj2wV0vOYU",
+        "title": "How To: Dumbbell Concentration Curl",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 101,
+        "url": "https://www.youtube.com/watch?v=Jvj2wV0vOYU"
+      }
+    },
+    {
+      "id": "ex-047",
+      "name": "Band Curl",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "equipment": "bands",
+      "cues": [
+        "Stand on the band and hold the handles at your sides.",
+        "Curl up without leaning back.",
+        "Lower slowly against the band."
+      ],
+      "video": {
+        "id": "FVCmVLwRNe0",
+        "title": "Resistance Band Bicep Curls",
+        "channel": "MGHOrthopaedics",
+        "start": 0,
+        "end": 32,
+        "url": "https://www.youtube.com/watch?v=FVCmVLwRNe0"
+      }
+    },
+    {
+      "id": "ex-048",
+      "name": "Triceps Pushdown",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Pin the elbows at your sides.",
+        "Push the bar down until the arms are straight.",
+        "Let the bar rise only to about chest height."
+      ],
+      "video": {
+        "id": "2-LAMcpzODU",
+        "title": "How To: Tricep Pushdown (Life Fitness Cable)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 112,
+        "url": "https://www.youtube.com/watch?v=2-LAMcpzODU"
+      }
+    },
+    {
+      "id": "ex-049",
+      "name": "Rope Pushdown",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Hold the rope with elbows tucked.",
+        "Push down and spread the rope at the bottom.",
+        "Return without letting the elbows drift forward."
+      ],
+      "video": {
+        "id": "vB5OHsJ3EME",
+        "title": "How To: Rope Push-Down",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 93,
+        "url": "https://www.youtube.com/watch?v=vB5OHsJ3EME"
+      }
+    },
+    {
+      "id": "ex-050",
+      "name": "Overhead Dumbbell Extension",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold one dumbbell overhead with both hands.",
+        "Lower it behind the head by bending the elbows.",
+        "Extend the arms without flaring the elbows wide."
+      ],
+      "video": {
+        "id": "-Vyt2QdsR7E",
+        "title": "How To: Standing Overhead Dumbbell Tricep Extension",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 103,
+        "url": "https://www.youtube.com/watch?v=-Vyt2QdsR7E"
+      }
+    },
+    {
+      "id": "ex-051",
+      "name": "Skull Crusher",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Lie down and hold the bar over the chest.",
+        "Bend the elbows to lower the bar toward the forehead.",
+        "Extend the arms without moving the upper arms."
+      ],
+      "video": {
+        "id": "d_KZxkY_0cM",
+        "title": "How To: Skull Crushers",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 154,
+        "url": "https://www.youtube.com/watch?v=d_KZxkY_0cM"
+      }
+    },
+    {
+      "id": "ex-052",
+      "name": "Close-Grip Bench Press",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Use a grip about shoulder width.",
+        "Lower the bar to the lower chest with elbows tucked.",
+        "Press up and keep the wrists straight."
+      ],
+      "video": {
+        "id": "nEF0bv2FW94",
+        "title": "How To: Close-Grip Barbell Bench Press",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 96,
+        "url": "https://www.youtube.com/watch?v=nEF0bv2FW94"
+      }
+    },
+    {
+      "id": "ex-053",
+      "name": "Bench Dip",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Put your hands on the bench behind you.",
+        "Lower until the elbows are about 90 degrees.",
+        "Press back up without shrugging."
+      ],
+      "video": {
+        "id": "c3ZGl4pAwZ4",
+        "title": "How To: Bench Dip",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 98,
+        "url": "https://www.youtube.com/watch?v=c3ZGl4pAwZ4"
+      }
+    },
+    {
+      "id": "ex-054",
+      "name": "Parallel Bar Dip",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Support yourself on the parallel bars.",
+        "Stay more upright to emphasize the triceps.",
+        "Lower until the upper arms are about parallel, then press up."
+      ],
+      "video": {
+        "id": "8UugSoVJLag",
+        "title": "How To: Chest OR Triceps Dip! 3 GOLDEN RULES! (MADE BETTER!)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 203,
+        "url": "https://www.youtube.com/watch?v=8UugSoVJLag"
+      }
+    },
+    {
+      "id": "ex-055",
+      "name": "Cable Overhead Extension",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Face away from the pulley and hold the rope overhead.",
+        "Bend the elbows to lower the rope behind the head.",
+        "Extend the arms without arching the lower back."
+      ],
+      "video": {
+        "id": "GzmlxvSFE7A",
+        "title": "How to PROPERLY Overhead Cable Tricep Extension | Fix Your Tricep Extension Form NOW!",
+        "channel": "Colossus Fitness",
+        "start": 0,
+        "end": 223,
+        "url": "https://www.youtube.com/watch?v=GzmlxvSFE7A"
+      }
+    },
+    {
+      "id": "ex-056",
+      "name": "Wrist Curl",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold the dumbbells with palms up.",
+        "Let the wrists extend, then curl them up.",
+        "Keep the forearms still."
+      ],
+      "video": {
+        "id": "iQ4JjOK73PE",
+        "title": "Dumbbell Standing Wrist Curl",
+        "channel": "Renaissance Periodization",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=iQ4JjOK73PE"
+      }
+    },
+    {
+      "id": "ex-057",
+      "name": "Reverse Wrist Curl",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Rest the forearms on the thighs with palms down.",
+        "Raise the backs of the hands.",
+        "Lower slowly."
+      ],
+      "video": {
+        "id": "FW7URAaC-vE",
+        "title": "How To: Reverse Seated Wrist Curl",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 74,
+        "url": "https://www.youtube.com/watch?v=FW7URAaC-vE"
+      }
+    },
+    {
+      "id": "ex-058",
+      "name": "Reverse Curl",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Hold the bar with an overhand grip.",
+        "Curl up while keeping the wrists straight.",
+        "Lower until the arms are straight."
+      ],
+      "video": {
+        "id": "didEQUuieRQ",
+        "title": "How To: Reverse Barbell Curl | BICEPS BUILDER",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 160,
+        "url": "https://www.youtube.com/watch?v=didEQUuieRQ"
+      }
+    },
+    {
+      "id": "ex-059",
+      "name": "Back Squat",
+      "primaryMuscles": [
+        "quads"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Set the bar on the upper back and brace.",
+        "Sit down between the hips with knees tracking over the toes.",
+        "Drive up through the whole foot."
+      ],
+      "video": {
+        "id": "rrJIyZGlK8c",
+        "title": "How To Do A Barbell Back Squat",
+        "channel": "PureGym",
+        "start": 0,
+        "end": 24,
+        "url": "https://www.youtube.com/watch?v=rrJIyZGlK8c"
+      }
+    },
+    {
+      "id": "ex-060",
+      "name": "Goblet Squat",
+      "primaryMuscles": [
+        "quads"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold one dumbbell at the chest.",
+        "Squat down between the knees.",
+        "Stand up without letting the chest collapse."
+      ],
+      "video": {
+        "id": "MeIiIdhvXT4",
+        "title": "How To: Goblet Squat",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 192,
+        "url": "https://www.youtube.com/watch?v=MeIiIdhvXT4"
+      }
+    },
+    {
+      "id": "ex-061",
+      "name": "Leg Press",
+      "primaryMuscles": [
+        "quads"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Place the feet about shoulder width on the platform.",
+        "Lower until the knees are deeply bent without the hips rolling up.",
+        "Press through the whole foot and do not lock out hard."
+      ],
+      "video": {
+        "id": "oujca3_Shgw",
+        "title": "How To: Leg Press (Cybex)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 113,
+        "url": "https://www.youtube.com/watch?v=oujca3_Shgw"
+      }
+    },
+    {
+      "id": "ex-062",
+      "name": "Leg Extension",
+      "primaryMuscles": [
+        "quads"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Set the pad on the lower shin.",
+        "Extend the knees until the legs are straight.",
+        "Lower slowly. Do not swing the weight up."
+      ],
+      "video": {
+        "id": "YyvSfVjQeL0",
+        "title": "How To: Leg Extension (Cybex)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 161,
+        "url": "https://www.youtube.com/watch?v=YyvSfVjQeL0"
+      }
+    },
+    {
+      "id": "ex-063",
+      "name": "Walking Lunge",
+      "primaryMuscles": [
+        "quads"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold a dumbbell in each hand.",
+        "Step forward and lower until both knees are bent.",
+        "Drive through the front foot into the next step."
+      ],
+      "video": {
+        "id": "eFWCn5iEbTU",
+        "title": "Dumbbell Walking Lunge",
+        "channel": "Renaissance Periodization",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=eFWCn5iEbTU"
+      }
+    },
+    {
+      "id": "ex-064",
+      "name": "Bulgarian Split Squat",
+      "primaryMuscles": [
+        "quads"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Rest the rear foot on a bench.",
+        "Lower straight down until the front thigh is about parallel.",
+        "Drive up through the front heel."
+      ],
+      "video": {
+        "id": "hPlKPjohFS0",
+        "title": "The PERFECT Bulgarian Split Squat (Avoid These Errors!)",
+        "channel": "Squat University",
+        "start": 0,
+        "end": 320,
+        "url": "https://www.youtube.com/watch?v=hPlKPjohFS0"
+      }
+    },
+    {
+      "id": "ex-065",
+      "name": "Front Squat",
+      "primaryMuscles": [
+        "quads"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Rack the bar on the front of the shoulders.",
+        "Keep the elbows up and the torso tall.",
+        "Squat down and stand back up."
+      ],
+      "video": {
+        "id": "9Hi_sgKPNEo",
+        "title": "Front Barbell Squat - Leg Exercise - Bodybuilding.com",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=9Hi_sgKPNEo"
+      }
+    },
+    {
+      "id": "ex-066",
+      "name": "Bodyweight Squat",
+      "primaryMuscles": [
+        "quads"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Stand with feet about shoulder width.",
+        "Sit the hips down and back.",
+        "Stand up by pushing the floor away."
+      ],
+      "video": {
+        "id": "l83R5PblSMA",
+        "title": "Leg exercise - How to bodyweight squat",
+        "channel": "PureGym",
+        "start": 0,
+        "end": 17,
+        "url": "https://www.youtube.com/watch?v=l83R5PblSMA"
+      }
+    },
+    {
+      "id": "ex-067",
+      "name": "Hack Squat",
+      "primaryMuscles": [
+        "quads"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Set the shoulders under the pads.",
+        "Lower until the thighs are about parallel.",
+        "Press up without locking the knees hard."
+      ],
+      "video": {
+        "id": "0tn5K9NlCfo",
+        "title": "Hack Squat | Exercise Guide",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=0tn5K9NlCfo"
+      }
+    },
+    {
+      "id": "ex-068",
+      "name": "Romanian Deadlift",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Hold the bar at the hips with a soft knee bend.",
+        "Push the hips back and slide the bar down the thighs.",
+        "Stand up by driving the hips forward."
+      ],
+      "video": {
+        "id": "e1pFg9Rz55k",
+        "title": "Romanian Deadlift - Leg Exercise - Bodybuilding.com",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=e1pFg9Rz55k"
+      }
+    },
+    {
+      "id": "ex-069",
+      "name": "Dumbbell Romanian Deadlift",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold the dumbbells in front of the thighs.",
+        "Hinge at the hips with a flat back.",
+        "Return to standing by squeezing the glutes."
+      ],
+      "video": {
+        "id": "xAL7lHwj30E",
+        "title": "Dumbbell Romanian Deadlift",
+        "channel": "Onnit Academy",
+        "start": 0,
+        "end": 16,
+        "url": "https://www.youtube.com/watch?v=xAL7lHwj30E"
+      }
+    },
+    {
+      "id": "ex-070",
+      "name": "Lying Leg Curl",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Lie face down with the pad on the lower calves.",
+        "Curl the heels toward the glutes.",
+        "Lower slowly without lifting the hips."
+      ],
+      "video": {
+        "id": "1Tq3QdYUuHs",
+        "title": "How To: Prone Leg Curl (Cybex)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 98,
+        "url": "https://www.youtube.com/watch?v=1Tq3QdYUuHs"
+      }
+    },
+    {
+      "id": "ex-071",
+      "name": "Seated Leg Curl",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Sit with the pad on the lower calves.",
+        "Curl the heels down and under the seat.",
+        "Return slowly to the start."
+      ],
+      "video": {
+        "id": "ELOCsoDSmrg",
+        "title": "How To: Seated Leg Curl (Cybex)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 190,
+        "url": "https://www.youtube.com/watch?v=ELOCsoDSmrg"
+      }
+    },
+    {
+      "id": "ex-072",
+      "name": "Good Morning",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Hold the bar on the upper back.",
+        "Hinge forward with a soft knee bend and a flat back.",
+        "Stand up by driving the hips forward."
+      ],
+      "video": {
+        "id": "dEJ0FTm-CEk",
+        "title": "High Bar Good Morning",
+        "channel": "Renaissance Periodization",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=dEJ0FTm-CEk"
+      }
+    },
+    {
+      "id": "ex-073",
+      "name": "Nordic Curl",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Kneel with the ankles held down.",
+        "Lower the torso forward as slowly as you can.",
+        "Catch yourself with the hands if needed, then return."
+      ],
+      "video": {
+        "id": "kjv4WQXWl_A",
+        "title": "Nordic Hamstring Curl",
+        "channel": "Onnit Academy",
+        "start": 0,
+        "end": 15,
+        "url": "https://www.youtube.com/watch?v=kjv4WQXWl_A"
+      }
+    },
+    {
+      "id": "ex-074",
+      "name": "Kettlebell Swing",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "equipment": "kettlebells",
+      "cues": [
+        "Hinge and hike the bell back between the legs.",
+        "Snap the hips forward to swing the bell to chest height.",
+        "Let the bell fall and hinge again. Do not squat the swing."
+      ],
+      "video": {
+        "id": "YSxHifyI6s8",
+        "title": "Kettlebell Swing",
+        "channel": "Men's Health",
+        "start": 0,
+        "end": 118,
+        "url": "https://www.youtube.com/watch?v=YSxHifyI6s8"
+      }
+    },
+    {
+      "id": "ex-075",
+      "name": "Barbell Hip Thrust",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Rest the upper back on a bench and the bar on the hips.",
+        "Drive the hips up until the torso is level.",
+        "Lower under control without over-arching."
+      ],
+      "video": {
+        "id": "Fk1OfkMmVt4",
+        "title": "Barbell Hip Thrust - Legs / Glutes Exercise - Bodybuilding.com",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=Fk1OfkMmVt4"
+      }
+    },
+    {
+      "id": "ex-076",
+      "name": "Glute Bridge",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Lie on your back with knees bent.",
+        "Drive through the heels and lift the hips.",
+        "Squeeze the glutes at the top, then lower."
+      ],
+      "video": {
+        "id": "tqp5XQPpTxY",
+        "title": "How To Do A Glute Bridge",
+        "channel": "PureGym",
+        "start": 0,
+        "end": 21,
+        "url": "https://www.youtube.com/watch?v=tqp5XQPpTxY"
+      }
+    },
+    {
+      "id": "ex-077",
+      "name": "Cable Kickback",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Attach the cuff to the ankle and face the machine.",
+        "Kick the leg back without arching the lower back.",
+        "Return slowly."
+      ],
+      "video": {
+        "id": "SqO-VUEak2M",
+        "title": "How To Do Cable Kickbacks",
+        "channel": "PureGym",
+        "start": 0,
+        "end": 5,
+        "url": "https://www.youtube.com/watch?v=SqO-VUEak2M"
+      }
+    },
+    {
+      "id": "ex-078",
+      "name": "Hip Abduction Machine",
+      "primaryMuscles": [
+        "abductors"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Sit tall with the pads outside the knees.",
+        "Press the knees apart.",
+        "Return slowly without letting the stack slam."
+      ],
+      "video": {
+        "id": "H98IP8rARy4",
+        "title": "Hammer Strength Select Hip Abduction",
+        "channel": "Hammer Strength",
+        "start": 0,
+        "end": 26,
+        "url": "https://www.youtube.com/watch?v=H98IP8rARy4"
+      }
+    },
+    {
+      "id": "ex-079",
+      "name": "Dumbbell Step-Up",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold a dumbbell in each hand.",
+        "Step onto the bench with the whole foot.",
+        "Stand tall, then step down under control."
+      ],
+      "video": {
+        "id": "7AtIjR-QqVA",
+        "title": "Dumbbell Step Ups - Leg Exercise - Bodybuilding.com",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=7AtIjR-QqVA"
+      }
+    },
+    {
+      "id": "ex-080",
+      "name": "Band Lateral Walk",
+      "primaryMuscles": [
+        "abductors"
+      ],
+      "equipment": "bands",
+      "cues": [
+        "Place the band above the knees or around the ankles.",
+        "Sit into a quarter squat.",
+        "Step sideways without letting the knees cave in."
+      ],
+      "video": {
+        "id": "6eoK_yxY8Ak",
+        "title": "Lateral band walks | Ohio State Sports Medicine",
+        "channel": "Ohio State Wexner Medical Center",
+        "start": 0,
+        "end": 42,
+        "url": "https://www.youtube.com/watch?v=6eoK_yxY8Ak"
+      }
+    },
+    {
+      "id": "ex-081",
+      "name": "Sumo Deadlift",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Take a wide stance and grip the bar inside the knees.",
+        "Push the floor away and keep the chest up.",
+        "Lock out by driving the hips forward."
+      ],
+      "video": {
+        "id": "JbY72Him34Q",
+        "title": "How To Correctly Perform A Sumo Deadlift",
+        "channel": "PureGym",
+        "start": 0,
+        "end": 60,
+        "url": "https://www.youtube.com/watch?v=JbY72Him34Q"
+      }
+    },
+    {
+      "id": "ex-082",
+      "name": "Standing Calf Raise",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Stand with the balls of the feet on the platform.",
+        "Rise as high as you can onto the toes.",
+        "Lower the heels until the calves stretch."
+      ],
+      "video": {
+        "id": "YMmgqO8Jo-k",
+        "title": "How To: Standing Calf (BM)",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 143,
+        "url": "https://www.youtube.com/watch?v=YMmgqO8Jo-k"
+      }
+    },
+    {
+      "id": "ex-083",
+      "name": "Seated Calf Raise",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Sit tall with the feet flat.",
+        "Raise the heels as high as you can.",
+        "Lower slowly."
+      ],
+      "video": {
+        "id": "BxfKOyI8sUg",
+        "title": "How to Do a Seated Calf Raise: A Guide from Physical Therapists",
+        "channel": "Hinge Health",
+        "start": 0,
+        "end": 62,
+        "url": "https://www.youtube.com/watch?v=BxfKOyI8sUg"
+      }
+    },
+    {
+      "id": "ex-084",
+      "name": "Dumbbell Calf Raise",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Hold a dumbbell in each hand.",
+        "Rise onto the toes.",
+        "Lower the heels under control."
+      ],
+      "video": {
+        "id": "wxwY7GXxL4k",
+        "title": "Standing Dumbbell Calf Raises - Calf Exercise - Bodybuilding.com",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=wxwY7GXxL4k"
+      }
+    },
+    {
+      "id": "ex-085",
+      "name": "Single-Leg Calf Raise",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Stand on one foot and hold a wall for balance.",
+        "Rise onto the toes.",
+        "Lower the heel slowly."
+      ],
+      "video": {
+        "id": "qPd73snQfUs",
+        "title": "Single-Leg Calf Raise (HSS)",
+        "channel": "Hospital for Special Surgery",
+        "start": 0,
+        "end": 31,
+        "url": "https://www.youtube.com/watch?v=qPd73snQfUs"
+      }
+    },
+    {
+      "id": "ex-086",
+      "name": "Leg Press Calf Raise",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Place the balls of the feet on the bottom of the platform.",
+        "Press through the toes to straighten the ankles.",
+        "Let the heels drop for a stretch."
+      ],
+      "video": {
+        "id": "dhRz1Ns60Zg",
+        "title": "How To Do Calf Raises On The Leg Press",
+        "channel": "PureGym",
+        "start": 0,
+        "end": 14,
+        "url": "https://www.youtube.com/watch?v=dhRz1Ns60Zg"
+      }
+    },
+    {
+      "id": "ex-087",
+      "name": "Plank",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Set the elbows under the shoulders.",
+        "Make a straight line from head to heels.",
+        "Brace the abs and do not let the hips sag."
+      ],
+      "video": {
+        "id": "pvIjsG5Svck",
+        "title": "Core Exercise: Plank",
+        "channel": "Children's Hospital Colorado",
+        "start": 0,
+        "end": 66,
+        "url": "https://www.youtube.com/watch?v=pvIjsG5Svck"
+      }
+    },
+    {
+      "id": "ex-088",
+      "name": "Dead Bug",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Lie on your back with arms and knees up.",
+        "Lower the opposite arm and leg without arching.",
+        "Return and switch sides."
+      ],
+      "video": {
+        "id": "GbSC02oU3To",
+        "title": "How to Do a Dead Bug: A Guide from Physical Therapists",
+        "channel": "Hinge Health",
+        "start": 0,
+        "end": 73,
+        "url": "https://www.youtube.com/watch?v=GbSC02oU3To"
+      }
+    },
+    {
+      "id": "ex-089",
+      "name": "Cable Crunch",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Kneel facing the high pulley and hold the rope by the head.",
+        "Crunch the ribs toward the hips.",
+        "Return without pulling with the arms."
+      ],
+      "video": {
+        "id": "3qjoXDTuyOE",
+        "title": "Cable Crunch - Abs / Core Exercise - Bodybuilding.com",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=3qjoXDTuyOE"
+      }
+    },
+    {
+      "id": "ex-090",
+      "name": "Hanging Leg Raise",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Hang from the bar with the shoulders active.",
+        "Raise the legs by curling the pelvis up.",
+        "Lower slowly without swinging."
+      ],
+      "video": {
+        "id": "hdng3Nm1x_E",
+        "title": "How To: Hanging Leg-Lift",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": 139,
+        "url": "https://www.youtube.com/watch?v=hdng3Nm1x_E"
+      }
+    },
+    {
+      "id": "ex-091",
+      "name": "Ab Wheel Rollout",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Kneel and hold the wheel under the shoulders.",
+        "Roll forward only as far as you can keep the back flat.",
+        "Pull back with the abs."
+      ],
+      "video": {
+        "id": "_BHKT60P6bc",
+        "title": "Strengthening the core: Ab Wheel",
+        "channel": "UCLA Health",
+        "start": 0,
+        "end": 55,
+        "url": "https://www.youtube.com/watch?v=_BHKT60P6bc"
+      }
+    },
+    {
+      "id": "ex-092",
+      "name": "Pallof Press",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "equipment": "cable",
+      "cues": [
+        "Stand side-on to the cable and hold the handle at the chest.",
+        "Press the handle straight out and resist rotation.",
+        "Bring it back to the chest."
+      ],
+      "video": {
+        "id": "nFspBRHke4w",
+        "title": "Pallof Press",
+        "channel": "StKatesAthletics",
+        "start": 0,
+        "end": 28,
+        "url": "https://www.youtube.com/watch?v=nFspBRHke4w"
+      }
+    },
+    {
+      "id": "ex-093",
+      "name": "Reverse Crunch",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Lie on your back with knees bent.",
+        "Curl the hips off the floor toward the ribs.",
+        "Lower slowly without swinging the legs."
+      ],
+      "video": {
+        "id": "XY8KzdDcMFg",
+        "title": "How To Do A Reverse Crunch",
+        "channel": "PureGym",
+        "start": 0,
+        "end": 21,
+        "url": "https://www.youtube.com/watch?v=XY8KzdDcMFg"
+      }
+    },
+    {
+      "id": "ex-094",
+      "name": "Bicycle Crunch",
+      "primaryMuscles": [
+        "abs"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Lie back with hands lightly by the head.",
+        "Bring the opposite elbow toward the opposite knee.",
+        "Keep the lower back down as you switch sides."
+      ],
+      "video": {
+        "id": "eqg47ZuGZXQ",
+        "title": "Strengthening the core: Bicycle Crunch",
+        "channel": "UCLA Health",
+        "start": 0,
+        "end": 59,
+        "url": "https://www.youtube.com/watch?v=eqg47ZuGZXQ"
+      }
+    },
+    {
+      "id": "ex-095",
+      "name": "Back Extension",
+      "primaryMuscles": [
+        "lower-back"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Set the pad at the hips.",
+        "Lower the torso under control.",
+        "Raise back up until the body is straight, not hyperextended."
+      ],
+      "video": {
+        "id": "ph3pddpKzzw",
+        "title": "How to Do Back Extensions",
+        "channel": "LIVESTRONG",
+        "start": 0,
+        "end": 84,
+        "url": "https://www.youtube.com/watch?v=ph3pddpKzzw"
+      }
+    },
+    {
+      "id": "ex-096",
+      "name": "Bird Dog",
+      "primaryMuscles": [
+        "lower-back"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Start on hands and knees.",
+        "Reach the opposite arm and leg long.",
+        "Return without letting the hips twist."
+      ],
+      "video": {
+        "id": "xEDnlOxeJH4",
+        "title": "How to Do the Bird Dog Exercise: A Guide from Physical Therapists",
+        "channel": "Hinge Health",
+        "start": 0,
+        "end": 84,
+        "url": "https://www.youtube.com/watch?v=xEDnlOxeJH4"
+      }
+    },
+    {
+      "id": "ex-097",
+      "name": "Deadlift",
+      "primaryMuscles": [
+        "lower-back"
+      ],
+      "equipment": "barbell",
+      "cues": [
+        "Stand with the bar over mid-foot.",
+        "Brace, then push the floor away and keep the bar close.",
+        "Stand tall, then lower the bar along the legs."
+      ],
+      "video": {
+        "id": "a5zhnubunoE",
+        "title": "Barbell Deadlift - Leg & Back Exercise - Bodybuilding.com",
+        "channel": "Bodybuilding.com",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=a5zhnubunoE"
+      }
+    },
+    {
+      "id": "ex-098",
+      "name": "Superman",
+      "primaryMuscles": [
+        "lower-back"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Lie face down with arms reaching forward.",
+        "Lift the chest, arms, and legs a few inches.",
+        "Lower slowly."
+      ],
+      "video": {
+        "id": "J9zXkxUAfUA",
+        "title": "Core Exercise: Superman",
+        "channel": "Children's Hospital Colorado",
+        "start": 0,
+        "end": 63,
+        "url": "https://www.youtube.com/watch?v=J9zXkxUAfUA"
+      }
+    },
+    {
+      "id": "ex-099",
+      "name": "Kettlebell Deadlift",
+      "primaryMuscles": [
+        "lower-back"
+      ],
+      "equipment": "kettlebells",
+      "cues": [
+        "Stand over the kettlebell with feet about hip width.",
+        "Hinge, grip the handle, and stand up tall.",
+        "Lower it back down with a flat back."
+      ],
+      "video": {
+        "id": "l6gDwf3xC6s",
+        "title": "Kettlebell Deadlift | Exercise Tutorial",
+        "channel": "Onnit",
+        "start": 0,
+        "end": 15,
+        "url": "https://www.youtube.com/watch?v=l6gDwf3xC6s"
+      }
+    },
+    {
+      "id": "ex-100",
+      "name": "Hip Adduction Machine",
+      "primaryMuscles": [
+        "adductors"
+      ],
+      "equipment": "machine",
+      "cues": [
+        "Sit with the pads inside the knees.",
+        "Squeeze the knees together.",
+        "Return slowly to the stretch."
+      ],
+      "video": {
+        "id": "MLBm7i341Rw",
+        "title": "How to PROPERLY Use The Adductor Machine (STOP THIS NOW)",
+        "channel": "Colossus Fitness",
+        "start": 0,
+        "end": 164,
+        "url": "https://www.youtube.com/watch?v=MLBm7i341Rw"
+      }
+    },
+    {
+      "id": "ex-101",
+      "name": "Side-Lying Hip Adduction",
+      "primaryMuscles": [
+        "adductors"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Lie on your side and cross the top leg in front.",
+        "Lift the bottom leg toward the ceiling.",
+        "Lower slowly."
+      ],
+      "video": {
+        "id": "lhwT35sshrI",
+        "title": "Side Lying Hip Adduction",
+        "channel": "Baptist Health",
+        "start": 0,
+        "end": 40,
+        "url": "https://www.youtube.com/watch?v=lhwT35sshrI"
+      }
+    },
+    {
+      "id": "ex-102",
+      "name": "Cossack Squat",
+      "primaryMuscles": [
+        "adductors"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Take a wide stance.",
+        "Sit into one hip while the other leg stays straight.",
+        "Push back to the middle and switch sides."
+      ],
+      "video": {
+        "id": "nLNqEQ4B6XI",
+        "title": "Cossack Squat | Hip Mobilization Exercise",
+        "channel": "Dr. Carl Baird",
+        "start": 0,
+        "end": 87,
+        "url": "https://www.youtube.com/watch?v=nLNqEQ4B6XI"
+      }
+    },
+    {
+      "id": "ex-103",
+      "name": "Side-Lying Hip Abduction",
+      "primaryMuscles": [
+        "abductors"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Lie on your side with the legs straight.",
+        "Lift the top leg without rolling the hips back.",
+        "Lower slowly."
+      ],
+      "video": {
+        "id": "g9FtnmsIYgI",
+        "title": "Side Lying Hip Abduction",
+        "channel": "Baptist Health",
+        "start": 0,
+        "end": 40,
+        "url": "https://www.youtube.com/watch?v=g9FtnmsIYgI"
+      }
+    },
+    {
+      "id": "ex-104",
+      "name": "Monster Walk",
+      "primaryMuscles": [
+        "abductors"
+      ],
+      "equipment": "bands",
+      "cues": [
+        "Place the band around the feet or ankles.",
+        "Stay in a quarter squat.",
+        "Step forward and slightly out, keeping tension on the band."
+      ],
+      "video": {
+        "id": "snbNxUIUQPc",
+        "title": "Monster Walk Exercise Demonstration",
+        "channel": "MedStar Health",
+        "start": 0,
+        "end": 17,
+        "url": "https://www.youtube.com/watch?v=snbNxUIUQPc"
+      }
+    },
+    {
+      "id": "ex-105",
+      "name": "Deep Neck Flexion",
+      "primaryMuscles": [
+        "neck"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Lie on your back or sit tall.",
+        "Gently nod the chin as if making a small double chin.",
+        "Hold briefly, then relax. Do not jam the neck."
+      ],
+      "video": {
+        "id": "lRKWP2LzCmw",
+        "title": "Deep Neck Flexion",
+        "channel": "Baptist Health",
+        "start": 0,
+        "end": 35,
+        "url": "https://www.youtube.com/watch?v=lRKWP2LzCmw"
+      }
+    },
+    {
+      "id": "ex-106",
+      "name": "Neck Extension",
+      "primaryMuscles": [
+        "neck"
+      ],
+      "equipment": "body only",
+      "cues": [
+        "Sit tall and look straight ahead.",
+        "Slowly tip the head back only through a comfortable range.",
+        "Return to neutral without forcing the motion."
+      ],
+      "video": {
+        "id": "fCsig02NYCU",
+        "title": "Neck Extension Exercise | Dr. Steven Smith",
+        "channel": "Steve Smith",
+        "start": 0,
+        "end": 69,
+        "url": "https://www.youtube.com/watch?v=fCsig02NYCU"
+      }
+    },
+    {
+      "id": "ex-107",
+      "name": "Farmer Walk",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Pick up a dumbbell in each hand and stand tall.",
+        "Walk with short steps and keep the bells from swinging.",
+        "Set them down by hinging, not by rounding the back."
+      ],
+      "video": {
+        "id": "Tgi5SNDbBZQ",
+        "title": "How To: Farmers Walk",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=Tgi5SNDbBZQ"
+      }
+    },
+    {
+      "id": "ex-108",
+      "name": "Dumbbell Pullover",
+      "primaryMuscles": [
+        "lats"
+      ],
+      "equipment": "dumbbell",
+      "cues": [
+        "Lie on the bench and hold one dumbbell over the chest.",
+        "Lower the dumbbell behind the head with a slight elbow bend.",
+        "Pull it back over the chest without flaring the ribs."
+      ],
+      "video": {
+        "id": "tpLnfSQJ0gg",
+        "title": "How To: Dumbbell Pull-Over",
+        "channel": "ScottHermanFitness",
+        "start": 0,
+        "end": null,
+        "url": "https://www.youtube.com/watch?v=tpLnfSQJ0gg"
+      }
+    }
+  ]
+}

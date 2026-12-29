@@ -2,7 +2,6 @@ import * as THREE from "./vendor/three.module.js";
 import { GLTFLoader } from "./vendor/loaders/GLTFLoader.js";
 import { OrbitControls } from "./vendor/controls/OrbitControls.js";
 import { MeshoptDecoder } from "./vendor/libs/meshopt_decoder.module.js";
-import { clipForExercise, sampleClip } from "./animations.js";
 
 const MUSCLE_INDEX = {
   none: 0,
@@ -319,19 +318,15 @@ class MuscleViewer {
     this.computeTargets();
   }
 
-  showRoles(exercise, demo = false) {
+  showRoles(exercise) {
     this.mode = "roles";
     this.exercise = exercise;
-    this.demo = demo;
+    this.demo = false;
     this.heat = null;
     this.selectedMuscle = null;
-    this.clip = demo ? clipForExercise(exercise) : null;
-    if (demo) {
-      this.yaw = 0;
-      this.targetYaw = 0;
-    }
-    if (!demo) this.resetPose();
-    if (!demo) this.updateProps(null);
+    this.clip = null;
+    this.resetPose();
+    this.updateProps(null);
     this.computeTargets();
   }
 
@@ -449,13 +444,7 @@ class MuscleViewer {
       for (let i = 0; i < this.highlight.length; i++) {
         this.highlight[i] += (this.targetHighlight[i] - this.highlight[i]) * (1 - Math.exp(-dt * 10));
       }
-      if (this.demo && this.clip) {
-        const pose = sampleClip(this.clip, this.clock.elapsedTime);
-        this.applyPose(pose);
-        this.model.updateMatrixWorld(true);
-        this.updateProps(pose.prop);
-        this.frameModel(true);
-      } else if (this.model) {
+      if (this.model) {
         this.model.rotation.y = this.yaw;
         this.updateProps(null);
       }

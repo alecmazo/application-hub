@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#141210">
-  <meta name="description" content="Gym companion: search exercises, see muscles worked on a body map, log sets, and check weekly muscle coverage.">
+  <meta name="description" content="Tap a muscle, pick an exercise, and watch a real demonstration with the equipment.">
   <title>Muscle Map</title>
   <link rel="stylesheet" href="styles.css">
   <script type="importmap">
@@ -20,34 +20,30 @@
   <header class="top">
     <div class="top-row">
       <a class="hub-link" href="../">← App Hub</a>
-      <p class="kicker">Gym companion</p>
+      <div class="menu">
+        <button type="button" class="btn ghost" id="open-log">Log</button>
+        <button type="button" class="btn ghost" id="open-cover">Week</button>
+      </div>
     </div>
     <h1>Muscle Map</h1>
-    <p class="lede">Find an exercise, see what it trains, log the session, and fill the gaps.</p>
+    <p class="lede">Tap a muscle. The exercises for that muscle show up below the body.</p>
   </header>
 
   <main id="main">
-    <section id="view-find" class="view" data-view="find">
-      <label class="field-label" for="exercise-search">Search exercises</label>
-      <input id="exercise-search" class="search" type="search" placeholder="bench pres, RDL, face pull…" autocomplete="off" enterkeyhint="search">
-      <div class="chip-row" id="find-equipment" aria-label="Filter by equipment"></div>
-      <p class="muted" id="find-status">Loading exercises…</p>
-      <div id="find-results" class="stack"></div>
-    </section>
-
-    <section id="view-body" class="view hidden" data-view="body">
+    <section id="view-dash" class="view" data-view="dash">
       <div class="seg" role="tablist" aria-label="Body view">
         <button type="button" class="seg-btn active" data-body-view="front">Front</button>
         <button type="button" class="seg-btn" data-body-view="back">Back</button>
       </div>
-      <p class="muted">Tap a muscle on the figure to list exercises that train it. Drag to rotate.</p>
-      <div id="body-map-browse" class="map-wrap"></div>
-      <div class="chip-row" id="body-equipment" aria-label="Filter by equipment"></div>
-      <h2 id="body-heading">Choose a muscle</h2>
-      <div id="body-results" class="stack"></div>
+      <div id="body-map" class="map-wrap"></div>
+      <p class="muted" id="dash-hint">Tap chest, quads, lats, or any other muscle.</p>
+      <div class="chip-row" id="equipment-chips" aria-label="Filter by equipment"></div>
+      <h2 id="list-heading">Exercises</h2>
+      <div id="exercise-list" class="stack"></div>
     </section>
 
     <section id="view-log" class="view hidden" data-view="log">
+      <button type="button" class="back-link" data-back>← Body</button>
       <div class="log-head">
         <div>
           <h2>Today’s workout</h2>
@@ -58,7 +54,7 @@
       <div id="draft-list" class="stack"></div>
       <div class="btn-row">
         <button type="button" class="btn primary" id="save-workout">Save workout</button>
-        <button type="button" class="btn" id="goto-find">Add exercise</button>
+        <button type="button" class="btn" data-back>Add from the body</button>
       </div>
       <div class="section-head">
         <h2>History</h2>
@@ -71,6 +67,7 @@
     </section>
 
     <section id="view-cover" class="view hidden" data-view="cover">
+      <button type="button" class="back-link" data-back>← Body</button>
       <div class="seg" role="tablist" aria-label="Coverage range">
         <button type="button" class="seg-btn active" data-cover-range="workout">This workout</button>
         <button type="button" class="seg-btn" data-cover-range="week">Last 7 days</button>
@@ -90,22 +87,26 @@
       <h2>Neglected groups</h2>
       <div id="cover-gaps" class="stack"></div>
     </section>
-
-    <section id="view-detail" class="view hidden" data-view="detail">
-      <button type="button" class="back-link" id="detail-back">← Back</button>
-      <div id="detail-body"></div>
-    </section>
   </main>
 
-  <nav class="tabs" aria-label="App sections">
-    <button type="button" class="tab active" data-tab="find">Find</button>
-    <button type="button" class="tab" data-tab="body">Body</button>
-    <button type="button" class="tab" data-tab="log">Log</button>
-    <button type="button" class="tab" data-tab="cover">Cover</button>
-  </nav>
+  <div id="demo" class="demo-modal hidden" role="dialog" aria-modal="true" aria-labelledby="demo-title">
+    <div class="demo-sheet">
+      <button type="button" class="back-link" id="demo-close">← Close</button>
+      <h2 id="demo-title"></h2>
+      <p class="muted" id="demo-meta"></p>
+      <div class="video-frame">
+        <img id="demo-poster" alt="">
+        <iframe id="demo-player" title="Exercise demonstration" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p><a id="demo-youtube" href="#" target="_blank" rel="noopener">Open this video on YouTube</a></p>
+      <ol class="steps" id="demo-cues"></ol>
+      <p class="muted" id="demo-credit"></p>
+      <button type="button" class="btn primary" id="demo-add">Add to workout</button>
+    </div>
+  </div>
 
   <footer class="credit">
-    Exercise data from <a href="https://github.com/yuhonas/free-exercise-db">Free Exercise DB</a> (Unlicense). Body model: Grab3D Human Muscles, CC0, AI-assisted then cleaned in Blender. Viewer: Three.js, MIT.
+    Body model: Grab3D Human Muscles, CC0. Viewer: Three.js, MIT. Exercise videos play from YouTube and are not hosted by this app.
   </footer>
 
   <div id="toast" class="toast hidden" role="status"></div>
