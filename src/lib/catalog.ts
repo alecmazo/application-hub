@@ -143,6 +143,24 @@ export const CATALOG: CatalogEntry[] = [
     tags: ["family history", "genealogy", "Mazo", "GitHub Pages"],
   },
   {
+    id: "workouts",
+    repo: "application-hub",
+    title: "Muscle Map",
+    tagline:
+      "Gym companion: fuzzy exercise search, front/back muscle map, workout logger, weekly coverage gaps, and equipment-aware alternatives. Works offline on a phone.",
+    category: "live",
+    status: "live",
+    launchUrl: "https://alecmazo.github.io/application-hub/workouts/",
+    alwaysShow: true,
+    preferTagline: true,
+    surfaces: [
+      { label: "Live app", url: "https://alecmazo.github.io/application-hub/workouts/" },
+      { label: "Exercise data (JSON)", url: "https://github.com/alecmazo/application-hub/blob/main/public/workouts/exercises.json" },
+    ],
+    languageHint: "HTML",
+    tags: ["workouts", "gym", "muscles", "training", "GitHub Pages"],
+  },
+  {
     id: "novato-home-build",
     repo: "application-hub",
     title: "Novato Home Build",
