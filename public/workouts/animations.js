@@ -1,4 +1,4 @@
-/** Keyframed exercise demos. Rotations are local Euler offsets in radians from the rest pose. */
+/** Keyframed exercise demos calibrated to the Grab3D muscle rig. */
 
 const D = Math.PI / 180;
 
@@ -6,505 +6,313 @@ function pose(bones = {}, root = {}) {
   return { bones, root };
 }
 
-function clip(name, duration, frames) {
-  return { name, duration, frames };
+function clip(name, duration, frames, prop = null, camera = "front") {
+  return { name, duration, frames, prop, camera };
 }
 
 const STAND = pose();
 
+const SQUAT_BOTTOM = pose(
+  {
+    LeftUpLeg: [42 * D, 0, 6 * D],
+    RightUpLeg: [42 * D, 0, -6 * D],
+    LeftLeg: [-78 * D, 0, 0],
+    RightLeg: [-78 * D, 0, 0],
+    LeftFoot: [22 * D, 0, 0],
+    RightFoot: [22 * D, 0, 0],
+    Spine: [16 * D, 0, 0],
+    Spine01: [8 * D, 0, 0],
+    LeftArm: [-40 * D, 40 * D, 20 * D],
+    RightArm: [-40 * D, -40 * D, -20 * D],
+    LeftForeArm: [0, 0, 90 * D],
+    RightForeArm: [0, 0, -90 * D],
+  },
+  { y: -0.24 }
+);
+
+const HINGE = pose(
+  {
+    LeftUpLeg: [28 * D, 0, 4 * D],
+    RightUpLeg: [28 * D, 0, -4 * D],
+    LeftLeg: [32 * D, 0, 0],
+    RightLeg: [32 * D, 0, 0],
+    Spine: [72 * D, 0, 0],
+    Spine01: [16 * D, 0, 0],
+    Spine02: [8 * D, 0, 0],
+    LeftArm: [62 * D, 0, 4 * D],
+    RightArm: [62 * D, 0, -4 * D],
+    neck: [-16 * D, 0, 0],
+  },
+  { y: -0.12, z: 0.04 }
+);
+
+const RDL = pose(
+  {
+    LeftUpLeg: [16 * D, 0, 0],
+    RightUpLeg: [16 * D, 0, 0],
+    LeftLeg: [14 * D, 0, 0],
+    RightLeg: [14 * D, 0, 0],
+    Spine: [68 * D, 0, 0],
+    Spine01: [14 * D, 0, 0],
+    LeftArm: [58 * D, 0, 6 * D],
+    RightArm: [58 * D, 0, -6 * D],
+    neck: [-18 * D, 0, 0],
+  },
+  { y: -0.06, z: 0.05 }
+);
+
+const BENCH_DOWN = pose(
+  {
+    LeftArm: [0, 0, 78 * D],
+    RightArm: [0, 0, -78 * D],
+    LeftForeArm: [-78 * D, 0, 0],
+    RightForeArm: [-78 * D, 0, 0],
+  },
+  { lie: true }
+);
+
+const BENCH_UP = pose(
+  {
+    LeftArm: [-12 * D, 0, 18 * D],
+    RightArm: [-12 * D, 0, -18 * D],
+    LeftForeArm: [-8 * D, 0, 0],
+    RightForeArm: [-8 * D, 0, 0],
+  },
+  { lie: true }
+);
+
+const OHP_DOWN = pose({
+  LeftArm: [-20 * D, 0, 70 * D],
+  RightArm: [-20 * D, 0, -70 * D],
+  LeftForeArm: [-20 * D, 0, 80 * D],
+  RightForeArm: [-20 * D, 0, -80 * D],
+});
+
+const OHP_UP = pose({
+  LeftArm: [-18 * D, 0, 158 * D],
+  RightArm: [-18 * D, 0, -158 * D],
+  LeftForeArm: [-6 * D, 0, 8 * D],
+  RightForeArm: [-6 * D, 0, -8 * D],
+});
+
+const ROW_OUT = pose(
+  {
+    Spine: [52 * D, 0, 0],
+    Spine01: [12 * D, 0, 0],
+    LeftUpLeg: [12 * D, 0, 0],
+    RightUpLeg: [12 * D, 0, 0],
+    LeftLeg: [16 * D, 0, 0],
+    RightLeg: [16 * D, 0, 0],
+    LeftArm: [42 * D, 0, 10 * D],
+    RightArm: [42 * D, 0, -10 * D],
+  },
+  { y: -0.05 }
+);
+
+const ROW_IN = pose(
+  {
+    Spine: [52 * D, 0, 0],
+    Spine01: [12 * D, 0, 0],
+    LeftUpLeg: [12 * D, 0, 0],
+    RightUpLeg: [12 * D, 0, 0],
+    LeftLeg: [16 * D, 0, 0],
+    RightLeg: [16 * D, 0, 0],
+    LeftArm: [-20 * D, 0, 36 * D],
+    RightArm: [-20 * D, 0, -36 * D],
+    LeftForeArm: [-95 * D, 0, 0],
+    RightForeArm: [-95 * D, 0, 0],
+  },
+  { y: -0.05 }
+);
+
+const HANG = pose(
+  {
+    LeftArm: [-8 * D, 0, 168 * D],
+    RightArm: [-8 * D, 0, -168 * D],
+    LeftForeArm: [-8 * D, 0, 0],
+    RightForeArm: [-8 * D, 0, 0],
+  },
+  { y: 0.08 }
+);
+
+const PULL_TOP = pose(
+  {
+    LeftArm: [-16 * D, 0, 150 * D],
+    RightArm: [-16 * D, 0, -150 * D],
+    LeftForeArm: [-115 * D, 0, 0],
+    RightForeArm: [-115 * D, 0, 0],
+    Spine: [-6 * D, 0, 0],
+  },
+  { y: 0.32 }
+);
+
+const LUNGE = pose(
+  {
+    LeftUpLeg: [58 * D, 0, 4 * D],
+    LeftLeg: [72 * D, 0, 0],
+    LeftFoot: [-16 * D, 0, 0],
+    RightUpLeg: [-12 * D, 0, -4 * D],
+    RightLeg: [58 * D, 0, 0],
+    RightFoot: [-8 * D, 0, 0],
+    Spine: [6 * D, 0, 0],
+    LeftArm: [-40 * D, 40 * D, 16 * D],
+    RightArm: [-40 * D, -40 * D, -16 * D],
+    LeftForeArm: [0, 0, 80 * D],
+    RightForeArm: [0, 0, -80 * D],
+  },
+  { y: -0.22, z: 0.08 }
+);
+
+const CURL_DOWN = pose({
+  LeftArm: [8 * D, 0, 6 * D],
+  RightArm: [8 * D, 0, -6 * D],
+});
+
+const CURL_UP = pose({
+  LeftArm: [8 * D, 0, 6 * D],
+  RightArm: [8 * D, 0, -6 * D],
+  LeftForeArm: [-100 * D, 0, 0],
+  RightForeArm: [-100 * D, 0, 0],
+});
+
+const PUSH_UP = pose(
+  {
+    LeftArm: [0, 0, 72 * D],
+    RightArm: [0, 0, -72 * D],
+    LeftForeArm: [-72 * D, 0, 0],
+    RightForeArm: [-72 * D, 0, 0],
+  },
+  { lie: true, prone: true }
+);
+
+const PUSH_DOWN = pose(
+  {
+    LeftArm: [0, 0, 28 * D],
+    RightArm: [0, 0, -28 * D],
+    LeftForeArm: [-18 * D, 0, 0],
+    RightForeArm: [-18 * D, 0, 0],
+  },
+  { lie: true, prone: true }
+);
+
+function cycle(name, duration, start, end, prop, camera = "front") {
+  return clip(
+    name,
+    duration,
+    [
+      { t: 0, pose: start },
+      { t: 0.42, pose: end },
+      { t: 0.58, pose: end },
+      { t: 1, pose: start },
+    ],
+    prop,
+    camera
+  );
+}
+
 export const CLIPS = {
-  squat: clip("squat", 2.4, [
-    { t: 0, pose: STAND },
-    {
-      t: 0.38,
-      pose: pose(
-        {
-          LeftUpLeg: [78 * D, 0, 12 * D],
-          RightUpLeg: [78 * D, 0, -12 * D],
-          LeftLeg: [-112 * D, 0, 0],
-          RightLeg: [-112 * D, 0, 0],
-          LeftFoot: [26 * D, 0, 0],
-          RightFoot: [26 * D, 0, 0],
-          Spine: [14 * D, 0, 0],
-          Spine01: [8 * D, 0, 0],
-          LeftArm: [16 * D, 0, -62 * D],
-          RightArm: [16 * D, 0, 62 * D],
-        },
-        { y: -0.34, z: 0.03 }
-      ),
-    },
-    {
-      t: 0.58,
-      pose: pose(
-        {
-          LeftUpLeg: [78 * D, 0, 12 * D],
-          RightUpLeg: [78 * D, 0, -12 * D],
-          LeftLeg: [-112 * D, 0, 0],
-          RightLeg: [-112 * D, 0, 0],
-          LeftFoot: [26 * D, 0, 0],
-          RightFoot: [26 * D, 0, 0],
-          Spine: [14 * D, 0, 0],
-          LeftArm: [16 * D, 0, -62 * D],
-          RightArm: [16 * D, 0, 62 * D],
-        },
-        { y: -0.34, z: 0.03 }
-      ),
-    },
-    { t: 1, pose: STAND },
-  ]),
-  deadlift: clip("deadlift", 2.6, [
-    {
-      t: 0,
-      pose: pose(
-        {
-          LeftUpLeg: [42 * D, 0, 4 * D],
-          RightUpLeg: [42 * D, 0, -4 * D],
-          LeftLeg: [-48 * D, 0, 0],
-          RightLeg: [-48 * D, 0, 0],
-          Spine: [48 * D, 0, 0],
-          Spine01: [18 * D, 0, 0],
-          Spine02: [10 * D, 0, 0],
-          LeftArm: [55 * D, 0, -8 * D],
-          RightArm: [55 * D, 0, 8 * D],
-          neck: [-18 * D, 0, 0],
-        },
-        { y: -0.18, z: 0.06 }
-      ),
-    },
-    { t: 0.5, pose: STAND },
-    {
-      t: 1,
-      pose: pose(
-        {
-          LeftUpLeg: [42 * D, 0, 4 * D],
-          RightUpLeg: [42 * D, 0, -4 * D],
-          LeftLeg: [-48 * D, 0, 0],
-          RightLeg: [-48 * D, 0, 0],
-          Spine: [48 * D, 0, 0],
-          Spine01: [18 * D, 0, 0],
-          LeftArm: [55 * D, 0, -8 * D],
-          RightArm: [55 * D, 0, 8 * D],
-        },
-        { y: -0.18, z: 0.06 }
-      ),
-    },
-  ]),
-  rdl: clip("rdl", 2.6, [
-    { t: 0, pose: STAND },
-    {
-      t: 0.5,
-      pose: pose(
-        {
-          LeftUpLeg: [18 * D, 0, 0],
-          RightUpLeg: [18 * D, 0, 0],
-          LeftLeg: [-16 * D, 0, 0],
-          RightLeg: [-16 * D, 0, 0],
-          Spine: [62 * D, 0, 0],
-          Spine01: [16 * D, 0, 0],
-          LeftArm: [62 * D, 0, -6 * D],
-          RightArm: [62 * D, 0, 6 * D],
-          neck: [-20 * D, 0, 0],
-        },
-        { y: -0.08, z: 0.08 }
-      ),
-    },
-    { t: 1, pose: STAND },
-  ]),
-  bench: clip("bench", 2.4, [
-    {
-      t: 0,
-      pose: pose(
-        {
-          LeftArm: [0, 0, -78 * D],
-          RightArm: [0, 0, 78 * D],
-          LeftForeArm: [0, 82 * D, 0],
-          RightForeArm: [0, -82 * D, 0],
-          LeftUpLeg: [8 * D, 0, 0],
-          RightUpLeg: [8 * D, 0, 0],
-        },
-        { lie: true }
-      ),
-    },
-    {
-      t: 0.5,
-      pose: pose(
-        {
-          LeftArm: [-8 * D, 0, -18 * D],
-          RightArm: [-8 * D, 0, 18 * D],
-          LeftForeArm: [0, 8 * D, 0],
-          RightForeArm: [0, -8 * D, 0],
-        },
-        { lie: true }
-      ),
-    },
-    {
-      t: 1,
-      pose: pose(
-        {
-          LeftArm: [0, 0, -78 * D],
-          RightArm: [0, 0, 78 * D],
-          LeftForeArm: [0, 82 * D, 0],
-          RightForeArm: [0, -82 * D, 0],
-        },
-        { lie: true }
-      ),
-    },
-  ]),
-  pushup: clip("pushup", 2.2, [
-    {
-      t: 0,
-      pose: pose(
-        {
-          LeftArm: [0, 0, -70 * D],
-          RightArm: [0, 0, 70 * D],
-          LeftForeArm: [0, 70 * D, 0],
-          RightForeArm: [0, -70 * D, 0],
-          LeftUpLeg: [-8 * D, 0, 0],
-          RightUpLeg: [-8 * D, 0, 0],
-        },
-        { lie: true, prone: true }
-      ),
-    },
-    {
-      t: 0.5,
-      pose: pose(
-        {
-          LeftArm: [0, 0, -20 * D],
-          RightArm: [0, 0, 20 * D],
-          LeftForeArm: [0, 12 * D, 0],
-          RightForeArm: [0, -12 * D, 0],
-        },
-        { lie: true, prone: true }
-      ),
-    },
-    {
-      t: 1,
-      pose: pose(
-        {
-          LeftArm: [0, 0, -70 * D],
-          RightArm: [0, 0, 70 * D],
-          LeftForeArm: [0, 70 * D, 0],
-          RightForeArm: [0, -70 * D, 0],
-        },
-        { lie: true, prone: true }
-      ),
-    },
-  ]),
-  overhead: clip("overhead", 2.3, [
-    {
-      t: 0,
-      pose: pose({
-        LeftArm: [0, 0, -95 * D],
-        RightArm: [0, 0, 95 * D],
-        LeftForeArm: [0, 95 * D, 0],
-        RightForeArm: [0, -95 * D, 0],
-      }),
-    },
-    {
-      t: 0.5,
-      pose: pose({
-        LeftArm: [-8 * D, 0, -168 * D],
-        RightArm: [-8 * D, 0, 168 * D],
-        LeftForeArm: [0, 8 * D, 0],
-        RightForeArm: [0, -8 * D, 0],
-      }),
-    },
-    {
-      t: 1,
-      pose: pose({
-        LeftArm: [0, 0, -95 * D],
-        RightArm: [0, 0, 95 * D],
-        LeftForeArm: [0, 95 * D, 0],
-        RightForeArm: [0, -95 * D, 0],
-      }),
-    },
-  ]),
-  row: clip("row", 2.3, [
-    {
-      t: 0,
-      pose: pose(
-        {
-          Spine: [52 * D, 0, 0],
-          Spine01: [12 * D, 0, 0],
-          LeftArm: [48 * D, 0, -10 * D],
-          RightArm: [48 * D, 0, 10 * D],
-          LeftUpLeg: [16 * D, 0, 0],
-          RightUpLeg: [16 * D, 0, 0],
-        },
-        { y: -0.06 }
-      ),
-    },
-    {
-      t: 0.5,
-      pose: pose(
-        {
-          Spine: [52 * D, 0, 0],
-          Spine01: [12 * D, 0, 0],
-          LeftArm: [8 * D, 0, -28 * D],
-          RightArm: [8 * D, 0, 28 * D],
-          LeftForeArm: [0, 78 * D, 0],
-          RightForeArm: [0, -78 * D, 0],
-          LeftUpLeg: [16 * D, 0, 0],
-          RightUpLeg: [16 * D, 0, 0],
-        },
-        { y: -0.06 }
-      ),
-    },
-    {
-      t: 1,
-      pose: pose(
-        {
-          Spine: [52 * D, 0, 0],
-          LeftArm: [48 * D, 0, -10 * D],
-          RightArm: [48 * D, 0, 10 * D],
-        },
-        { y: -0.06 }
-      ),
-    },
-  ]),
-  pullup: clip("pullup", 2.5, [
-    {
-      t: 0,
-      pose: pose(
-        {
-          LeftArm: [-10 * D, 0, -168 * D],
-          RightArm: [-10 * D, 0, 168 * D],
-          LeftForeArm: [0, 12 * D, 0],
-          RightForeArm: [0, -12 * D, 0],
-        },
-        { y: 0.12 }
-      ),
-    },
-    {
-      t: 0.5,
-      pose: pose(
-        {
-          LeftArm: [-20 * D, 0, -150 * D],
-          RightArm: [-20 * D, 0, 150 * D],
-          LeftForeArm: [0, 95 * D, 0],
-          RightForeArm: [0, -95 * D, 0],
-          Spine: [-8 * D, 0, 0],
-        },
-        { y: 0.42 }
-      ),
-    },
-    {
-      t: 1,
-      pose: pose(
-        {
-          LeftArm: [-10 * D, 0, -168 * D],
-          RightArm: [-10 * D, 0, 168 * D],
-        },
-        { y: 0.12 }
-      ),
-    },
-  ]),
-  lunge: clip("lunge", 2.5, [
-    { t: 0, pose: STAND },
-    {
-      t: 0.5,
-      pose: pose(
-        {
-          LeftUpLeg: [62 * D, 0, 4 * D],
-          LeftLeg: [-78 * D, 0, 0],
-          RightUpLeg: [-18 * D, 0, -6 * D],
-          RightLeg: [-62 * D, 0, 0],
-          Spine: [6 * D, 0, 0],
-          LeftArm: [8 * D, 0, -12 * D],
-          RightArm: [8 * D, 0, 12 * D],
-        },
-        { y: -0.28, z: 0.12 }
-      ),
-    },
-    { t: 1, pose: STAND },
-  ]),
-  curl: clip("curl", 2.1, [
-    { t: 0, pose: STAND },
-    {
-      t: 0.5,
-      pose: pose({
-        LeftForeArm: [0, 118 * D, 0],
-        RightForeArm: [0, -118 * D, 0],
-        LeftArm: [8 * D, 0, -6 * D],
-        RightArm: [8 * D, 0, 6 * D],
-      }),
-    },
-    { t: 1, pose: STAND },
-  ]),
-  triceps: clip("triceps", 2.1, [
-    {
-      t: 0,
-      pose: pose({
-        LeftArm: [0, 0, -20 * D],
-        RightArm: [0, 0, 20 * D],
-        LeftForeArm: [0, 95 * D, 0],
-        RightForeArm: [0, -95 * D, 0],
-      }),
-    },
-    {
-      t: 0.5,
-      pose: pose({
-        LeftArm: [0, 0, -12 * D],
-        RightArm: [0, 0, 12 * D],
-        LeftForeArm: [0, 8 * D, 0],
-        RightForeArm: [0, -8 * D, 0],
-      }),
-    },
-    {
-      t: 1,
-      pose: pose({
-        LeftForeArm: [0, 95 * D, 0],
-        RightForeArm: [0, -95 * D, 0],
-      }),
-    },
-  ]),
-  lateral: clip("lateral", 2.2, [
-    { t: 0, pose: STAND },
-    {
-      t: 0.5,
-      pose: pose({
-        LeftArm: [0, 0, -88 * D],
-        RightArm: [0, 0, 88 * D],
-        LeftForeArm: [0, 8 * D, 0],
-        RightForeArm: [0, -8 * D, 0],
-      }),
-    },
-    { t: 1, pose: STAND },
-  ]),
-  hipthrust: clip("hipthrust", 2.4, [
-    {
-      t: 0,
-      pose: pose(
-        {
-          LeftUpLeg: [78 * D, 0, 10 * D],
-          RightUpLeg: [78 * D, 0, -10 * D],
-          LeftLeg: [-95 * D, 0, 0],
-          RightLeg: [-95 * D, 0, 0],
-          Spine: [-8 * D, 0, 0],
-        },
-        { lie: true, y: -0.15 }
-      ),
-    },
-    {
-      t: 0.5,
-      pose: pose(
-        {
-          LeftUpLeg: [42 * D, 0, 8 * D],
-          RightUpLeg: [42 * D, 0, -8 * D],
-          LeftLeg: [-70 * D, 0, 0],
-          RightLeg: [-70 * D, 0, 0],
-          Hips: [-18 * D, 0, 0],
-        },
-        { lie: true, y: 0.02 }
-      ),
-    },
-    {
-      t: 1,
-      pose: pose(
-        {
-          LeftUpLeg: [78 * D, 0, 10 * D],
-          RightUpLeg: [78 * D, 0, -10 * D],
-          LeftLeg: [-95 * D, 0, 0],
-          RightLeg: [-95 * D, 0, 0],
-        },
-        { lie: true, y: -0.15 }
-      ),
-    },
-  ]),
-  plank: clip("plank", 2.8, [
-    {
-      t: 0,
-      pose: pose(
-        {
-          LeftArm: [0, 0, -70 * D],
-          RightArm: [0, 0, 70 * D],
-          LeftForeArm: [0, 88 * D, 0],
-          RightForeArm: [0, -88 * D, 0],
-        },
-        { lie: true, prone: true }
-      ),
-    },
-    {
-      t: 0.5,
-      pose: pose(
-        {
-          LeftArm: [0, 0, -70 * D],
-          RightArm: [0, 0, 70 * D],
-          LeftForeArm: [0, 88 * D, 0],
-          RightForeArm: [0, -88 * D, 0],
-          Spine: [3 * D, 0, 0],
-        },
-        { lie: true, prone: true }
-      ),
-    },
-    {
-      t: 1,
-      pose: pose(
-        {
-          LeftArm: [0, 0, -70 * D],
-          RightArm: [0, 0, 70 * D],
-          LeftForeArm: [0, 88 * D, 0],
-          RightForeArm: [0, -88 * D, 0],
-        },
-        { lie: true, prone: true }
-      ),
-    },
-  ]),
-  crunch: clip("crunch", 2.2, [
-    {
-      t: 0,
-      pose: pose(
-        {
-          LeftUpLeg: [70 * D, 0, 8 * D],
-          RightUpLeg: [70 * D, 0, -8 * D],
-          LeftLeg: [-90 * D, 0, 0],
-          RightLeg: [-90 * D, 0, 0],
-        },
-        { lie: true }
-      ),
-    },
-    {
-      t: 0.5,
-      pose: pose(
-        {
-          Spine: [-28 * D, 0, 0],
-          Spine01: [-16 * D, 0, 0],
-          neck: [-10 * D, 0, 0],
-          LeftUpLeg: [70 * D, 0, 8 * D],
-          RightUpLeg: [70 * D, 0, -8 * D],
-          LeftLeg: [-90 * D, 0, 0],
-          RightLeg: [-90 * D, 0, 0],
-        },
-        { lie: true }
-      ),
-    },
-    {
-      t: 1,
-      pose: pose(
-        {
-          LeftUpLeg: [70 * D, 0, 8 * D],
-          RightUpLeg: [70 * D, 0, -8 * D],
-          LeftLeg: [-90 * D, 0, 0],
-          RightLeg: [-90 * D, 0, 0],
-        },
-        { lie: true }
-      ),
-    },
-  ]),
-  calf: clip("calf", 2.0, [
-    { t: 0, pose: STAND },
-    {
-      t: 0.5,
-      pose: pose(
-        {
-          LeftFoot: [-28 * D, 0, 0],
-          RightFoot: [-28 * D, 0, 0],
-        },
-        { y: 0.06 }
-      ),
-    },
-    { t: 1, pose: STAND },
-  ]),
+  squat: cycle("squat", 2.6, STAND, SQUAT_BOTTOM, "bar", "side"),
+  deadlift: cycle("deadlift", 2.8, HINGE, STAND, "bar", "side"),
+  rdl: cycle("rdl", 2.6, STAND, RDL, "bar", "side"),
+  bench: cycle("bench", 2.4, BENCH_DOWN, BENCH_UP, "bar", "side"),
+  pushup: cycle("pushup", 2.3, PUSH_UP, PUSH_DOWN, null, "side"),
+  overhead: cycle("overhead", 2.4, OHP_DOWN, OHP_UP, "bar"),
+  row: cycle("row", 2.4, ROW_OUT, ROW_IN, "bar", "side"),
+  pullup: cycle("pullup", 2.6, HANG, PULL_TOP, "bar"),
+  lunge: cycle("lunge", 2.6, STAND, LUNGE, "bar", "side"),
+  curl: cycle("curl", 2.2, CURL_DOWN, CURL_UP, "dumbbells"),
+  triceps: cycle(
+    "triceps",
+    2.2,
+    pose({
+      LeftArm: [0, 0, 16 * D],
+      RightArm: [0, 0, -16 * D],
+      LeftForeArm: [-90 * D, 0, 0],
+      RightForeArm: [-90 * D, 0, 0],
+    }),
+    pose({
+      LeftArm: [0, 0, 10 * D],
+      RightArm: [0, 0, -10 * D],
+      LeftForeArm: [-8 * D, 0, 0],
+      RightForeArm: [-8 * D, 0, 0],
+    }),
+    "bar"
+  ),
+  lateral: cycle(
+    "lateral",
+    2.3,
+    STAND,
+    pose({
+      LeftArm: [0, 0, 88 * D],
+      RightArm: [0, 0, -88 * D],
+    }),
+    "dumbbells"
+  ),
+  hipthrust: cycle(
+    "hipthrust",
+    2.5,
+    pose(
+      {
+        LeftUpLeg: [70 * D, 0, 8 * D],
+        RightUpLeg: [70 * D, 0, -8 * D],
+        LeftLeg: [88 * D, 0, 0],
+        RightLeg: [88 * D, 0, 0],
+      },
+      { lie: true, y: -0.08 }
+    ),
+    pose(
+      {
+        LeftUpLeg: [38 * D, 0, 6 * D],
+        RightUpLeg: [38 * D, 0, -6 * D],
+        LeftLeg: [62 * D, 0, 0],
+        RightLeg: [62 * D, 0, 0],
+      },
+      { lie: true, y: 0.04 }
+    ),
+    "bar"
+  ),
+  plank: clip(
+    "plank",
+    2.8,
+    [
+      { t: 0, pose: PUSH_DOWN },
+      { t: 0.5, pose: pose({ ...PUSH_DOWN.bones, Spine: [3 * D, 0, 0] }, PUSH_DOWN.root) },
+      { t: 1, pose: PUSH_DOWN },
+    ],
+    null
+  ),
+  crunch: cycle(
+    "crunch",
+    2.3,
+    pose(
+      {
+        LeftUpLeg: [62 * D, 0, 6 * D],
+        RightUpLeg: [62 * D, 0, -6 * D],
+        LeftLeg: [84 * D, 0, 0],
+        RightLeg: [84 * D, 0, 0],
+      },
+      { lie: true }
+    ),
+    pose(
+      {
+        Spine: [-26 * D, 0, 0],
+        Spine01: [-14 * D, 0, 0],
+        LeftUpLeg: [62 * D, 0, 6 * D],
+        RightUpLeg: [62 * D, 0, -6 * D],
+        LeftLeg: [84 * D, 0, 0],
+        RightLeg: [84 * D, 0, 0],
+      },
+      { lie: true }
+    ),
+    null
+  ),
+  calf: cycle(
+    "calf",
+    2.0,
+    STAND,
+    pose({ LeftFoot: [-26 * D, 0, 0], RightFoot: [-26 * D, 0, 0] }, { y: 0.05 }),
+    null
+  ),
 };
 
 export function clipForExercise(exercise) {
@@ -548,7 +356,7 @@ export function clipForExercise(exercise) {
 
 export function sampleClip(clipData, time) {
   const frames = clipData.frames;
-  const u = ((time % clipData.duration) + clipData.duration) % clipData.duration / clipData.duration;
+  const u = ((((time % clipData.duration) + clipData.duration) % clipData.duration) / clipData.duration);
   let i = 0;
   while (i < frames.length - 2 && frames[i + 1].t < u) i += 1;
   const a = frames[i];
@@ -556,15 +364,15 @@ export function sampleClip(clipData, time) {
   const span = Math.max(0.0001, b.t - a.t);
   let k = (u - a.t) / span;
   k = k * k * (3 - 2 * k);
-  return blendPose(a.pose, b.pose, k);
+  return { ...blendPose(a.pose, b.pose, k), prop: clipData.prop, camera: clipData.camera };
 }
 
 function blendPose(a, b, k) {
   const bones = {};
   const names = new Set([...Object.keys(a.bones || {}), ...Object.keys(b.bones || {})]);
   for (const name of names) {
-    const aa = a.bones[name] || [0, 0, 0];
-    const bb = b.bones[name] || [0, 0, 0];
+    const aa = a.bones?.[name] || [0, 0, 0];
+    const bb = b.bones?.[name] || [0, 0, 0];
     bones[name] = [
       aa[0] + (bb[0] - aa[0]) * k,
       aa[1] + (bb[1] - aa[1]) * k,
