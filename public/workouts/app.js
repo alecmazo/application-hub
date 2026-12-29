@@ -24,20 +24,8 @@ import { getViewer } from "./viewer.js";
     triceps: "Triceps",
   };
   const KEY_GROUPS = [
-    "chest",
-    "lats",
-    "mid-back",
-    "rear-delts",
-    "front-delts",
-    "side-delts",
-    "biceps",
-    "triceps",
-    "quads",
-    "hamstrings",
-    "glutes",
-    "calves",
-    "abs",
-    "lower-back",
+    "chest", "lats", "mid-back", "rear-delts", "front-delts", "side-delts",
+    "biceps", "triceps", "quads", "hamstrings", "glutes", "calves", "abs", "lower-back",
   ];
   const EQUIPMENT = [
     ["any", "Any"],
@@ -48,34 +36,18 @@ import { getViewer } from "./viewer.js";
     ["body only", "Body"],
     ["kettlebells", "Kettlebell"],
     ["bands", "Bands"],
-    ["e-z curl bar", "EZ bar"],
   ];
-  const ALIASES = {
-    db: "dumbbell",
-    bb: "barbell",
-    kb: "kettlebell",
-    bw: "body",
-    bp: "bench press",
-    ohp: "overhead press",
-    rdl: "romanian deadlift",
-    dl: "deadlift",
-    pu: "pull up",
-  };
 
   const state = {
     exercises: [],
     byId: new Map(),
-    tab: "find",
-    prevTab: "find",
-    query: "",
-    findEquipment: "any",
-    bodyEquipment: "any",
+    view: "dash",
+    equipment: "any",
     bodyView: "front",
     coverView: "front",
     coverRange: "workout",
     selectedMuscle: null,
     selectedId: null,
-    altEquipment: "any",
     store: loadStore(),
   };
 
@@ -89,7 +61,6 @@ import { getViewer } from "./viewer.js";
       return {
         draft: parsed.draft || emptyDraft(),
         workouts: Array.isArray(parsed.workouts) ? parsed.workouts : [],
-        availableEquipment: parsed.availableEquipment || "any",
       };
     } catch {
       return emptyStore();
@@ -97,16 +68,11 @@ import { getViewer } from "./viewer.js";
   }
 
   function emptyStore() {
-    return { draft: emptyDraft(), workouts: [], availableEquipment: "any" };
+    return { draft: emptyDraft(), workouts: [] };
   }
 
   function emptyDraft() {
-    return {
-      id: crypto.randomUUID(),
-      startedAt: new Date().toISOString(),
-      name: "",
-      exercises: [],
-    };
+    return { id: crypto.randomUUID(), startedAt: new Date().toISOString(), name: "", exercises: [] };
   }
 
   function saveStore() {
@@ -117,280 +83,12 @@ import { getViewer } from "./viewer.js";
     const el = $("toast");
     el.textContent = msg;
     el.classList.remove("hidden");
-    clearTimeout(toast._t);
-    toast._t = setTimeout(() => el.classList.add("hidden"), 1800);
+    clearTimeout(toast.timer);
+    toast.timer = setTimeout(() => el.classList.add("hidden"), 1800);
   }
 
   function labelMuscle(id) {
     return MUSCLE_LABEL[id] || id;
-  }
-
-  function normalize(s) {
-    return String(s || "")
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, " ")
-      .trim();
-  }
-
-  function expandQuery(q) {
-    return normalize(q)
-      .split(" ")
-      .filter(Boolean)
-      .map((t) => ALIASES[t] || t)
-      .join(" ");
-  }
-
-  function levenshtein(a, b) {
-    if (a === b) return 0;
-    if (!a.length) return b.length;
-    if (!b.length) return a.length;
-    const row = Array.from({ length: b.length + 1 }, (_, i) => i);
-    for (let i = 1; i <= a.length; i++) {
-      let prev = i - 1;
-      row[0] = i;
-      for (let j = 1; j <= b.length; j++) {
-        const tmp = row[j];
-        const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-        row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + cost);
-        prev = tmp;
-      }
-    }
-    return row[b.length];
-  }
-
-  function isSubsequence(needle, hay) {
-    let i = 0;
-    for (const ch of hay) {
-      if (ch === needle[i]) i += 1;
-      if (i === needle.length) return true;
-    }
-    return needle.length === 0;
-  }
-
-  function tokenScore(qt, tokens) {
-    let best = 0;
-    for (const tt of tokens) {
-      if (tt === qt) best = Math.max(best, 100);
-      else if (tt.startsWith(qt)) best = Math.max(best, 86);
-      else if (tt.includes(qt)) best = Math.max(best, 70);
-      else if (qt.length >= 3 && isSubsequence(qt, tt)) best = Math.max(best, 48);
-      else if (qt.length >= 4) {
-        const d = levenshtein(qt, tt);
-        if (d === 1) best = Math.max(best, 62);
-        else if (d === 2 && qt.length >= 6) best = Math.max(best, 44);
-      }
-    }
-    return best;
-  }
-
-  function fuzzyScore(query, exercise) {
-    const q = expandQuery(query);
-    if (!q) return 1;
-    const hay = normalize(
-      [exercise.name, exercise.equipment, exercise.pattern, ...(exercise.aliases || [])].join(" ")
-    );
-    const name = normalize(exercise.name);
-    const qTokens = q.split(" ");
-    const hayTokens = hay.split(" ");
-    let score = 0;
-    for (const qt of qTokens) {
-      const s = tokenScore(qt, hayTokens);
-      if (!s) return 0;
-      score += s;
-    }
-    if (name === q) score += 80;
-    const nameTokens = name.split(" ");
-    const extra = nameTokens.filter((t) => !qTokens.some((qt) => t.startsWith(qt)));
-    score -= extra.length * 8;
-    const benchQuery = qTokens.some((t) => "bench".startsWith(t) || t.startsWith("bench")) &&
-      qTokens.some((t) => "press".startsWith(t) || t.startsWith("pres"));
-    if (benchQuery && /\bbarbell bench press\b/.test(name) && !/(decline|incline|close|wide|guillotine)/.test(name)) {
-      score += 70;
-    }
-    if (exercise.level === "beginner") score += 10;
-    if (exercise.category === "strength") score += 8;
-    if (
-      /(powerlifting|chains|bands|smith|guillotine)/.test(name) &&
-      !/(powerlifting|chains|bands|smith|guillotine)/.test(q)
-    ) {
-      score -= 70;
-    }
-    score -= Math.min(12, name.length / 12);
-    return score;
-  }
-
-  function matchesEquipment(exercise, equipment) {
-    return equipment === "any" || exercise.equipment === equipment;
-  }
-
-  function searchExercises(query, equipment) {
-    return state.exercises
-      .map((ex) => ({ ex, score: fuzzyScore(query, ex) }))
-      .filter((row) => row.score > 0 && matchesEquipment(row.ex, equipment))
-      .sort((a, b) => b.score - a.score || a.ex.name.localeCompare(b.ex.name))
-      .slice(0, 40)
-      .map((row) => row.ex);
-  }
-
-  function exercisesForMuscle(muscle, equipment) {
-    const rank = (ex) => {
-      if (ex.primaryMuscles.includes(muscle)) return 3;
-      if (ex.secondaryMuscles.includes(muscle)) return 2;
-      if ((ex.stabilizers || []).includes(muscle)) return 1;
-      return 0;
-    };
-    return state.exercises
-      .filter((ex) => rank(ex) > 0 && matchesEquipment(ex, equipment))
-      .filter((ex) => ex.category !== "stretching" && ex.category !== "cardio")
-      .sort((a, b) => rank(b) - rank(a) || a.name.localeCompare(b.name))
-      .slice(0, 50);
-  }
-
-  function muscleWeight(ex) {
-    const w = {};
-    for (const m of ex.primaryMuscles) w[m] = 1;
-    for (const m of ex.secondaryMuscles) w[m] = Math.max(w[m] || 0, 0.45);
-    for (const m of ex.stabilizers || []) w[m] = Math.max(w[m] || 0, 0.18);
-    return w;
-  }
-
-  function overlapScore(a, b) {
-    const wa = muscleWeight(a);
-    const wb = muscleWeight(b);
-    const keys = new Set([...Object.keys(wa), ...Object.keys(wb)]);
-    let dot = 0;
-    let na = 0;
-    let nb = 0;
-    for (const k of keys) {
-      const xa = wa[k] || 0;
-      const xb = wb[k] || 0;
-      dot += xa * xb;
-      na += xa * xa;
-      nb += xb * xb;
-    }
-    if (!na || !nb) return 0;
-    let score = dot / Math.sqrt(na * nb);
-    if (a.pattern && a.pattern === b.pattern) score += 0.08;
-    if (a.mechanic && a.mechanic === b.mechanic) score += 0.03;
-    return score;
-  }
-
-  function alternativesFor(exercise, equipment) {
-    return state.exercises
-      .filter((ex) => ex.id !== exercise.id && matchesEquipment(ex, equipment))
-      .filter((ex) => ex.category !== "stretching")
-      .map((ex) => ({ ex, score: overlapScore(exercise, ex) }))
-      .filter((row) => row.score >= 0.45)
-      .sort((a, b) => b.score - a.score || a.ex.name.localeCompare(b.ex.name))
-      .slice(0, 12);
-  }
-
-  function emptySets() {
-    return [
-      { reps: 8, weight: 0, done: false },
-      { reps: 8, weight: 0, done: false },
-      { reps: 8, weight: 0, done: false },
-    ];
-  }
-
-  function addToDraft(exercise) {
-    const existing = state.store.draft.exercises.find((e) => e.exerciseId === exercise.id);
-    if (existing) {
-      toast("Already in today’s workout");
-      return;
-    }
-    state.store.draft.exercises.push({
-      exerciseId: exercise.id,
-      name: exercise.name,
-      sets: emptySets(),
-    });
-    saveStore();
-    toast("Added to workout");
-    renderLog();
-  }
-
-  function workoutVolume(entries) {
-    const vol = {};
-    for (const entry of entries) {
-      const ex = state.byId.get(entry.exerciseId);
-      if (!ex) continue;
-      const sets = (entry.sets || []).filter((s) => s.done || Number(s.reps) > 0);
-      const n = Math.max(sets.length, 1);
-      const add = (muscle, amount) => {
-        vol[muscle] = (vol[muscle] || 0) + amount * n;
-      };
-      for (const m of ex.primaryMuscles) add(m, 1);
-      for (const m of ex.secondaryMuscles) add(m, 0.4);
-      for (const m of ex.stabilizers || []) add(m, 0.15);
-    }
-    return vol;
-  }
-
-  function weekEntries() {
-    const cutoff = Date.now() - 7 * 24 * 60 * 60 * 1000;
-    const entries = [];
-    for (const w of state.store.workouts) {
-      if (new Date(w.finishedAt || w.startedAt).getTime() >= cutoff) {
-        entries.push(...(w.exercises || []));
-      }
-    }
-    entries.push(...state.store.draft.exercises);
-    return entries;
-  }
-
-  function heatLevel(value, max) {
-    if (!value) return 0;
-    const r = value / Math.max(max, 1);
-    if (r < 0.2) return 1;
-    if (r < 0.4) return 2;
-    if (r < 0.7) return 3;
-    return 4;
-  }
-
-  function paintMap(container, view, mode, payload) {
-    const viewer = getViewer();
-    void viewer
-      .mount(container, {
-        onPick: (id) => onMuscleTap(id, mode === "roles" ? "browse" : mode),
-      })
-      .then(() => {
-        viewer.setView(view);
-        if (mode === "roles") viewer.showRoles(payload, container.id === "detail-map");
-        else if (mode === "heat") viewer.showHeat(payload);
-        else viewer.showBrowse(state.selectedMuscle);
-      })
-      .catch((err) => {
-        container.innerHTML = `<div class="empty">${escapeHtml(err instanceof Error ? err.message : "Could not load the body")}</div>`;
-      });
-  }
-
-  function onMuscleTap(id, mode) {
-    if (mode === "browse" || mode === "heat") {
-      state.selectedMuscle = id;
-      state.tab = "body";
-      render();
-    }
-  }
-
-  function exerciseCard(ex, extra) {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "card ex-card";
-    btn.innerHTML = `
-      <h3>${escapeHtml(ex.name)}</h3>
-      <div class="meta">
-        <span class="pill">${escapeHtml(ex.equipment)}</span>
-        <span class="pill">${escapeHtml(ex.level || "")}</span>
-        <span class="pill">${escapeHtml(ex.pattern || "")}</span>
-      </div>
-      <div class="meta">
-        ${ex.primaryMuscles.map((m) => `<span class="pill primary">${escapeHtml(labelMuscle(m))}</span>`).join("")}
-        ${ex.secondaryMuscles.map((m) => `<span class="pill secondary">${escapeHtml(labelMuscle(m))}</span>`).join("")}
-      </div>
-      ${extra || ""}
-    `;
-    btn.addEventListener("click", () => openDetail(ex.id));
-    return btn;
   }
 
   function escapeHtml(s) {
@@ -401,65 +99,164 @@ import { getViewer } from "./viewer.js";
       .replace(/"/g, "&quot;");
   }
 
-  function renderChips(container, current, onPick) {
-    container.innerHTML = "";
+  function matchesEquipment(ex, equipment) {
+    return equipment === "any" || ex.equipment === equipment;
+  }
+
+  function exercisesForMuscle(muscle, equipment) {
+    return state.exercises
+      .filter((ex) => ex.primaryMuscles.includes(muscle) && matchesEquipment(ex, equipment))
+      .sort((a, b) => a.name.localeCompare(b.name));
+  }
+
+  function embedUrl(video) {
+    const params = new URLSearchParams({
+      autoplay: "1",
+      mute: "1",
+      playsinline: "1",
+      rel: "0",
+      modestbranding: "1",
+      loop: "1",
+      playlist: video.id,
+      start: String(video.start || 0),
+    });
+    if (video.end) params.set("end", String(video.end));
+    return `https://www.youtube-nocookie.com/embed/${video.id}?${params.toString()}`;
+  }
+
+  function paintMap(container, view, mode, payload) {
+    const viewer = getViewer();
+    void viewer
+      .mount(container, {
+        onPick: (id) => {
+          if (mode !== "browse") return;
+          state.selectedMuscle = id;
+          renderDash();
+          $("list-heading").scrollIntoView({ behavior: "smooth", block: "start" });
+        },
+      })
+      .then(() => {
+        viewer.setView(view);
+        if (mode === "roles") viewer.showRoles(payload);
+        else if (mode === "heat") viewer.showHeat(payload);
+        else viewer.showBrowse(state.selectedMuscle);
+      })
+      .catch((err) => {
+        container.innerHTML = `<div class="empty">${escapeHtml(err instanceof Error ? err.message : "Could not load the body")}</div>`;
+      });
+  }
+
+  function renderChips() {
+    const row = $("equipment-chips");
+    row.innerHTML = "";
     for (const [id, label] of EQUIPMENT) {
       const b = document.createElement("button");
       b.type = "button";
-      b.className = "chip" + (current === id ? " active" : "");
+      b.className = "chip" + (state.equipment === id ? " active" : "");
       b.textContent = label;
-      b.addEventListener("click", () => onPick(id));
-      container.appendChild(b);
+      b.addEventListener("click", () => {
+        state.equipment = id;
+        renderDash();
+      });
+      row.appendChild(b);
     }
   }
 
-  function renderFind() {
-    renderChips($("find-equipment"), state.findEquipment, (id) => {
-      state.findEquipment = id;
-      renderFind();
-    });
-    const results = searchExercises(state.query, state.findEquipment);
-    $("find-status").textContent = state.query
-      ? `${results.length} match${results.length === 1 ? "" : "es"}`
-      : `${state.exercises.length} exercises · type to search`;
-    const box = $("find-results");
-    box.innerHTML = "";
-    const list = state.query
-      ? results
-      : state.exercises
-          .filter((e) => matchesEquipment(e, state.findEquipment) && e.category !== "stretching")
-          .slice(0, 12);
-    if (!list.length) {
-      box.innerHTML = `<div class="empty">No exercises match that search.</div>`;
-      return;
-    }
-    for (const ex of list) box.appendChild(exerciseCard(ex));
+  function exerciseButton(ex) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "card ex-card";
+    btn.innerHTML = `
+      <h3>${escapeHtml(ex.name)}</h3>
+      <div class="meta"><span class="pill">${escapeHtml(ex.equipment)}</span></div>
+    `;
+    btn.addEventListener("click", () => openDemo(ex.id));
+    return btn;
   }
 
-  function renderBody() {
+  function renderDash() {
     document.querySelectorAll("[data-body-view]").forEach((b) => {
       b.classList.toggle("active", b.getAttribute("data-body-view") === state.bodyView);
     });
-    paintMap($("body-map-browse"), state.bodyView, "browse");
-    renderChips($("body-equipment"), state.bodyEquipment, (id) => {
-      state.bodyEquipment = id;
-      renderBody();
-    });
-    const heading = $("body-heading");
-    const box = $("body-results");
+    paintMap($("body-map"), state.bodyView, "browse");
+    renderChips();
+    const heading = $("list-heading");
+    const box = $("exercise-list");
+    const hint = $("dash-hint");
     box.innerHTML = "";
     if (!state.selectedMuscle) {
-      heading.textContent = "Choose a muscle";
-      box.innerHTML = `<div class="empty">Tap chest, hamstrings, rear delts, or any other region.</div>`;
+      heading.textContent = "Exercises";
+      hint.textContent = "Tap chest, quads, lats, or any other muscle.";
+      box.innerHTML = `<div class="empty">Choose a muscle on the body to see exercises.</div>`;
       return;
     }
     heading.textContent = labelMuscle(state.selectedMuscle);
-    const list = exercisesForMuscle(state.selectedMuscle, state.bodyEquipment);
+    hint.textContent = `${labelMuscle(state.selectedMuscle)} is highlighted. Tap an exercise to watch the demo.`;
+    const list = exercisesForMuscle(state.selectedMuscle, state.equipment);
     if (!list.length) {
-      box.innerHTML = `<div class="empty">No exercises for that muscle with this equipment.</div>`;
+      box.innerHTML = `<div class="empty">No verified demo for that muscle with this equipment.</div>`;
       return;
     }
-    for (const ex of list) box.appendChild(exerciseCard(ex));
+    for (const ex of list) box.appendChild(exerciseButton(ex));
+  }
+
+  function openDemo(id) {
+    const ex = state.byId.get(id);
+    if (!ex) return;
+    state.selectedId = id;
+    $("demo-title").textContent = ex.name;
+    $("demo-meta").textContent = `${ex.equipment} · ${ex.primaryMuscles.map(labelMuscle).join(", ")}`;
+    $("demo-cues").innerHTML = ex.cues.map((cue) => `<li>${escapeHtml(cue)}</li>`).join("");
+    $("demo-credit").textContent = `${ex.video.title} · ${ex.video.channel}`;
+    $("demo-poster").src = `https://i.ytimg.com/vi/${ex.video.id}/hqdefault.jpg`;
+    $("demo-poster").alt = ex.video.title;
+    $("demo-youtube").href = ex.video.url;
+    $("demo-player").src = embedUrl(ex.video);
+    $("demo").classList.remove("hidden");
+    document.body.classList.add("modal-open");
+  }
+
+  function closeDemo() {
+    $("demo-player").src = "";
+    $("demo-poster").removeAttribute("src");
+    $("demo").classList.add("hidden");
+    document.body.classList.remove("modal-open");
+  }
+
+  function emptySets() {
+    return [1, 2, 3].map(() => ({ reps: 8, weight: 0, done: false }));
+  }
+
+  function addToDraft(exercise) {
+    if (state.store.draft.exercises.some((entry) => entry.exerciseId === exercise.id)) {
+      toast("Already in today’s workout");
+      return;
+    }
+    state.store.draft.exercises.push({ exerciseId: exercise.id, name: exercise.name, sets: emptySets() });
+    saveStore();
+    toast("Added to workout");
+  }
+
+  function workoutVolume(entries) {
+    const vol = {};
+    for (const entry of entries) {
+      const ex = state.byId.get(entry.exerciseId);
+      if (!ex) continue;
+      const sets = (entry.sets || []).filter((s) => s.done || Number(s.reps) > 0);
+      const n = Math.max(sets.length, 1);
+      for (const m of ex.primaryMuscles) vol[m] = (vol[m] || 0) + n;
+    }
+    return vol;
+  }
+
+  function weekEntries() {
+    const cutoff = Date.now() - 7 * 24 * 60 * 60 * 1000;
+    const entries = [];
+    for (const w of state.store.workouts) {
+      if (new Date(w.finishedAt || w.startedAt).getTime() >= cutoff) entries.push(...(w.exercises || []));
+    }
+    entries.push(...state.store.draft.exercises);
+    return entries;
   }
 
   function renderLog() {
@@ -470,7 +267,7 @@ import { getViewer } from "./viewer.js";
     const list = $("draft-list");
     list.innerHTML = "";
     if (!draft.exercises.length) {
-      list.innerHTML = `<div class="empty">No exercises yet. Search or tap a muscle, then add it here.</div>`;
+      list.innerHTML = `<div class="empty">No exercises yet. Tap a muscle, open a demo, then add it here.</div>`;
     }
     draft.exercises.forEach((entry, idx) => {
       const card = document.createElement("div");
@@ -530,6 +327,7 @@ import { getViewer } from "./viewer.js";
     hist.innerHTML = "";
     if (!state.store.workouts.length) {
       hist.innerHTML = `<div class="empty">Saved workouts will show up here.</div>`;
+      return;
     }
     for (const w of state.store.workouts) {
       const card = document.createElement("div");
@@ -572,124 +370,27 @@ import { getViewer } from "./viewer.js";
       return;
     }
     if (!gaps.length) {
-      box.innerHTML = `<div class="empty">No major gaps in this range. Keep the balanced work going.</div>`;
+      box.innerHTML = `<div class="empty">No major gaps in this range.</div>`;
       return;
     }
     for (const m of gaps) {
       const wrap = document.createElement("div");
       wrap.className = "card";
-      wrap.innerHTML = `<strong>${labelMuscle(m)} looks light</strong><p class="muted">Try one of these to fill the gap.</p>`;
-      const suggestions = exercisesForMuscle(m, state.store.availableEquipment).slice(0, 3);
-      for (const ex of suggestions) wrap.appendChild(exerciseCard(ex));
+      wrap.innerHTML = `<strong>${labelMuscle(m)} looks light</strong>`;
+      for (const ex of exercisesForMuscle(m, "any").slice(0, 3)) wrap.appendChild(exerciseButton(ex));
       box.appendChild(wrap);
     }
   }
 
-  function openDetail(id) {
-    state.prevTab = state.tab === "detail" ? state.prevTab : state.tab;
-    state.selectedId = id;
-    state.tab = "detail";
-    render();
-  }
-
-  function renderDetail() {
-    const ex = state.byId.get(state.selectedId);
-    const root = $("detail-body");
-    if (!ex) {
-      root.innerHTML = `<div class="empty">Exercise not found.</div>`;
-      return;
-    }
-    const alts = alternativesFor(ex, state.altEquipment);
-    root.innerHTML = `
-      <h2>${escapeHtml(ex.name)}</h2>
-      <div class="meta">
-        <span class="pill">${escapeHtml(ex.equipment)}</span>
-        <span class="pill">${escapeHtml(ex.level || "")}</span>
-        <span class="pill">${escapeHtml(ex.mechanic || "")}</span>
-        <span class="pill">${escapeHtml(ex.pattern || "")}</span>
-        <span class="pill">${escapeHtml(ex.force || "")}</span>
-      </div>
-      <div class="seg" style="margin-top:12px">
-        <button type="button" class="seg-btn active" data-detail-view="front">Front</button>
-        <button type="button" class="seg-btn" data-detail-view="back">Back</button>
-      </div>
-      <div id="detail-map" class="map-wrap"></div>
-      <p class="demo-caption">Watch the rep. Highlighted muscles are the ones doing the work. Drag to rotate.</p>
-      <div class="legend">
-        <span><i class="swatch" style="background:var(--primary)"></i> Primary</span>
-        <span><i class="swatch" style="background:var(--secondary)"></i> Secondary</span>
-        <span><i class="swatch" style="background:var(--stab)"></i> Stabilizer</span>
-      </div>
-      <div class="meta" style="margin-top:10px">
-        ${ex.primaryMuscles.map((m) => `<span class="pill primary">${escapeHtml(labelMuscle(m))}</span>`).join("")}
-        ${ex.secondaryMuscles.map((m) => `<span class="pill secondary">${escapeHtml(labelMuscle(m))}</span>`).join("")}
-      </div>
-      <div class="btn-row">
-        <button type="button" class="btn primary" id="add-detail">Add to workout</button>
-      </div>
-      <details class="notes">
-        <summary>Written cues</summary>
-        <ol class="steps">${(ex.instructions || []).map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>
-      </details>
-      <h2>Alternatives</h2>
-      <p class="muted">Ranked by muscle overlap. Filter by the equipment you have.</p>
-      <div class="chip-row" id="alt-equipment"></div>
-      <div id="alt-list" class="stack"></div>
-    `;
-    let view = ex.primaryMuscles.some((m) => ["lats", "mid-back", "lower-back", "rear-delts", "glutes", "hamstrings", "triceps"].includes(m))
-      ? "back"
-      : "front";
-    const paint = () => {
-      paintMap($("detail-map"), view, "roles", ex);
-      root.querySelectorAll("[data-detail-view]").forEach((b) => {
-        b.classList.toggle("active", b.getAttribute("data-detail-view") === view);
-      });
-    };
-    paint();
-    root.querySelectorAll("[data-detail-view]").forEach((b) => {
-      b.addEventListener("click", () => {
-        view = b.getAttribute("data-detail-view");
-        paint();
-      });
-    });
-    $("add-detail").addEventListener("click", () => addToDraft(ex));
-    renderChips($("alt-equipment"), state.altEquipment, (id) => {
-      state.altEquipment = id;
-      renderDetail();
-    });
-    const list = $("alt-list");
-    if (!alts.length) {
-      list.innerHTML = `<div class="empty">No close alternatives with that equipment.</div>`;
-    } else {
-      for (const row of alts) {
-        list.appendChild(
-          exerciseCard(
-            row.ex,
-            `<p class="muted">Overlap ${Math.min(100, Math.round(row.score * 100))}%</p>`
-          )
-        );
-      }
-    }
-  }
-
-  function setTab(tab) {
-    state.tab = tab;
-    render();
-    window.scrollTo(0, 0);
-  }
-
-  function render() {
+  function setView(view) {
+    state.view = view;
     document.querySelectorAll(".view").forEach((v) => {
-      v.classList.toggle("hidden", v.getAttribute("data-view") !== state.tab);
+      v.classList.toggle("hidden", v.getAttribute("data-view") !== view);
     });
-    document.querySelectorAll(".tab").forEach((b) => {
-      b.classList.toggle("active", b.getAttribute("data-tab") === state.tab);
-    });
-    if (state.tab === "find") renderFind();
-    if (state.tab === "body") renderBody();
-    if (state.tab === "log") renderLog();
-    if (state.tab === "cover") renderCover();
-    if (state.tab === "detail") renderDetail();
+    if (view === "dash") renderDash();
+    if (view === "log") renderLog();
+    if (view === "cover") renderCover();
+    window.scrollTo(0, 0);
   }
 
   function saveWorkout() {
@@ -697,12 +398,11 @@ import { getViewer } from "./viewer.js";
       toast("Add an exercise first");
       return;
     }
-    const finished = {
+    state.store.workouts.unshift({
       ...state.store.draft,
       finishedAt: new Date().toISOString(),
       name: state.store.draft.name || "Workout",
-    };
-    state.store.workouts.unshift(finished);
+    });
     state.store.draft = emptyDraft();
     saveStore();
     toast("Workout saved");
@@ -739,17 +439,13 @@ import { getViewer } from "./viewer.js";
   }
 
   function bind() {
-    $("exercise-search").addEventListener("input", (e) => {
-      state.query = e.target.value;
-      renderFind();
-    });
-    document.querySelectorAll(".tab").forEach((b) => {
-      b.addEventListener("click", () => setTab(b.getAttribute("data-tab")));
-    });
+    $("open-log").addEventListener("click", () => setView("log"));
+    $("open-cover").addEventListener("click", () => setView("cover"));
+    document.querySelectorAll("[data-back]").forEach((b) => b.addEventListener("click", () => setView("dash")));
     document.querySelectorAll("[data-body-view]").forEach((b) => {
       b.addEventListener("click", () => {
         state.bodyView = b.getAttribute("data-body-view");
-        renderBody();
+        renderDash();
       });
     });
     document.querySelectorAll("[data-cover-view]").forEach((b) => {
@@ -764,9 +460,15 @@ import { getViewer } from "./viewer.js";
         renderCover();
       });
     });
-    $("detail-back").addEventListener("click", () => setTab(state.prevTab || "find"));
+    $("demo-close").addEventListener("click", closeDemo);
+    $("demo").addEventListener("click", (e) => {
+      if (e.target === $("demo")) closeDemo();
+    });
+    $("demo-add").addEventListener("click", () => {
+      const ex = state.byId.get(state.selectedId);
+      if (ex) addToDraft(ex);
+    });
     $("save-workout").addEventListener("click", saveWorkout);
-    $("goto-find").addEventListener("click", () => setTab("find"));
     $("clear-draft").addEventListener("click", () => {
       state.store.draft = emptyDraft();
       saveStore();
@@ -783,15 +485,14 @@ import { getViewer } from "./viewer.js";
   async function init() {
     bind();
     try {
-      const res = await fetch("exercises.json");
+      const res = await fetch("demos.json");
       if (!res.ok) throw new Error("Could not load exercises");
       const data = await res.json();
       state.exercises = data.exercises || [];
       state.byId = new Map(state.exercises.map((ex) => [ex.id, ex]));
-      $("find-status").textContent = `${state.exercises.length} exercises · type to search`;
-      render();
+      setView("dash");
     } catch (err) {
-      $("find-status").textContent = err instanceof Error ? err.message : "Failed to load exercises";
+      $("exercise-list").innerHTML = `<div class="empty">${escapeHtml(err instanceof Error ? err.message : "Failed to load exercises")}</div>`;
     }
   }
 

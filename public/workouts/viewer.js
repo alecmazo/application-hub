@@ -2,7 +2,6 @@ import * as THREE from "./vendor/three.module.js";
 import { GLTFLoader } from "./vendor/loaders/GLTFLoader.js";
 import { OrbitControls } from "./vendor/controls/OrbitControls.js";
 import { MeshoptDecoder } from "./vendor/libs/meshopt_decoder.module.js";
-import { clipForExercise, sampleClip } from "./animations.js";
 
 const MUSCLE_INDEX = {
   none: 0,
@@ -53,7 +52,6 @@ class MuscleViewer {
     this.hoverMuscle = null;
     this.exercise = null;
     this.heat = null;
-    this.demo = false;
     this.clock = new THREE.Clock();
     this.highlight = new Float32Array(20);
     this.targetHighlight = new Float32Array(20);
@@ -62,7 +60,6 @@ class MuscleViewer {
     this.rest = {};
     this.model = null;
     this.mesh = null;
-    this.clip = null;
     this.yaw = 0;
     this.targetYaw = 0;
     this.raf = 0;
@@ -154,7 +151,7 @@ class MuscleViewer {
     if (!this.mesh) throw new Error("Body mesh missing");
     this.prepareMesh();
     this.model.position.y = 0;
-    this.frameModel(true);
+    this.frameModel();
     this.camera.position.set(0, 0.95, 3.4);
   }
 
@@ -253,30 +250,24 @@ class MuscleViewer {
 
   showBrowse(selectedMuscle) {
     this.mode = "browse";
-    this.demo = false;
     this.exercise = null;
-    this.clip = null;
     this.heat = null;
     this.selectedMuscle = selectedMuscle;
     this.resetPose();
     this.computeTargets();
   }
 
-  showRoles(exercise, demo = false) {
+  showRoles(exercise) {
     this.mode = "roles";
     this.exercise = exercise;
-    this.demo = demo;
     this.heat = null;
     this.selectedMuscle = null;
-    this.clip = demo ? clipForExercise(exercise) : null;
-    if (!demo) this.resetPose();
+    this.resetPose();
     this.computeTargets();
   }
 
   showHeat(heat) {
     this.mode = "heat";
-    this.demo = false;
-    this.clip = null;
     this.exercise = null;
     this.heat = heat || {};
     this.resetPose();
@@ -308,30 +299,8 @@ class MuscleViewer {
     }
   }
 
-  applyPose(pose) {
-    this.resetPose();
-    const root = pose.root || {};
-    if (root.lie) {
-      this.model.rotation.x = root.prone ? -Math.PI / 2 : Math.PI / 2;
-      this.model.position.y = 0.28;
-      this.model.position.z = 0.15;
-    }
-    this.model.position.x += root.x || 0;
-    this.model.position.y += root.y || 0;
-    this.model.position.z += root.z || 0;
-    const euler = new THREE.Euler();
-    const q = new THREE.Quaternion();
-    for (const [name, rot] of Object.entries(pose.bones || {})) {
-      const bone = this.bones[name];
-      if (!bone || !this.rest[name]) continue;
-      euler.set(rot[0], rot[1], rot[2]);
-      q.setFromEuler(euler);
-      bone.quaternion.copy(this.rest[name]).multiply(q);
-    }
-  }
-
   onPointer(event, pick) {
-    if (!this.mesh || this.demo) return;
+    if (!this.mesh) return;
     const rect = this.canvas.getBoundingClientRect();
     this.pointer.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
     this.pointer.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
@@ -352,29 +321,18 @@ class MuscleViewer {
     }
   }
 
-  frameModel(demo) {
+  frameModel() {
     if (!this.model) return;
     const box = new THREE.Box3().setFromObject(this.model);
     const center = box.getCenter(new THREE.Vector3());
-    const size = box.getSize(new THREE.Vector3());
-    const radius = Math.max(size.x, size.y, size.z) * 0.72;
-    this.controls.target.lerp(center, 0.18);
-    const dist = Math.max(2.2, radius * 2.35);
-    const lying = Math.abs(this.model.rotation.x) > 1;
-    const desired = lying
-      ? new THREE.Vector3(center.x + 1.6, center.y + 3.4, center.z + 2.4)
-      : new THREE.Vector3(center.x, center.y + 0.08, center.z + Math.max(dist, 3.6));
-    if (demo) {
-      if (lying) this.camera.position.copy(desired);
-      else this.camera.position.lerp(desired, 0.16);
-    }
+    this.controls.target.copy(center);
     this.camera.lookAt(this.controls.target);
   }
 
   resize() {
     if (!this.container || !this.renderer) return;
     const w = Math.max(280, this.container.clientWidth || 320);
-    const h = Math.max(320, Math.min(560, Math.round(w * 1.15)));
+    const h = Math.max(300, Math.min(520, Math.round(w * 1.05)));
     this.renderer.setSize(w, h, false);
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
@@ -390,10 +348,7 @@ class MuscleViewer {
       for (let i = 0; i < this.highlight.length; i++) {
         this.highlight[i] += (this.targetHighlight[i] - this.highlight[i]) * (1 - Math.exp(-dt * 10));
       }
-      if (this.demo && this.clip) {
-        this.applyPose(sampleClip(this.clip, this.clock.elapsedTime));
-        this.frameModel(true);
-      } else if (this.model) {
+      if (this.model) {
         this.model.rotation.y = this.yaw;
       }
       if (this.shader) {

@@ -26,7 +26,43 @@ body {
   font: 16px/1.45 "Avenir Next", "Segoe UI", system-ui, sans-serif;
   background: var(--bg);
   color: var(--text);
-  padding-bottom: calc(var(--nav-h) + var(--safe-b) + 28px);
+  padding-bottom: calc(var(--safe-b) + 28px);
+}
+body.modal-open { overflow: hidden; }
+.menu { display: flex; gap: 8px; }
+.demo-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 7, 6, 0.72);
+  z-index: 20;
+  overflow: auto;
+  padding: 12px 12px calc(18px + var(--safe-b));
+}
+.demo-sheet {
+  width: min(720px, 100%);
+  margin: 0 auto;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 12px;
+}
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: 14px;
+  overflow: hidden;
+  margin: 8px 0 12px;
+}
+.video-frame iframe,
+.video-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: cover;
 }
 a { color: var(--accent); }
 .skip {
@@ -95,7 +131,9 @@ h2 { margin: 18px 0 10px; font-size: 1.15rem; }
   overflow-x: auto;
   padding: 10px 0 4px;
   -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
 }
+.chip-row::-webkit-scrollbar { display: none; }
 .chip, .seg-btn, .tab, .btn, .back-link {
   min-height: var(--tap);
   border-radius: 999px;
