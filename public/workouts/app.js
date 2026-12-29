@@ -1,3 +1,5 @@
+import { getViewer } from "./viewer.js";
+
 (() => {
   const STORAGE_KEY = "muscle-map-v1";
   const MUSCLE_LABEL = {
@@ -345,86 +347,21 @@
     return 4;
   }
 
-  function svgBody(view) {
-    if (view === "back") {
-      return `
-        <svg viewBox="0 0 240 500" role="img" aria-label="Back muscle map">
-          <ellipse class="sil" cx="120" cy="38" rx="24" ry="28"/>
-          <path class="sil" d="M108 64 h24 v18 h-24 z"/>
-          <path class="sil" d="M78 86 c-8 8-16 18-18 34 l8 86 c2 18 10 30 22 36 h60 c12-6 20-18 22-36 l8-86 c-2-16-10-26-18-34 z"/>
-          <path class="sil" d="M78 92 c-22 8-34 28-32 52 l10 70 c2 10 10 16 18 12 l8-46 z"/>
-          <path class="sil" d="M162 92 c22 8 34 28 32 52 l-10 70 c-2 10-10 16-18 12 l-8-46 z"/>
-          <path class="sil" d="M86 248 c-4 40-6 86-4 128 h28 c2-42 2-86 0-128 z"/>
-          <path class="sil" d="M126 248 c-2 42-2 86 0 128 h28 c2-42 0-86-4-128 z"/>
-          ${muscle("traps", "M92 78 h56 l-10 34 h-36 z")}
-          ${muscle("rear-delts", "M70 90 a16 14 0 1 0 0.1 0 M170 90 a16 14 0 1 0 0.1 0")}
-          ${muscle("mid-back", "M96 112 h48 v40 h-48 z")}
-          ${muscle("lats", "M78 118 c-8 18-8 40 2 58 h18 v-62 z M162 118 c8 18 8 40-2 58 h-18 v-62 z")}
-          ${muscle("lower-back", "M98 154 h44 v30 h-44 z")}
-          ${muscle("triceps", "M50 118 h20 v58 h-20 z M170 118 h20 v58 h-20 z")}
-          ${muscle("forearms", "M46 178 h18 v46 h-18 z M176 178 h18 v46 h-18 z")}
-          ${muscle("glutes", "M86 198 h68 v40 h-68 z")}
-          ${muscle("abductors", "M74 206 h14 v32 h-14 z M152 206 h14 v32 h-14 z")}
-          ${muscle("hamstrings", "M88 242 h26 v86 h-26 z M126 242 h26 v86 h-26 z")}
-          ${muscle("calves", "M90 334 h22 v58 h-22 z M128 334 h22 v58 h-22 z")}
-        </svg>`;
-    }
-    return `
-      <svg viewBox="0 0 240 500" role="img" aria-label="Front muscle map">
-        <ellipse class="sil" cx="120" cy="38" rx="24" ry="28"/>
-        <path class="sil" d="M108 64 h24 v18 h-24 z"/>
-        <path class="sil" d="M78 86 c-8 8-16 18-18 34 l8 86 c2 18 10 30 22 36 h60 c12-6 20-18 22-36 l8-86 c-2-16-10-26-18-34 z"/>
-        <path class="sil" d="M78 92 c-22 8-34 28-32 52 l10 70 c2 10 10 16 18 12 l8-46 z"/>
-        <path class="sil" d="M162 92 c22 8 34 28 32 52 l-10 70 c-2 10-10 16-18 12 l-8-46 z"/>
-        <path class="sil" d="M86 248 c-4 40-6 86-4 128 h28 c2-42 2-86 0-128 z"/>
-        <path class="sil" d="M126 248 c-2 42-2 86 0 128 h28 c2-42 0-86-4-128 z"/>
-        ${muscle("neck", "M108 64 h24 v16 h-24 z")}
-        ${muscle("traps", "M90 78 h60 l-12 18 h-36 z")}
-        ${muscle("side-delts", "M68 90 a16 14 0 1 0 0.1 0 M172 90 a16 14 0 1 0 0.1 0")}
-        ${muscle("front-delts", "M86 92 h20 v24 h-20 z M134 92 h20 v24 h-20 z")}
-          ${muscle("chest", "M86 116 h68 v36 h-68 z")}
-        ${muscle("biceps", "M50 118 h20 v56 h-20 z M170 118 h20 v56 h-20 z")}
-        ${muscle("forearms", "M46 176 h18 v48 h-18 z M176 176 h18 v48 h-18 z")}
-        ${muscle("abs", "M98 154 h44 v58 h-44 z")}
-        ${muscle("adductors", "M104 236 h32 v40 h-32 z")}
-        ${muscle("quads", "M86 242 h28 v90 h-28 z M126 242 h28 v90 h-28 z")}
-        ${muscle("calves", "M90 338 h22 v56 h-22 z M128 338 h22 v56 h-22 z")}
-      </svg>`;
-  }
-
-  function muscle(id, d) {
-    const parts = d.split(/(?=M)/).map((part) => part.trim()).filter(Boolean);
-    return parts
-      .map(
-        (part) =>
-          `<g class="muscle" data-muscle="${id}" tabindex="0" role="button" aria-label="${labelMuscle(id)}"><path class="hit" d="${part}"></path></g>`
-      )
-      .join("");
-  }
-
   function paintMap(container, view, mode, payload) {
-    container.innerHTML = svgBody(view);
-    container.querySelectorAll(".muscle").forEach((g) => {
-      const id = g.getAttribute("data-muscle");
-      g.classList.remove("primary", "secondary", "stab", "selected", "heat-0", "heat-1", "heat-2", "heat-3", "heat-4");
-      if (mode === "roles" && payload) {
-        if (payload.primaryMuscles.includes(id)) g.classList.add("primary");
-        else if (payload.secondaryMuscles.includes(id)) g.classList.add("secondary");
-        else if ((payload.stabilizers || []).includes(id)) g.classList.add("stab");
-      } else if (mode === "heat" && payload) {
-        const max = Math.max(0, ...Object.values(payload));
-        g.classList.add("heat-" + heatLevel(payload[id] || 0, max));
-      }
-      if (state.selectedMuscle === id && mode === "browse") g.classList.add("selected");
-      const pick = () => onMuscleTap(id, mode);
-      g.addEventListener("click", pick);
-      g.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          pick();
-        }
+    const viewer = getViewer();
+    void viewer
+      .mount(container, {
+        onPick: (id) => onMuscleTap(id, mode === "roles" ? "browse" : mode),
+      })
+      .then(() => {
+        viewer.setView(view);
+        if (mode === "roles") viewer.showRoles(payload, container.id === "detail-map");
+        else if (mode === "heat") viewer.showHeat(payload);
+        else viewer.showBrowse(state.selectedMuscle);
+      })
+      .catch((err) => {
+        container.innerHTML = `<div class="empty">${escapeHtml(err instanceof Error ? err.message : "Could not load the body")}</div>`;
       });
-    });
   }
 
   function onMuscleTap(id, mode) {
@@ -677,22 +614,23 @@
         <button type="button" class="seg-btn" data-detail-view="back">Back</button>
       </div>
       <div id="detail-map" class="map-wrap"></div>
+      <p class="demo-caption">Watch the rep. Highlighted muscles are the ones doing the work. Drag to rotate.</p>
       <div class="legend">
         <span><i class="swatch" style="background:var(--primary)"></i> Primary</span>
         <span><i class="swatch" style="background:var(--secondary)"></i> Secondary</span>
         <span><i class="swatch" style="background:var(--stab)"></i> Stabilizer</span>
       </div>
-      <h2>Muscles worked</h2>
-      <div class="meta">
-        ${ex.primaryMuscles.map((m) => `<span class="pill primary">Primary · ${escapeHtml(labelMuscle(m))}</span>`).join("")}
-        ${ex.secondaryMuscles.map((m) => `<span class="pill secondary">Secondary · ${escapeHtml(labelMuscle(m))}</span>`).join("")}
-        ${(ex.stabilizers || []).map((m) => `<span class="pill stab">Stabilizer · ${escapeHtml(labelMuscle(m))}</span>`).join("")}
+      <div class="meta" style="margin-top:10px">
+        ${ex.primaryMuscles.map((m) => `<span class="pill primary">${escapeHtml(labelMuscle(m))}</span>`).join("")}
+        ${ex.secondaryMuscles.map((m) => `<span class="pill secondary">${escapeHtml(labelMuscle(m))}</span>`).join("")}
       </div>
       <div class="btn-row">
         <button type="button" class="btn primary" id="add-detail">Add to workout</button>
       </div>
-      <h2>How to do it</h2>
-      <ol class="steps">${(ex.instructions || []).map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>
+      <details class="notes">
+        <summary>Written cues</summary>
+        <ol class="steps">${(ex.instructions || []).map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>
+      </details>
       <h2>Alternatives</h2>
       <p class="muted">Ranked by muscle overlap. Filter by the equipment you have.</p>
       <div class="chip-row" id="alt-equipment"></div>
