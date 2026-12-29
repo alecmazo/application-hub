@@ -52,7 +52,6 @@ class MuscleViewer {
     this.hoverMuscle = null;
     this.exercise = null;
     this.heat = null;
-    this.demo = false;
     this.clock = new THREE.Clock();
     this.highlight = new Float32Array(20);
     this.targetHighlight = new Float32Array(20);
@@ -61,7 +60,6 @@ class MuscleViewer {
     this.rest = {};
     this.model = null;
     this.mesh = null;
-    this.clip = null;
     this.yaw = 0;
     this.targetYaw = 0;
     this.raf = 0;
@@ -153,64 +151,8 @@ class MuscleViewer {
     if (!this.mesh) throw new Error("Body mesh missing");
     this.prepareMesh();
     this.model.position.y = 0;
-    this.frameModel(true);
+    this.frameModel();
     this.camera.position.set(0, 0.95, 3.4);
-    this.createProps();
-  }
-
-  createProps() {
-    const metal = new THREE.MeshStandardMaterial({ color: "#c5c0b6", metalness: 0.7, roughness: 0.35 });
-    const plate = new THREE.MeshStandardMaterial({ color: "#2c2a28", metalness: 0.4, roughness: 0.5 });
-    this.bar = new THREE.Group();
-    const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 1.35, 12), metal);
-    shaft.rotation.z = Math.PI / 2;
-    this.bar.add(shaft);
-    for (const x of [-0.58, 0.58]) {
-      const p = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.05, 16), plate);
-      p.rotation.z = Math.PI / 2;
-      p.position.x = x;
-      this.bar.add(p);
-    }
-    this.bar.visible = false;
-    this.scene.add(this.bar);
-    this.bells = [0, 1].map(() => {
-      const g = new THREE.Group();
-      const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 0.16, 10), metal);
-      handle.rotation.z = Math.PI / 2;
-      g.add(handle);
-      for (const x of [-0.09, 0.09]) {
-        const head = new THREE.Mesh(new THREE.SphereGeometry(0.045, 12, 10), plate);
-        head.position.x = x;
-        g.add(head);
-      }
-      g.visible = false;
-      this.scene.add(g);
-      return g;
-    });
-  }
-
-  updateProps(prop) {
-    if (!this.bar) return;
-    const left = this.bones.LeftHand;
-    const right = this.bones.RightHand;
-    if (!left || !right) return;
-    const lp = new THREE.Vector3();
-    const rp = new THREE.Vector3();
-    left.getWorldPosition(lp);
-    right.getWorldPosition(rp);
-    this.bar.visible = prop === "bar";
-    this.bells.forEach((b) => {
-      b.visible = prop === "dumbbells";
-    });
-    if (prop === "bar") {
-      const mid = lp.clone().add(rp).multiplyScalar(0.5);
-      this.bar.position.copy(mid);
-      this.bar.lookAt(rp);
-      this.bar.rotateY(Math.PI / 2);
-    } else if (prop === "dumbbells") {
-      this.bells[0].position.copy(lp);
-      this.bells[1].position.copy(rp);
-    }
   }
 
   prepareMesh() {
@@ -308,32 +250,24 @@ class MuscleViewer {
 
   showBrowse(selectedMuscle) {
     this.mode = "browse";
-    this.demo = false;
     this.exercise = null;
-    this.clip = null;
     this.heat = null;
     this.selectedMuscle = selectedMuscle;
     this.resetPose();
-    this.updateProps(null);
     this.computeTargets();
   }
 
   showRoles(exercise) {
     this.mode = "roles";
     this.exercise = exercise;
-    this.demo = false;
     this.heat = null;
     this.selectedMuscle = null;
-    this.clip = null;
     this.resetPose();
-    this.updateProps(null);
     this.computeTargets();
   }
 
   showHeat(heat) {
     this.mode = "heat";
-    this.demo = false;
-    this.clip = null;
     this.exercise = null;
     this.heat = heat || {};
     this.resetPose();
@@ -365,29 +299,8 @@ class MuscleViewer {
     }
   }
 
-  applyPose(pose) {
-    this.resetPose();
-    const root = pose.root || {};
-    if (root.lie) {
-      this.model.rotation.x = root.prone ? -Math.PI / 2 : Math.PI / 2;
-      this.model.position.y = 0.35;
-    }
-    this.model.position.x += root.x || 0;
-    this.model.position.y += root.y || 0;
-    this.model.position.z += root.z || 0;
-    const euler = new THREE.Euler();
-    const q = new THREE.Quaternion();
-    for (const [name, rot] of Object.entries(pose.bones || {})) {
-      const bone = this.bones[name];
-      if (!bone || !this.rest[name]) continue;
-      euler.set(rot[0], rot[1], rot[2]);
-      q.setFromEuler(euler);
-      bone.quaternion.copy(this.rest[name]).multiply(q);
-    }
-  }
-
   onPointer(event, pick) {
-    if (!this.mesh || this.demo) return;
+    if (!this.mesh) return;
     const rect = this.canvas.getBoundingClientRect();
     this.pointer.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
     this.pointer.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
@@ -408,20 +321,11 @@ class MuscleViewer {
     }
   }
 
-  frameModel(demo) {
+  frameModel() {
     if (!this.model) return;
     const box = new THREE.Box3().setFromObject(this.model);
     const center = box.getCenter(new THREE.Vector3());
-    const size = box.getSize(new THREE.Vector3());
-    const radius = Math.max(size.x, size.y, size.z) * 0.72;
-    this.controls.target.lerp(center, 0.18);
-    const dist = Math.max(2.2, radius * 2.35);
-    const fit = Math.max(3.6, radius * 2.9);
-    const side = this.clip?.camera === "side";
-    const desired = side
-      ? new THREE.Vector3(center.x + fit, center.y + 0.15, center.z + 0.2)
-      : new THREE.Vector3(center.x, center.y + 0.05, center.z + fit);
-    if (demo) this.camera.position.lerp(desired, 0.22);
+    this.controls.target.copy(center);
     this.camera.lookAt(this.controls.target);
   }
 
@@ -446,7 +350,6 @@ class MuscleViewer {
       }
       if (this.model) {
         this.model.rotation.y = this.yaw;
-        this.updateProps(null);
       }
       if (this.shader) {
         this.shader.uniforms.uSelectedId.value = MUSCLE_INDEX[this.selectedMuscle] || 0;
