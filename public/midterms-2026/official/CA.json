@@ -1,1111 +1,1111 @@
 {
-  "source": "California Secretary of State",
-  "url": "https://media.sos.ca.gov/media/governor.json",
-  "as_of": "November 7, 2026, 5:48 p.m. PT",
+  "source": "California Secretary of State, Statement of Vote, Governor by County (certified Dec. 11, 2026)",
+  "url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/20-gov.xlsx",
+  "as_of": "Certified Dec. 11, 2026",
   "race": "Governor",
   "counties": [
     {
       "county": "Alameda County",
-      "reporting": "100% (627 of 627) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 342879,
-          "pct": 80.7
+          "votes": 458735,
+          "pct": 81.0
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 82195,
-          "pct": 19.3
+          "votes": 107582,
+          "pct": 19.0
         }
       ],
-      "total": 425074
+      "total": 566317
     },
     {
       "county": "Alpine County",
-      "reporting": "100% (5 of 5) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 371,
-          "pct": 66.3
+          "votes": 411,
+          "pct": 67.2
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 189,
-          "pct": 33.8
+          "votes": 201,
+          "pct": 32.8
         }
       ],
-      "total": 560
+      "total": 612
     },
     {
       "county": "Amador County",
-      "reporting": "100% (47 of 47) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 6792,
-          "pct": 36.1
+          "votes": 6870,
+          "pct": 36.2
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 12030,
-          "pct": 63.9
+          "votes": 12107,
+          "pct": 63.8
         }
       ],
-      "total": 18822
+      "total": 18977
     },
     {
       "county": "Butte County",
-      "reporting": "100% (137 of 137) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 29406,
-          "pct": 49.8
+          "votes": 40341,
+          "pct": 50.5
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 29701,
-          "pct": 50.2
+          "votes": 39475,
+          "pct": 49.5
         }
       ],
-      "total": 59107
+      "total": 79816
     },
     {
       "county": "Calaveras County",
-      "reporting": "100% (25 of 25) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 7637,
+          "votes": 7893,
           "pct": 36.3
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 13426,
+          "votes": 13822,
           "pct": 63.7
         }
       ],
-      "total": 21063
+      "total": 21715
     },
     {
       "county": "Colusa County",
-      "reporting": "100% (19 of 19) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 1936,
-          "pct": 44.5
+          "votes": 2724,
+          "pct": 44.1
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 2413,
-          "pct": 55.5
+          "votes": 3459,
+          "pct": 55.9
         }
       ],
-      "total": 4349
+      "total": 6183
     },
     {
       "county": "Contra Costa County",
-      "reporting": "100% (951 of 951) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 258015,
-          "pct": 71.3
+          "votes": 321464,
+          "pct": 71.7
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 104033,
-          "pct": 28.7
+          "votes": 127172,
+          "pct": 28.3
         }
       ],
-      "total": 362048
+      "total": 448636
     },
     {
       "county": "Del Norte County",
-      "reporting": "100% (19 of 19) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 3256,
-          "pct": 46.0
+          "votes": 3806,
+          "pct": 44.9
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 3823,
-          "pct": 54.0
+          "votes": 4672,
+          "pct": 55.1
         }
       ],
-      "total": 7079
+      "total": 8478
     },
     {
       "county": "El Dorado County",
-      "reporting": "100% (179 of 179) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 34971,
+          "votes": 41962,
           "pct": 43.8
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 44788,
+          "votes": 53847,
           "pct": 56.2
         }
       ],
-      "total": 79759
+      "total": 95809
     },
     {
       "county": "Fresno County",
-      "reporting": "100% (396 of 396) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 89095,
-          "pct": 53.9
+          "votes": 156271,
+          "pct": 56.3
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 76157,
-          "pct": 46.1
+          "votes": 121396,
+          "pct": 43.7
         }
       ],
-      "total": 165252
+      "total": 277667
     },
     {
       "county": "Glenn County",
-      "reporting": "100% (114 of 114) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 1924,
-          "pct": 34.5
+          "votes": 3155,
+          "pct": 36.2
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 3647,
-          "pct": 65.5
+          "votes": 5559,
+          "pct": 63.8
         }
       ],
-      "total": 5571
+      "total": 8714
     },
     {
       "county": "Humboldt County",
-      "reporting": "100% (120 of 120) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 16552,
-          "pct": 65.9
+          "votes": 36692,
+          "pct": 68.0
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 8551,
-          "pct": 34.1
+          "votes": 17291,
+          "pct": 32.0
         }
       ],
-      "total": 25103
+      "total": 53983
     },
     {
       "county": "Imperial County",
-      "reporting": "100% (279 of 279) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 18701,
-          "pct": 65.6
+          "votes": 27210,
+          "pct": 65.3
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 9818,
-          "pct": 34.4
+          "votes": 14457,
+          "pct": 34.7
         }
       ],
-      "total": 28519
+      "total": 41667
     },
     {
       "county": "Inyo County",
-      "reporting": "100% (16 of 16) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 3836,
-          "pct": 52.4
+          "votes": 3968,
+          "pct": 52.8
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 3485,
-          "pct": 47.6
+          "votes": 3550,
+          "pct": 47.2
         }
       ],
-      "total": 7321
+      "total": 7518
     },
     {
       "county": "Kern County",
-      "reporting": "100% (898 of 898) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 70740,
-          "pct": 49.7
+          "votes": 121158,
+          "pct": 51.2
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 71735,
-          "pct": 50.3
+          "votes": 115632,
+          "pct": 48.8
         }
       ],
-      "total": 142475
+      "total": 236790
     },
     {
       "county": "Kings County",
-      "reporting": "100% (70 of 70) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 15379,
-          "pct": 47.0
+          "votes": 16642,
+          "pct": 47.9
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 17338,
-          "pct": 53.0
+          "votes": 18130,
+          "pct": 52.1
         }
       ],
-      "total": 32717
+      "total": 34772
     },
     {
       "county": "Lake County",
-      "reporting": "100% (37 of 37) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 4325,
-          "pct": 56.1
+          "votes": 11434,
+          "pct": 53.5
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 3382,
-          "pct": 43.9
+          "votes": 9949,
+          "pct": 46.5
         }
       ],
-      "total": 7707
+      "total": 21383
     },
     {
       "county": "Lassen County",
-      "reporting": "100% (52 of 52) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 2038,
-          "pct": 23.4
+          "votes": 2125,
+          "pct": 23.5
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 6668,
-          "pct": 76.6
+          "votes": 6899,
+          "pct": 76.5
         }
       ],
-      "total": 8706
+      "total": 9024
     },
     {
       "county": "Los Angeles County",
-      "reporting": "100% (2,853 of 2,853) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 2169409,
-          "pct": 73.0
+          "votes": 2280413,
+          "pct": 73.3
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 801163,
-          "pct": 27.0
+          "votes": 828536,
+          "pct": 26.7
         }
       ],
-      "total": 2970572
+      "total": 3108949
     },
     {
       "county": "Madera County",
-      "reporting": "100% (90 of 90) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 14203,
+          "votes": 22994,
           "pct": 48.3
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 15191,
+          "votes": 24611,
           "pct": 51.7
         }
       ],
-      "total": 29394
+      "total": 47605
     },
     {
       "county": "Marin County",
-      "reporting": "100% (128 of 128) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 54621,
-          "pct": 79.6
+          "votes": 101432,
+          "pct": 80.1
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 14019,
-          "pct": 20.4
+          "votes": 25229,
+          "pct": 19.9
         }
       ],
-      "total": 68640
+      "total": 126661
     },
     {
       "county": "Mariposa County",
-      "reporting": "100% (27 of 27) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 3137,
-          "pct": 40.9
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 4526,
-          "pct": 59.1
-        }
-      ],
-      "total": 7663
-    },
-    {
-      "county": "Mendocino County",
-      "reporting": "100% (258 of 258) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 11901,
-          "pct": 69.2
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 5296,
-          "pct": 30.8
-        }
-      ],
-      "total": 17197
-    },
-    {
-      "county": "Merced County",
-      "reporting": "100% (770 of 770) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 28681,
-          "pct": 58.0
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 20806,
-          "pct": 42.0
-        }
-      ],
-      "total": 49487
-    },
-    {
-      "county": "Modoc County",
-      "reporting": "100% (21 of 21) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 653,
-          "pct": 26.9
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 1779,
-          "pct": 73.1
-        }
-      ],
-      "total": 2432
-    },
-    {
-      "county": "Mono County",
-      "reporting": "100% (12 of 12) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 3015,
-          "pct": 61.2
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 1908,
-          "pct": 38.8
-        }
-      ],
-      "total": 4923
-    },
-    {
-      "county": "Monterey County",
-      "reporting": "100% (208 of 208) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 69765,
-          "pct": 70.1
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 29729,
-          "pct": 29.9
-        }
-      ],
-      "total": 99494
-    },
-    {
-      "county": "Napa County",
-      "reporting": "100% (147 of 147) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 16963,
-          "pct": 70.3
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 7176,
-          "pct": 29.7
-        }
-      ],
-      "total": 24139
-    },
-    {
-      "county": "Nevada County",
-      "reporting": "100% (105 of 105) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 22018,
-          "pct": 57.9
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 16023,
-          "pct": 42.1
-        }
-      ],
-      "total": 38041
-    },
-    {
-      "county": "Orange County",
-      "reporting": "100% (2,377 of 2,377) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 538293,
-          "pct": 54.2
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 454414,
-          "pct": 45.8
-        }
-      ],
-      "total": 992707
-    },
-    {
-      "county": "Placer County",
-      "reporting": "100% (325 of 325) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 66881,
-          "pct": 47.4
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 74175,
-          "pct": 52.6
-        }
-      ],
-      "total": 141056
-    },
-    {
-      "county": "Plumas County",
-      "reporting": "100% (29 of 29) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 3497,
-          "pct": 42.9
+          "votes": 3273,
+          "pct": 41.3
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
           "votes": 4652,
-          "pct": 57.1
-        }
-      ],
-      "total": 8149
-    },
-    {
-      "county": "Riverside County",
-      "reporting": "100% (1,206 of 1,206) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 273058,
-          "pct": 57.7
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 199833,
-          "pct": 42.3
-        }
-      ],
-      "total": 472891
-    },
-    {
-      "county": "Sacramento County",
-      "reporting": "100% (719 of 719) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 230528,
-          "pct": 64.8
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 125443,
-          "pct": 35.2
-        }
-      ],
-      "total": 355971
-    },
-    {
-      "county": "San Benito County",
-      "reporting": "100% (67 of 67) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 7964,
-          "pct": 61.7
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 4952,
-          "pct": 38.3
-        }
-      ],
-      "total": 12916
-    },
-    {
-      "county": "San Bernardino County",
-      "reporting": "100% (2,066 of 2,066) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 326598,
           "pct": 58.7
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 230021,
-          "pct": 41.3
         }
       ],
-      "total": 556619
+      "total": 7925
     },
     {
-      "county": "San Diego County",
-      "reporting": "100% (2,994 of 2,994) precincts reporting",
+      "county": "Mendocino County",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 536035,
-          "pct": 61.1
+          "votes": 21695,
+          "pct": 66.7
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 341840,
-          "pct": 38.9
+          "votes": 10831,
+          "pct": 33.3
         }
       ],
-      "total": 877875
+      "total": 32526
     },
     {
-      "county": "San Francisco County",
-      "reporting": "100% (514 of 514) precincts reporting",
+      "county": "Merced County",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 272047,
-          "pct": 84.6
+          "votes": 44335,
+          "pct": 59.4
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 49530,
-          "pct": 15.4
+          "votes": 30281,
+          "pct": 40.6
         }
       ],
-      "total": 321577
+      "total": 74616
     },
     {
-      "county": "San Joaquin County",
-      "reporting": "100% (335 of 335) precincts reporting",
+      "county": "Modoc County",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 96260,
-          "pct": 58.2
+          "votes": 847,
+          "pct": 26.4
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 69160,
-          "pct": 41.8
+          "votes": 2364,
+          "pct": 73.6
         }
       ],
-      "total": 165420
+      "total": 3211
     },
     {
-      "county": "San Luis Obispo County",
-      "reporting": "100% (153 of 153) precincts reporting",
+      "county": "Mono County",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 45406,
-          "pct": 57.2
+          "votes": 3181,
+          "pct": 61.8
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 34006,
-          "pct": 42.8
+          "votes": 1966,
+          "pct": 38.2
         }
       ],
-      "total": 79412
+      "total": 5147
     },
     {
-      "county": "San Mateo County",
-      "reporting": "100% (333 of 333) precincts reporting",
+      "county": "Monterey County",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 131385,
-          "pct": 74.2
+          "votes": 89698,
+          "pct": 70.8
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 45599,
-          "pct": 25.8
+          "votes": 36967,
+          "pct": 29.2
         }
       ],
-      "total": 176984
+      "total": 126665
     },
     {
-      "county": "Santa Barbara County",
-      "reporting": "100% (235 of 235) precincts reporting",
+      "county": "Napa County",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 65699,
-          "pct": 66.0
+          "votes": 39536,
+          "pct": 70.1
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 33903,
-          "pct": 34.0
+          "votes": 16883,
+          "pct": 29.9
         }
       ],
-      "total": 99602
+      "total": 56419
     },
     {
-      "county": "Santa Clara County",
-      "reporting": "100% (708 of 708) precincts reporting",
+      "county": "Nevada County",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 304554,
-          "pct": 70.6
+          "votes": 30985,
+          "pct": 57.6
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 126660,
-          "pct": 29.4
+          "votes": 22814,
+          "pct": 42.4
         }
       ],
-      "total": 431214
+      "total": 53799
     },
     {
-      "county": "Santa Cruz County",
-      "reporting": "100% (201 of 201) precincts reporting",
+      "county": "Orange County",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 77417,
-          "pct": 79.1
+          "votes": 638579,
+          "pct": 55.4
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 20468,
-          "pct": 20.9
+          "votes": 514406,
+          "pct": 44.6
         }
       ],
-      "total": 97885
+      "total": 1152985
     },
     {
-      "county": "Shasta County",
-      "reporting": "100% (68 of 68) precincts reporting",
+      "county": "Placer County",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 13629,
-          "pct": 36.4
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 23831,
-          "pct": 63.6
-        }
-      ],
-      "total": 37460
-    },
-    {
-      "county": "Sierra County",
-      "reporting": "100% (19 of 19) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 570,
-          "pct": 38.0
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 929,
-          "pct": 62.0
-        }
-      ],
-      "total": 1499
-    },
-    {
-      "county": "Siskiyou County",
-      "reporting": "100% (62 of 62) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 6760,
-          "pct": 41.4
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 9579,
-          "pct": 58.6
-        }
-      ],
-      "total": 16339
-    },
-    {
-      "county": "Solano County",
-      "reporting": "100% (196 of 196) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 93803,
-          "pct": 65.1
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 50207,
-          "pct": 34.9
-        }
-      ],
-      "total": 144010
-    },
-    {
-      "county": "Sonoma County",
-      "reporting": "100% (403 of 403) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 81217,
-          "pct": 76.0
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 25698,
-          "pct": 24.0
-        }
-      ],
-      "total": 106915
-    },
-    {
-      "county": "Stanislaus County",
-      "reporting": "100% (206 of 206) precincts reporting",
-      "candidates": [
-        {
-          "name": "Xavier Becerra",
-          "party": "Dem",
-          "votes": 52630,
-          "pct": 52.9
-        },
-        {
-          "name": "Steve Hilton",
-          "party": "Rep",
-          "votes": 46790,
+          "votes": 94831,
           "pct": 47.1
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 106642,
+          "pct": 52.9
         }
       ],
-      "total": 99420
+      "total": 201473
     },
     {
-      "county": "Sutter County",
-      "reporting": "100% (25 of 25) precincts reporting",
+      "county": "Plumas County",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 7021,
+          "votes": 3633,
           "pct": 42.7
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 9429,
+          "votes": 4881,
           "pct": 57.3
         }
       ],
-      "total": 16450
+      "total": 8514
+    },
+    {
+      "county": "Riverside County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 463320,
+          "pct": 59.1
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 321277,
+          "pct": 40.9
+        }
+      ],
+      "total": 784597
+    },
+    {
+      "county": "Sacramento County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 366903,
+          "pct": 65.3
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 195140,
+          "pct": 34.7
+        }
+      ],
+      "total": 562043
+    },
+    {
+      "county": "San Benito County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 14539,
+          "pct": 61.8
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 8978,
+          "pct": 38.2
+        }
+      ],
+      "total": 23517
+    },
+    {
+      "county": "San Bernardino County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 375655,
+          "pct": 59.7
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 253597,
+          "pct": 40.3
+        }
+      ],
+      "total": 629252
+    },
+    {
+      "county": "San Diego County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 786477,
+          "pct": 63.0
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 461611,
+          "pct": 37.0
+        }
+      ],
+      "total": 1248088
+    },
+    {
+      "county": "San Francisco County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 289001,
+          "pct": 84.7
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 52126,
+          "pct": 15.3
+        }
+      ],
+      "total": 341127
+    },
+    {
+      "county": "San Joaquin County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 128441,
+          "pct": 58.5
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 91138,
+          "pct": 41.5
+        }
+      ],
+      "total": 219579
+    },
+    {
+      "county": "San Luis Obispo County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 74413,
+          "pct": 56.9
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 56341,
+          "pct": 43.1
+        }
+      ],
+      "total": 130754
+    },
+    {
+      "county": "San Mateo County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 210714,
+          "pct": 75.7
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 67660,
+          "pct": 24.3
+        }
+      ],
+      "total": 278374
+    },
+    {
+      "county": "Santa Barbara County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 106093,
+          "pct": 66.8
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 52636,
+          "pct": 33.2
+        }
+      ],
+      "total": 158729
+    },
+    {
+      "county": "Santa Clara County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 445830,
+          "pct": 71.9
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 174444,
+          "pct": 28.1
+        }
+      ],
+      "total": 620274
+    },
+    {
+      "county": "Santa Cruz County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 93224,
+          "pct": 79.5
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 24092,
+          "pct": 20.5
+        }
+      ],
+      "total": 117316
+    },
+    {
+      "county": "Shasta County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 23094,
+          "pct": 33.6
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 45703,
+          "pct": 66.4
+        }
+      ],
+      "total": 68797
+    },
+    {
+      "county": "Sierra County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 581,
+          "pct": 38.2
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 940,
+          "pct": 61.8
+        }
+      ],
+      "total": 1521
+    },
+    {
+      "county": "Siskiyou County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 7236,
+          "pct": 41.7
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 10106,
+          "pct": 58.3
+        }
+      ],
+      "total": 17342
+    },
+    {
+      "county": "Solano County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 102822,
+          "pct": 65.5
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 54252,
+          "pct": 34.5
+        }
+      ],
+      "total": 157074
+    },
+    {
+      "county": "Sonoma County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 168124,
+          "pct": 75.4
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 54833,
+          "pct": 24.6
+        }
+      ],
+      "total": 222957
+    },
+    {
+      "county": "Stanislaus County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 86081,
+          "pct": 53.5
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 74745,
+          "pct": 46.5
+        }
+      ],
+      "total": 160826
+    },
+    {
+      "county": "Sutter County",
+      "reporting": "Certified",
+      "candidates": [
+        {
+          "name": "Xavier Becerra",
+          "party": "Dem",
+          "votes": 14047,
+          "pct": 44.2
+        },
+        {
+          "name": "Steve Hilton",
+          "party": "Rep",
+          "votes": 17750,
+          "pct": 55.8
+        }
+      ],
+      "total": 31797
     },
     {
       "county": "Tehama County",
-      "reporting": "100% (38 of 38) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 5652,
-          "pct": 33.2
+          "votes": 6893,
+          "pct": 32.0
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 11375,
-          "pct": 66.8
+          "votes": 14672,
+          "pct": 68.0
         }
       ],
-      "total": 17027
+      "total": 21565
     },
     {
       "county": "Trinity County",
-      "reporting": "100% (16 of 16) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 2107,
-          "pct": 46.9
+          "votes": 2223,
+          "pct": 47.1
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 2385,
-          "pct": 53.1
+          "votes": 2500,
+          "pct": 52.9
         }
       ],
-      "total": 4492
+      "total": 4723
     },
     {
       "county": "Tulare County",
-      "reporting": "100% (388 of 388) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 37540,
-          "pct": 48.3
+          "votes": 59013,
+          "pct": 50.3
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 40166,
-          "pct": 51.7
+          "votes": 58414,
+          "pct": 49.7
         }
       ],
-      "total": 77706
+      "total": 117427
     },
     {
       "county": "Tuolumne County",
-      "reporting": "100% (47 of 47) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 9498,
-          "pct": 40.6
+          "votes": 9769,
+          "pct": 40.7
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 13875,
-          "pct": 59.4
+          "votes": 14234,
+          "pct": 59.3
         }
       ],
-      "total": 23373
+      "total": 24003
     },
     {
       "county": "Ventura County",
-      "reporting": "100% (1,433 of 1,433) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 134897,
-          "pct": 60.7
+          "votes": 203188,
+          "pct": 61.9
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 87196,
-          "pct": 39.3
+          "votes": 125131,
+          "pct": 38.1
         }
       ],
-      "total": 222093
+      "total": 328319
     },
     {
       "county": "Yolo County",
-      "reporting": "100% (64 of 64) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 40936,
-          "pct": 73.2
+          "votes": 60099,
+          "pct": 73.1
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 15025,
-          "pct": 26.8
+          "votes": 22101,
+          "pct": 26.9
         }
       ],
-      "total": 55961
+      "total": 82200
     },
     {
       "county": "Yuba County",
-      "reporting": "100% (23 of 23) precincts reporting",
+      "reporting": "Certified",
       "candidates": [
         {
           "name": "Xavier Becerra",
           "party": "Dem",
-          "votes": 9680,
-          "pct": 42.9
+          "votes": 10794,
+          "pct": 44.0
         },
         {
           "name": "Steve Hilton",
           "party": "Rep",
-          "votes": 12889,
-          "pct": 57.1
+          "votes": 13735,
+          "pct": 56.0
         }
       ],
-      "total": 22569
+      "total": 24529
     }
   ],
-  "note": "Statewide file time. Counties below were higher than the Nov. 6 file; no county total was lower. Other counties were unchanged and were left as stored. Not certified."
+  "note": "Certified county governor votes from the Statement of Vote. Statewide totals: Xavier Becerra 8,746,867, Steve Hilton 4,574,419. Replaces the unofficial Nov. 7 county file."
 }

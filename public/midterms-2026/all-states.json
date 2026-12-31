@@ -9,7 +9,7 @@
     "2018": "https://www.fec.gov/resources/cms-content/documents/federalelections2018.pdf",
     "2022": "https://www.fec.gov/resources/cms-content/documents/federalelections2022.pdf"
   },
-  "house_2026_gap": "2026 House votes are the AP election-results file at Dec. 4, 2026, 9:17 AM PT, summed by party. Counts were not lowered unless every House district in the state is marked certified. AP called Minnesota 1 for Jake Johnson (D) at 4:54 PM PT Dec. 3. Called seats are 260 Democratic and 173 Republican, with 2 uncalled. Louisiana's 5th and 6th districts are Dec. 12 runoffs. D.C. has no voting House seat. Official ballots are a separate measure.",
+  "house_2026_gap": "2026 House votes are the AP election-results file checked Dec. 31, 12:24 PM PT, summed by party; California is the certified Secretary of State Statement of Vote, which matches AP. Counts were not lowered unless every House district in the state is marked certified. House seats are final: 260 Democratic and 175 Republican. AP called both Dec. 12 Louisiana runoffs for Republicans: Gabe Firment in the 5th District and Blake Miguez in the 6th District. House district results are marked certified in the AP file in every state except IL and KS. D.C. has no voting House seat. Official ballots are a separate measure.",
   "states": [
     {
       "code": "AL",
@@ -84,12 +84,12 @@
         "ballots": 1693621,
         "registered": 3852947,
         "turnout_pct": 43.96,
-        "certified": false,
-        "certification_date": null,
+        "certified": true,
+        "certification_date": "2026-11-23",
         "as_of": "Nov. 4, 2026, 11:16 a.m. The page does not print a time zone (9:16 a.m. PT if Central).",
         "source": "Alabama Secretary of State, unofficial statewide results",
         "url": "https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305",
-        "measure": "Total ballots cast on the unofficial statewide results page. 1,693,621 ballots, 3,852,947 registered, 43.96%, 67 of 67 counties. Last updated 11/04/2026 11:16:06 AM. The page says the results are unofficial. Replaces the governor-contest proxy."
+        "measure": "Total ballots cast on the unofficial statewide results page. 1,693,621 ballots, 3,852,947 registered, 43.96%, 67 of 67 counties. Last updated 11/04/2026 11:16:06 AM. The page says the results are unofficial. Replaces the governor-contest proxy. Marked certified on Dec. 31, 2026 because the AP election-results file marks every Alabama U.S. House, Senate and governor contest Vote Certified (checked Dec. 31, 12:24 PM PT). The ballot count itself is the earlier figure and was not changed."
       }
     },
     {
@@ -138,42 +138,42 @@
       },
       "top_2026": {
         "office": "U.S. Senate",
-        "total": 288207,
-        "percent_in": 99.0,
+        "total": 288365,
+        "percent_in": 100.0,
         "call": "E",
         "leader": "Mary Peltola",
         "party": "Dem",
-        "leader_votes": 144486,
+        "leader_votes": 144583,
         "candidates": [
           {
             "name": "Mary Peltola",
             "party": "Dem",
-            "votes": 125157
+            "votes": 144583
           },
           {
             "name": "Dan S. Sullivan",
             "party": "Rep",
-            "votes": 119357
+            "votes": 132022
           },
           {
             "name": "Gerald Heikes",
             "party": "Rep",
-            "votes": 5490
+            "votes": 6107
           },
           {
             "name": "Daniel J. Sullivan Jr.",
             "party": "UDC",
-            "votes": 4199
+            "votes": 4767
           },
           {
             "name": " Total Write-ins",
             "party": "Oth",
-            "votes": 0
+            "votes": 886
           }
         ],
-        "source": "Latest count, not certified. AP election-results file, 9:22 AM PT Nov. 19.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/senate-results",
-        "as_of": "Nov. 19, 2026, 9:22 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "U.S. Senate",
@@ -226,22 +226,22 @@
       },
       "top_2026": {
         "office": "Governor",
-        "total": 2577394,
-        "percent_in": 99,
+        "total": 2577410,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Katie Hobbs",
         "party": "Dem",
-        "leader_votes": 1434813,
+        "leader_votes": 1434824,
         "candidates": [
           {
             "name": "Katie Hobbs",
             "party": "Dem",
-            "votes": 1434813
+            "votes": 1434824
           },
           {
             "name": "Andy Biggs",
             "party": "Rep",
-            "votes": 1094388
+            "votes": 1094393
           },
           {
             "name": "Risa Lombardo",
@@ -264,9 +264,9 @@
             "votes": 11
           }
         ],
-        "source": "Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/governor-results",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "Governor",
@@ -402,41 +402,41 @@
         }
       },
       "house_2026": {
-        "dem": 8938431,
-        "rep": 3816815,
+        "dem": 8940675,
+        "rep": 3817468,
         "other": 114581,
         "districts": 52,
         "zero_districts": [],
-        "percent_in": 99.0,
+        "percent_in": 100.0,
         "percent_min": 99.0,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, Dec. 1, 2026, 9:15 AM PT, summed by party. Not certified. A party total was not lowered.",
-        "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Dec. 1, 2026, 9:15 AM PT"
+        "label": "Certified",
+        "source": "California Secretary of State Statement of Vote, certified Dec. 11, 2026, U.S. Representative by district, summed by party (DEM, REP, NPP). Matches the AP election-results file. Every U.S. House district in this state is marked certified in the AP file.",
+        "url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx",
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "Governor",
-        "total": 13277433,
+        "total": 13321286,
         "percent_in": 100.0,
         "call": "P",
         "leader": "Xavier Becerra",
         "party": "Dem",
-        "leader_votes": 8715921,
+        "leader_votes": 8746867,
         "candidates": [
           {
             "name": "Xavier Becerra",
             "party": "Dem",
-            "votes": 8715921
+            "votes": 8746867
           },
           {
             "name": "Steve Hilton",
             "party": "Rep",
-            "votes": 4561512
+            "votes": 4574419
           }
         ],
-        "source": "California Secretary of State statewide returns, November 21, 2026, 4:37 p.m. Not certified. Higher than the prior AP contest total.",
-        "url": "https://api.sos.ca.gov/returns/governor",
-        "as_of": "November 21, 2026, 4:37 p.m. PT"
+        "source": "Certified. California Secretary of State Statement of Vote, certified Dec. 11, 2026 (Governor by County, state totals).",
+        "url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/20-gov.xlsx",
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "Governor",
@@ -687,12 +687,12 @@
         "ballots": 382936,
         "registered": 810407,
         "turnout_pct": null,
-        "certified": false,
-        "certification_date": null,
+        "certified": true,
+        "certification_date": "2026-11-05",
         "as_of": "Nov. 4, 2026, 1:06 p.m., in the Nov. 9 State Board packet",
         "source": "Delaware Department of Elections",
         "url": "https://elections.delaware.gov/public/boardofelections/pdfs/BoardMeetingPacket_20261109.pdf",
-        "measure": "Voter counts by method in the department's report to the State Board of Elections. Absentee 20,634, early voting 129,584, polling place 232,718. The packet prints turnout as 47.49% of 810,407 registered voters. Not marked certified here: the packet is a recap, not a certification order."
+        "measure": "Voter counts by method in the department's report to the State Board of Elections. Absentee 20,634, early voting 129,584, polling place 232,718. The packet prints turnout as 47.49% of 810,407 registered voters. Not marked certified here: the packet is a recap, not a certification order. Marked certified on Dec. 31, 2026 because the AP election-results file marks the Delaware U.S. House and Senate contests Vote Certified (checked Dec. 31, 12:24 PM PT). The ballot count itself is the earlier figure and was not changed."
       }
     },
     {
@@ -793,39 +793,39 @@
         ],
         "percent_in": 100.0,
         "percent_min": 0,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:20 AM PT Nov. 17, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 17, 2026, 9:20 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
-        "total": 8280269,
-        "percent_in": 99,
+        "total": 8281789,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Ashley Moody",
         "party": "Rep",
-        "leader_votes": 4211455,
+        "leader_votes": 4211733,
         "candidates": [
           {
             "name": "Ashley Moody",
             "party": "Rep",
-            "votes": 4211455
+            "votes": 4211733
           },
           {
             "name": "Angie Nixon",
             "party": "Dem",
-            "votes": 3974149
+            "votes": 3975375
           },
           {
             "name": "Neil Gillespie",
             "party": "NPA",
-            "votes": 94665
+            "votes": 94681
           }
         ],
-        "source": "Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/senate-results",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "U.S. Senate",
@@ -888,22 +888,22 @@
           {
             "name": "Keisha Lance Bottoms",
             "party": "Dem",
-            "votes": 2273861
+            "votes": 2273918
           },
           {
             "name": "Rick Jackson",
             "party": "Rep",
-            "votes": 1910910
+            "votes": 1910926
           },
           {
             "name": " Total Write-ins",
             "party": "Oth",
-            "votes": 0
+            "votes": 810
           }
         ],
-        "source": "Latest count, not certified. AP election-results file, 9:16 AM PT Nov. 21.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
-        "as_of": "Nov. 21, 2026, 9:16 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "Governor",
@@ -1102,17 +1102,17 @@
         }
       },
       "house_2026": {
-        "dem": 2643638,
-        "rep": 1535229,
+        "dem": 2643646,
+        "rep": 1535231,
         "other": 21052,
         "districts": 17,
         "zero_districts": [],
         "percent_in": 98.5,
         "percent_min": 95.1,
         "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:20 AM PT Nov. 24, 2026, summed by party. A party total was not lowered unless every House district in the state is marked certified.",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Not every House district in this state is marked certified in the AP file, so no party total was lowered.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 24, 2026, 9:20 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "Governor",
@@ -1179,15 +1179,15 @@
       "house_2026": {
         "dem": 996981,
         "rep": 926535,
-        "other": 16548,
+        "other": 16557,
         "districts": 9,
         "zero_districts": [],
         "percent_in": 100.0,
         "percent_min": 100,
         "label": "Certified",
-        "source": "AP election-results file, Dec. 1, 2026, 9:15 AM PT, summed by party. Every U.S. House district in this state is marked certified. A certified total replaced the earlier count where it was lower.",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Dec. 1, 2026, 9:15 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "Secretary of State",
@@ -1260,27 +1260,32 @@
       },
       "top_2026": {
         "office": "Governor",
-        "total": 1367936,
-        "percent_in": 99,
+        "total": 1369351,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Rob Sand",
         "party": "Dem",
-        "leader_votes": 759705,
+        "leader_votes": 759570,
         "candidates": [
           {
             "name": "Rob Sand",
             "party": "Dem",
-            "votes": 759693
+            "votes": 759570
           },
           {
             "name": "Zach Lahn",
             "party": "Rep",
-            "votes": 608224
+            "votes": 608025
+          },
+          {
+            "name": " Total Write-ins",
+            "party": "Oth",
+            "votes": 1756
           }
         ],
-        "source": "Latest count, not certified. AP election-results file, 9:20 AM PT Nov. 17.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/governor-results",
-        "as_of": "Nov. 17, 2026, 9:20 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "Governor",
@@ -1420,16 +1425,16 @@
       },
       "house_2026": {
         "dem": 622448,
-        "rep": 765229,
-        "other": 34692,
+        "rep": 765230,
+        "other": 35181,
         "districts": 6,
         "zero_districts": [],
-        "percent_in": 99.0,
+        "percent_in": 100.0,
         "percent_min": 99,
-        "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
@@ -1578,27 +1583,27 @@
       },
       "top_2026": {
         "office": "Governor",
-        "total": 714017,
-        "percent_in": 97.4,
+        "total": 722667,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Hannah Pingree",
         "party": "Dem",
-        "leader_votes": 388721,
+        "leader_votes": 391364,
         "candidates": [
           {
             "name": "Hannah Pingree",
             "party": "Dem",
-            "votes": 388721
+            "votes": 391364
           },
           {
             "name": "Bobby Charles",
             "party": "Rep",
-            "votes": 267346
+            "votes": 272710
           },
           {
             "name": "Rick Bennett",
             "party": "Ind",
-            "votes": 57707
+            "votes": 58241
           },
           {
             "name": "Randy Wilcox (write-in)",
@@ -1609,11 +1614,16 @@
             "name": "John Glowa (write-in)",
             "party": "Ind",
             "votes": 57
+          },
+          {
+            "name": " Total Write-ins",
+            "party": "Oth",
+            "votes": 109
           }
         ],
-        "source": "Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/governor-results",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "Governor",
@@ -1652,17 +1662,17 @@
         }
       },
       "house_2026": {
-        "dem": 1560930,
-        "rep": 650962,
-        "other": 22273,
+        "dem": 1566918,
+        "rep": 651280,
+        "other": 29437,
         "districts": 8,
         "zero_districts": [],
-        "percent_in": 98.8,
+        "percent_in": 100.0,
         "percent_min": 80.9,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:16 AM PT Nov. 23, 2026, summed by party. A party total was not lowered unless every House district in the state is marked certified.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 23, 2026, 9:16 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "Governor",
@@ -1732,17 +1742,17 @@
         }
       },
       "house_2026": {
-        "dem": 1760716,
+        "dem": 1850587,
         "rep": 519477,
-        "other": 117902,
+        "other": 133865,
         "districts": 9,
         "zero_districts": [],
-        "percent_in": 96.3,
+        "percent_in": 100.0,
         "percent_min": 61.8,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:16 AM PT Nov. 21, 2026, summed by party. A party total was not lowered unless every House district in the state is marked certified.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 21, 2026, 9:16 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "Governor",
@@ -1821,47 +1831,52 @@
       },
       "top_2026": {
         "office": "U.S. Senate",
-        "total": 4798089,
-        "percent_in": 98.3,
+        "total": 4798403,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Abdul El-Sayed",
         "party": "Dem",
-        "leader_votes": 2520895,
+        "leader_votes": 2521908,
         "candidates": [
           {
             "name": "Abdul El-Sayed",
             "party": "Dem",
-            "votes": 2520893
+            "votes": 2521908
           },
           {
             "name": "Mike Rogers",
             "party": "Rep",
-            "votes": 2181111
+            "votes": 2180444
           },
           {
             "name": "Lydia Christensen",
             "party": "Lib",
-            "votes": 49707
+            "votes": 49699
           },
           {
             "name": "Tim Long",
             "party": "UST",
-            "votes": 26550
+            "votes": 26535
           },
           {
             "name": "Douglas Marsh",
             "party": "Grn",
-            "votes": 12564
+            "votes": 12554
           },
           {
             "name": "Walter Kristy",
             "party": "NLP",
-            "votes": 7262
+            "votes": 7253
+          },
+          {
+            "name": " Total Write-ins",
+            "party": "Oth",
+            "votes": 10
           }
         ],
-        "source": "Latest count, not certified. AP election-results file, 9:01 AM PT Nov. 14.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/senate-results",
-        "as_of": "Nov. 14, 2026, 9:01 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": null
     },
@@ -1897,56 +1912,56 @@
         }
       },
       "house_2026": {
-        "dem": 1574353,
-        "rep": 1214860,
-        "other": 27763,
+        "dem": 1575244,
+        "rep": 1214983,
+        "other": 27877,
         "districts": 8,
         "zero_districts": [],
-        "percent_in": 98.8,
+        "percent_in": 100.0,
         "percent_min": 98.6,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, Dec. 4, 2026, 9:17 AM PT, summed by party. Not certified. Democratic and Republican totals rose with the Minnesota 1 recount. The other total in the new file was lower and was not used.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Dec. 4, 2026, 9:17 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
-        "total": 2831786,
-        "percent_in": 98.9,
+        "total": 2832868,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Peggy Flanagan",
         "party": "Dem",
-        "leader_votes": 1520871,
+        "leader_votes": 1521835,
         "candidates": [
           {
             "name": "Peggy Flanagan",
             "party": "Dem",
-            "votes": 1520871
+            "votes": 1521835
           },
           {
             "name": "Michele Tafoya",
             "party": "Rep",
-            "votes": 1233467
+            "votes": 1233592
           },
           {
             "name": "Marisa Simonetti",
             "party": "Ind",
-            "votes": 41574
+            "votes": 41589
           },
           {
             "name": "Rebecca Whiting",
             "party": "Lib",
-            "votes": 32493
+            "votes": 32500
           },
           {
             "name": " Total Write-ins",
             "party": "Oth",
-            "votes": 3381
+            "votes": 3352
           }
         ],
-        "source": "Latest count, not certified. AP via NBC News. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/senate-results",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": null
     },
@@ -2057,17 +2072,17 @@
         }
       },
       "house_2026": {
-        "dem": 1008740,
-        "rep": 1023204,
-        "other": 59645,
+        "dem": 1011886,
+        "rep": 1024151,
+        "other": 59943,
         "districts": 8,
         "zero_districts": [],
-        "percent_in": 99.0,
+        "percent_in": 100.0,
         "percent_min": 99,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:20 AM PT Nov. 17, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 17, 2026, 9:20 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "Amendment 3",
@@ -2177,12 +2192,12 @@
         "ballots": 494042,
         "registered": 808879,
         "turnout_pct": 61.08,
-        "certified": false,
-        "certification_date": null,
+        "certified": true,
+        "certification_date": "2026-11-30",
         "as_of": "Nov. 20, 2026, 9:40 a.m. MT (8:40 a.m. PT)",
         "source": "Montana Secretary of State",
         "url": "https://electionresults.mt.gov/VoterTurnoutDetails.aspx",
-        "measure": "Total turnout on the state results page. Results last updated 11/20/2026 9:40:17 AM MT (8:40 AM PT). 494,042 divided by 808,879 registered voters is 61.08%. Up from 493,868. The page does not say this total is certified."
+        "measure": "Total turnout on the state results page. Results last updated 11/20/2026 9:40:17 AM MT (8:40 AM PT). 494,042 divided by 808,879 registered voters is 61.08%. Up from 493,868. The page does not say this total is certified. Marked certified on Dec. 31, 2026 because the AP election-results file marks every Montana U.S. House and Senate contest Vote Certified (checked Dec. 31, 12:24 PM PT). The ballot count itself is the earlier figure and was not changed."
       }
     },
     {
@@ -2268,12 +2283,12 @@
         "ballots": 779787,
         "registered": 1265162,
         "turnout_pct": 61.67,
-        "certified": false,
-        "certification_date": null,
+        "certified": true,
+        "certification_date": "2026-11-30",
         "as_of": "Retrieved Nov. 22, 2026, morning PT. The page does not print a clock.",
         "source": "Nebraska Secretary of State",
         "url": "https://electionresults.nebraska.gov/",
-        "measure": "Ballots cast on the state results page. The page is titled Unofficial Results. 779,787 ballots cast. The page prints 1,264,446 registered voters and 61.67% turnout. That registered figure is lower than 1,265,162 already stored, so registered voters were not lowered. Up from 767,046 ballots."
+        "measure": "Ballots cast on the state results page. The page is titled Unofficial Results. 779,787 ballots cast. The page prints 1,264,446 registered voters and 61.67% turnout. That registered figure is lower than 1,265,162 already stored, so registered voters were not lowered. Up from 767,046 ballots. Marked certified on Dec. 31, 2026 because the AP election-results file marks every Nebraska U.S. House, Senate and governor contest Vote Certified (checked Dec. 31, 12:24 PM PT). The ballot count itself is the earlier figure and was not changed."
       }
     },
     {
@@ -2322,37 +2337,37 @@
       },
       "top_2026": {
         "office": "Governor",
-        "total": 1091581,
-        "percent_in": 98.5,
+        "total": 1099014,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Aaron Ford",
         "party": "Dem",
-        "leader_votes": 563151,
+        "leader_votes": 568433,
         "candidates": [
           {
             "name": "Aaron Ford",
             "party": "Dem",
-            "votes": 562813
+            "votes": 568433
           },
           {
             "name": "Joe Lombardo",
             "party": "Rep",
-            "votes": 480143
+            "votes": 482325
           },
           {
             "name": "Danielle Ford",
             "party": "NPA",
-            "votes": 31718
+            "votes": 32028
           },
           {
             "name": " None of These Candidates",
             "party": "NPD",
-            "votes": 16051
+            "votes": 16228
           }
         ],
-        "source": "Latest count, not certified. AP election-results file, 9:01 AM PT Nov. 14.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/governor-results",
-        "as_of": "Nov. 14, 2026, 9:01 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "Governor",
@@ -2393,20 +2408,20 @@
       "house_2026": {
         "dem": 366663,
         "rep": 258760,
-        "other": 7478,
+        "other": 8248,
         "districts": 2,
         "zero_districts": [],
-        "percent_in": 99.0,
+        "percent_in": 100.0,
         "percent_min": 99,
-        "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
-        "total": 637218,
-        "percent_in": 99,
+        "total": 637980,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Chris Pappas",
         "party": "Dem",
@@ -2420,17 +2435,22 @@
           {
             "name": "John Sununu",
             "party": "Rep",
-            "votes": 268712
+            "votes": 268682
           },
           {
             "name": "Edmond Laplante",
             "party": "CST",
             "votes": 12081
+          },
+          {
+            "name": " Total Write-ins",
+            "party": "Oth",
+            "votes": 792
           }
         ],
-        "source": "Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/senate-results",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "U.S. Senate",
@@ -2469,17 +2489,17 @@
         }
       },
       "house_2026": {
-        "dem": 1877202,
-        "rep": 1030215,
-        "other": 45634,
+        "dem": 1877285,
+        "rep": 1030274,
+        "other": 45635,
         "districts": 12,
         "zero_districts": [],
-        "percent_in": 99.0,
+        "percent_in": 100.0,
         "percent_min": 95.8,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:16 AM PT Nov. 21, 2026, summed by party. A party total was not lowered unless every House district in the state is marked certified.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 21, 2026, 9:16 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
@@ -2630,17 +2650,17 @@
         }
       },
       "house_2026": {
-        "dem": 3749314,
-        "rep": 2271966,
-        "other": 40818,
+        "dem": 3878975,
+        "rep": 2310091,
+        "other": 43270,
         "districts": 26,
         "zero_districts": [],
-        "percent_in": 96.3,
+        "percent_in": 100.0,
         "percent_min": 85.9,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:21 AM PT Nov. 25, 2026, summed by party. A party total was not lowered unless every House district in the state is marked certified.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 25, 2026, 9:21 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "Governor",
@@ -2705,17 +2725,17 @@
         }
       },
       "house_2026": {
-        "dem": 2398564,
-        "rep": 1758980,
-        "other": 53055,
+        "dem": 2397783,
+        "rep": 1758700,
+        "other": 53038,
         "districts": 14,
         "zero_districts": [],
-        "percent_in": 99.0,
+        "percent_in": 100.0,
         "percent_min": 99,
-        "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
@@ -2756,12 +2776,12 @@
         "ballots": 4242667,
         "registered": 7885046,
         "turnout_pct": 53.81,
-        "certified": false,
-        "certification_date": null,
+        "certified": true,
+        "certification_date": "2026-11-24",
         "as_of": "Nov. 24, 2026, 10:14 a.m. Eastern (7:14 a.m. PT)",
         "source": "North Carolina State Board of Elections, unofficial statewide results file. The State Board met Nov. 24 to certify most contests, but this statewide row is still labeled unofficial.",
         "url": "https://er.ncsbe.gov/enr/20261103/data/county.txt",
-        "measure": "Ballots cast (bct) on the statewide row. The row is still titled 11/03/2026 UNOFFICIAL GENERAL ELECTION RESULTS - STATEWIDE. 4,242,667 ballots, 7,885,046 registered, 53.81%, precincts 2,626 of 2,626. Updated November 24, 2026, 10:14 a.m. Replaces 4,242,664."
+        "measure": "Ballots cast (bct) on the statewide row. The row is still titled 11/03/2026 UNOFFICIAL GENERAL ELECTION RESULTS - STATEWIDE. 4,242,667 ballots, 7,885,046 registered, 53.81%, precincts 2,626 of 2,626. Updated November 24, 2026, 10:14 a.m. Replaces 4,242,664. Marked certified on Dec. 31, 2026 because the AP election-results file marks every North Carolina U.S. House and Senate contest Vote Certified (checked Dec. 31, 12:24 PM PT). The ballot count itself is the earlier figure and was not changed."
       }
     },
     {
@@ -2876,51 +2896,56 @@
         }
       },
       "house_2026": {
-        "dem": 2354675,
-        "rep": 2196370,
-        "other": 53503,
+        "dem": 2373288,
+        "rep": 2205956,
+        "other": 54290,
         "districts": 15,
         "zero_districts": [],
-        "percent_in": 98.7,
+        "percent_in": 100.0,
         "percent_min": 96.6,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, Dec. 3, 2026, 9:19 AM PT, summed by party. Not certified. A party total was not lowered.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Dec. 3, 2026, 9:19 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
-        "total": 4603488,
-        "percent_in": 97.8,
+        "total": 4686101,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Sherrod Brown",
         "party": "Dem",
-        "leader_votes": 2301918,
+        "leader_votes": 2354302,
         "candidates": [
           {
             "name": "Sherrod Brown",
             "party": "Dem",
-            "votes": 2301918
+            "votes": 2354302
           },
           {
             "name": "Jon Husted",
             "party": "Rep",
-            "votes": 2078670
+            "votes": 2104029
           },
           {
             "name": "William Redpath",
             "party": "Lib",
-            "votes": 128333
+            "votes": 130892
           },
           {
             "name": "Greg Levy",
             "party": "Ind",
-            "votes": 94567
+            "votes": 96506
+          },
+          {
+            "name": " Total Write-ins",
+            "party": "Oth",
+            "votes": 372
           }
         ],
-        "source": "Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/senate-results",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "U.S. Senate",
@@ -3044,63 +3069,63 @@
         }
       },
       "house_2026": {
-        "dem": 1099604,
-        "rep": 757204,
-        "other": 21677,
+        "dem": 1154665,
+        "rep": 788134,
+        "other": 22799,
         "districts": 6,
         "zero_districts": [],
-        "percent_in": 93.9,
+        "percent_in": 100.0,
         "percent_min": 89,
-        "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "Governor",
-        "total": 1907106,
-        "percent_in": 94,
+        "total": 1993101,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Tina Kotek",
         "party": "Dem",
-        "leader_votes": 1015091,
+        "leader_votes": 1062797,
         "candidates": [
           {
             "name": "Tina Kotek",
             "party": "Dem",
-            "votes": 1015091
+            "votes": 1062797
           },
           {
             "name": "Christine Drazan",
             "party": "Rep",
-            "votes": 834774
+            "votes": 869594
           },
           {
             "name": "Brett Smith",
             "party": "PAG",
-            "votes": 54660
+            "votes": 58308
           },
           {
             "name": " Total Write-ins",
             "party": "Oth",
-            "votes": 2581
+            "votes": 2402
           }
         ],
-        "source": "Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13.",
-        "url": "https://www.nbcnews.com/politics/2026-elections/governor-results",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "source": "Certified. Oregon Secretary of State, November 3, 2026 General Election Abstract of Votes (official results). Certified Dec. 10, 2026.",
+        "url": "https://sos.oregon.gov/elections/Documents/statistics/2026-November-General-Election-Official-Results.pdf",
+        "as_of": "Certified Dec. 10, 2026"
       },
       "top_2022": null,
       "official_ballots": {
         "ballots": 2012211,
         "registered": 3109199,
         "turnout_pct": 64.72,
-        "certified": false,
-        "certification_date": null,
+        "certified": true,
+        "certification_date": "2026-12-10",
         "as_of": "Dec. 3, 2026, 9:15 AM PT",
-        "source": "Oregon Secretary of State",
-        "url": "https://results.oregonvotes.gov/",
-        "measure": "Ballots counted on the state results page. Results last updated 12/3/2026, 9:15 AM PT. The count is still 2,012,211. The page prints 3,093,038 active registered voters. The stored count of 3,109,199 was kept because it is higher. Turnout here is 2,012,211 divided by 3,109,199. The page does not say certified."
+        "source": "Oregon Secretary of State. Secretary Tobias Read certified the Nov. 3, 2026 general election on Dec. 10, 2026. The release says more than 2 million Oregonians voted and does not print an exact total.",
+        "url": "https://content.govdelivery.com/accounts/ORSOS/bulletins/435c99d",
+        "measure": "Ballots counted on the state results page. Results last updated 12/3/2026, 9:15 AM PT. The count is still 2,012,211. The page prints 3,093,038 active registered voters. The stored count of 3,109,199 was kept because it is higher. Turnout here is 2,012,211 divided by 3,109,199. Certified Dec. 10, 2026 by the Secretary of State. The certification release does not print an exact ballot total, so the Dec. 3 count of 2,012,211 is kept and marked certified."
       }
     },
     {
@@ -3135,46 +3160,46 @@
         }
       },
       "house_2026": {
-        "dem": 2832605,
-        "rep": 2148719,
+        "dem": 2832651,
+        "rep": 2148885,
         "other": 17628,
         "districts": 17,
         "zero_districts": [],
-        "percent_in": 99.0,
+        "percent_in": 100.0,
         "percent_min": 99,
-        "label": "Latest count, not certified",
-        "source": "AP election-results file, 9:16 AM PT Nov. 23, 2026, summed by party. A party total was not lowered unless every House district in the state is marked certified.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 23, 2026, 9:16 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "Governor",
-        "total": 5019124,
-        "percent_in": 99,
+        "total": 5019335,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Josh Shapiro",
         "party": "Dem",
-        "leader_votes": 3039780,
+        "leader_votes": 3039839,
         "candidates": [
           {
             "name": "Josh Shapiro",
             "party": "Dem",
-            "votes": 3025761
+            "votes": 3039839
           },
           {
             "name": "Stacy Garrity",
             "party": "Rep",
-            "votes": 1912496
+            "votes": 1914502
           },
           {
             "name": "Ken Krawchuk",
             "party": "Lib",
-            "votes": 64814
+            "votes": 64994
           }
         ],
-        "source": "Latest count, not certified. AP election-results file, 9:16 AM PT Nov. 23.",
+        "source": "Certified. AP election-results file, contest marked Vote Certified, checked Dec. 31, 12:24 PM PT.",
         "url": "https://www.nbcnews.com/politics/2026-elections/governor-results",
-        "as_of": "Nov. 23, 2026, 9:16 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "Governor",
@@ -3430,12 +3455,12 @@
         "ballots": 310298,
         "registered": 628563,
         "turnout_pct": 49.37,
-        "certified": false,
-        "certification_date": null,
+        "certified": true,
+        "certification_date": "2026-11-10",
         "as_of": "Retrieved Nov. 12, 2026, morning PT. The page does not print a clock.",
         "source": "South Dakota Secretary of State",
         "url": "https://electionresults.sd.gov/default.aspx",
-        "measure": "Ballots cast on the state results page. The page is titled Unofficial Results. 49.37% is 310,298 divided by 628,563 registered voters."
+        "measure": "Ballots cast on the state results page. The page is titled Unofficial Results. 49.37% is 310,298 divided by 628,563 registered voters. Marked certified on Dec. 31, 2026 because the AP election-results file marks every South Dakota U.S. House, Senate and governor contest Vote Certified (checked Dec. 31, 12:24 PM PT). The ballot count itself is the earlier figure and was not changed."
       }
     },
     {
@@ -3605,46 +3630,51 @@
         }
       },
       "house_2026": {
-        "dem": 5147948,
-        "rep": 4591960,
-        "other": 43622,
+        "dem": 5169219,
+        "rep": 4606430,
+        "other": 43809,
         "districts": 38,
         "zero_districts": [],
-        "percent_in": 99.0,
+        "percent_in": 100.0,
         "percent_min": 97.7,
-        "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "Governor",
-        "total": 9906820,
-        "percent_in": 99,
+        "total": 9946696,
+        "percent_in": 100.0,
         "call": "P",
         "leader": "Gina Hinojosa",
         "party": "Dem",
-        "leader_votes": 5232690,
+        "leader_votes": 5253023,
         "candidates": [
           {
             "name": "Gina Hinojosa",
             "party": "Dem",
-            "votes": 5232690
+            "votes": 5253023
           },
           {
             "name": "Greg Abbott",
             "party": "Rep",
-            "votes": 4525990
+            "votes": 4540462
           },
           {
             "name": "Pat Dixon",
             "party": "Lib",
-            "votes": 148140
+            "votes": 148618
+          },
+          {
+            "name": " Total Write-ins",
+            "party": "Oth",
+            "votes": 4593
           }
         ],
-        "source": "Latest count, not certified. AP via NBC News, 8:57 AM PT Nov. 12. | Latest count, not certified. AP election-results file, 9:03 AM PT Nov. 13.",
-        "url": "https://www.nbcnews.com/politics/2026-elections/governor-results",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "source": "Certified. Texas Secretary of State official canvass, certified by the governor Dec. 4, 2026. Same totals as the AP election-results file, contest marked Vote Certified.",
+        "url": "https://www.sos.texas.gov/sites/default/files/form-library/documents/governor-statement-of-canvass-nov-3-2026-general-elec.pdf",
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2022": {
         "office": "Governor",
@@ -3839,17 +3869,17 @@
         }
       },
       "house_2026": {
-        "dem": 2141172,
-        "rep": 1433701,
-        "other": 60311,
+        "dem": 2156844,
+        "rep": 1436524,
+        "other": 61053,
         "districts": 11,
         "zero_districts": [],
-        "percent_in": 98.9,
+        "percent_in": 100.0,
         "percent_min": 98.4,
-        "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
@@ -3999,12 +4029,12 @@
         "other": 6921,
         "districts": 2,
         "zero_districts": [],
-        "percent_in": 99.0,
+        "percent_in": 100.0,
         "percent_min": 99,
-        "label": "Latest count, not certified",
-        "source": "AP House results file, 9:03 AM PT Nov. 13, 2026, summed by party. Not certified. A party total was not lowered when the new figure was lower.",
+        "label": "Certified",
+        "source": "AP election-results file, checked Dec. 31, 12:24 PM PT, summed by party. Every U.S. House district in this state is marked certified in the AP file.",
         "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-        "as_of": "Nov. 13, 2026, 9:03 AM PT"
+        "as_of": "Dec. 31, 12:24 PM PT"
       },
       "top_2026": {
         "office": "U.S. Senate",
@@ -4040,12 +4070,12 @@
         "ballots": 463912,
         "registered": 1210385,
         "turnout_pct": 38.33,
-        "certified": false,
+        "certified": true,
         "certification_date": null,
         "as_of": "Nov. 6, 2026 announcement",
         "source": "West Virginia Secretary of State",
         "url": "https://sos.wv.gov/article/wv-secretary-state-kris-warner-announces-canvassing-will-start-monday-november-9",
-        "measure": "Preliminary ballots cast. Canvassing starts Nov. 9. Not a certified total."
+        "measure": "Preliminary ballots cast. Canvassing starts Nov. 9. Not a certified total. Marked certified on Dec. 31, 2026 because the AP election-results file marks every West Virginia U.S. House and Senate contest Vote Certified (checked Dec. 31, 12:24 PM PT). The ballot count itself is the earlier figure and was not changed."
       }
     },
     {
@@ -4750,9 +4780,9 @@
     }
   ],
   "house_2026_source": {
-    "label": "Latest count, not certified",
-    "source": "Associated Press election-results file",
+    "label": "Certified in every state except IL and KS",
+    "source": "Associated Press election-results file; California from the Secretary of State Statement of Vote",
     "url": "https://apnews.com/projects/elections-2026/united-states-results/us-house-results/",
-    "as_of": "Dec. 4, 2026, 9:17 AM PT"
+    "as_of": "Dec. 31, 12:24 PM PT"
   }
 }
