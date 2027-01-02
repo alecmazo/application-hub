@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0c1210" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
+  <meta name="description" content="San Rafael home dashboard: water, energy, climate, lights, and open maintenance.">
+  <title>San Rafael Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,650&family=Outfit:wght@380;500;620;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="hub-link" href="../">← App Hub</a>
+      <div class="top-actions">
+        <p class="stamp" id="stamp">Loading snapshot…</p>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle dark or light mode">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="wrap hero">
+      <p class="kicker">House dashboard</p>
+      <h1>San Rafael home</h1>
+      <p class="lede" id="lede">Water, power, climate, and lights from the latest house snapshot.</p>
+    </div>
+    <nav class="nav wrap" id="section-nav" aria-label="Dashboard sections">
+      <a href="#now">Now</a>
+      <a href="#water">Water</a>
+      <a href="#energy">Energy</a>
+      <a href="#climate">Climate</a>
+      <a href="#lights">Lights</a>
+      <a href="#issues">Issues</a>
+      <a href="#network" id="nav-network" hidden>Network</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="now" class="section">
+      <div class="status-strip" id="status-strip" aria-live="polite">
+        <article class="status-card" data-status="water">
+          <p class="status-label">Water</p>
+          <p class="status-value" id="now-water">—</p>
+          <p class="status-sub" id="now-water-sub">Flume</p>
+        </article>
+        <article class="status-card" data-status="climate">
+          <p class="status-label">Thermostat</p>
+          <p class="status-value" id="now-climate">—</p>
+          <p class="status-sub" id="now-climate-sub">Nest</p>
+        </article>
+        <article class="status-card" data-status="lights">
+          <p class="status-label">Lights</p>
+          <p class="status-value" id="now-lights">—</p>
+          <p class="status-sub" id="now-lights-sub">Govee</p>
+        </article>
+        <article class="status-card" data-status="alert">
+          <p class="status-label">Last water alert</p>
+          <p class="status-value" id="now-alert">—</p>
+          <p class="status-sub" id="now-alert-sub">Flume</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="water" class="section">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Flume</p>
+          <h2>Water</h2>
+        </div>
+        <p class="section-note" id="water-note"></p>
+      </div>
+
+      <div class="water-kpis" id="water-kpis"></div>
+
+      <article class="panel">
+        <div class="panel-head">
+          <h3>Daily usage</h3>
+          <p>Gallons per day, with leaks, pool fills, and the December sensor gap marked.</p>
+        </div>
+        <div class="chart-box tall"><canvas id="chart-water-daily" aria-label="Daily water usage chart"></canvas></div>
+        <div class="event-list" id="water-events"></div>
+      </article>
+
+      <div class="split">
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Last 48 hours</h3>
+            <p>Minute-level flow, grouped for a smooth phone chart.</p>
+          </div>
+          <div class="chart-box"><canvas id="chart-water-48h" aria-label="Last 48 hours of water flow"></canvas></div>
+        </article>
+        <article class="panel budget-panel">
+          <div class="panel-head">
+            <h3>Month to date</h3>
+            <p id="budget-copy">Usage against the monthly budget.</p>
+          </div>
+          <div class="budget-ring-wrap">
+            <svg class="budget-ring" id="budget-ring" viewBox="0 0 160 160" aria-hidden="true">
+              <circle class="ring-track" cx="80" cy="80" r="64"></circle>
+              <circle class="ring-value" id="budget-ring-value" cx="80" cy="80" r="64"></circle>
+            </svg>
+            <div class="budget-center">
+              <strong id="budget-pct">—</strong>
+              <span>of budget</span>
+            </div>
+          </div>
+          <dl class="budget-stats" id="budget-stats"></dl>
+        </article>
+      </div>
+
+      <article class="panel">
+        <div class="panel-head">
+          <h3>Pool fills and recent incidents</h3>
+          <p>High-flow fills and the timed leak windows from the snapshot.</p>
+        </div>
+        <div class="split tight">
+          <div class="table-wrap"><table id="pool-table"></table></div>
+          <div class="table-wrap"><table id="incident-table"></table></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="energy" class="section">
+      <div class="section-head">
+        <div>
+          <p class="kicker">PG&amp;E</p>
+          <h2>Energy</h2>
+        </div>
+        <p class="section-note" id="energy-note"></p>
+      </div>
+
+      <div class="energy-kpis" id="energy-kpis"></div>
+
+      <article class="panel">
+        <div class="panel-head">
+          <h3>Monthly electric and gas</h3>
+          <p>Calendar-month usage and cost, with the same month a year earlier when the snapshot has it.</p>
+        </div>
+        <div class="seg" role="tablist" aria-label="Energy metric">
+          <button type="button" class="seg-btn active" data-energy-metric="cost">Cost</button>
+          <button type="button" class="seg-btn" data-energy-metric="usage">Usage</button>
+        </div>
+        <div class="chart-box tall"><canvas id="chart-energy-monthly" aria-label="Monthly electric and gas chart"></canvas></div>
+      </article>
+
+      <div class="split">
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Average daily load</h3>
+            <p>Hourly kilowatts. The overnight block after the EV arrived is highlighted.</p>
+          </div>
+          <div class="chart-box"><canvas id="chart-energy-load" aria-label="Average daily electric load profile"></canvas></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Weekday load map</h3>
+            <p>Average kilowatts by weekday and hour.</p>
+          </div>
+          <div class="heatmap" id="energy-heatmap" role="img" aria-label="Weekday hourly electric load heatmap"></div>
+        </article>
+      </div>
+
+      <div class="split">
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Time of use</h3>
+            <p>Share of electric use by PG&amp;E period.</p>
+          </div>
+          <div class="tou" id="energy-tou"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Plan and recent bills</h3>
+            <p id="plan-copy"></p>
+          </div>
+          <div class="table-wrap"><table id="bills-table"></table></div>
+          <div class="plan-compare" id="plan-compare"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <div class="panel-head">
+          <h3>Daily gas</h3>
+          <p>Therms over the last recorded stretch.</p>
+        </div>
+        <div class="chart-box"><canvas id="chart-gas-daily" aria-label="Daily gas usage chart"></canvas></div>
+      </article>
+    </section>
+
+    <section id="climate" class="section">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Nest</p>
+          <h2>Climate</h2>
+        </div>
+      </div>
+      <div class="climate-grid" id="climate-grid"></div>
+    </section>
+
+    <section id="lights" class="section">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Govee</p>
+          <h2>Lights</h2>
+        </div>
+      </div>
+      <div class="lights-grid" id="lights-grid"></div>
+    </section>
+
+    <section id="issues" class="section">
+      <div class="section-head">
+        <div>
+          <p class="kicker">House</p>
+          <h2>Open issues</h2>
+        </div>
+      </div>
+      <div class="issues-list" id="issues-list"></div>
+    </section>
+
+    <!-- Future network slot: shown only when /home/network.json is present. -->
+    <section id="network" class="section" hidden>
+      <div class="section-head">
+        <div>
+          <p class="kicker">Starlink</p>
+          <h2>Network</h2>
+        </div>
+        <p class="section-note" id="network-note"></p>
+      </div>
+      <div class="network-kpis" id="network-kpis"></div>
+      <article class="panel">
+        <div class="panel-head">
+          <h3>Starlink health</h3>
+          <p id="starlink-health-note">Latency, drop rate, obstruction, throughput, uptime, and software from the latest sample.</p>
+        </div>
+        <div class="starlink-grid" id="starlink-health"></div>
+        <div class="chart-box"><canvas id="chart-starlink-latency" aria-label="Starlink latency over the last 15 minutes"></canvas></div>
+      </article>
+      <article class="panel">
+        <div class="panel-head">
+          <h3>Last 24 hours</h3>
+          <p id="starlink-events-note"></p>
+        </div>
+        <div class="event-list" id="starlink-events"></div>
+      </article>
+      <article class="panel">
+        <div class="panel-head">
+          <h3>Home topology</h3>
+          <p>Internet, Starlink dish and router, Linksys Velop mesh, and devices grouped by type. Drag to pan, pinch or scroll to zoom, tap a node for details.</p>
+        </div>
+        <div class="topo-wrap">
+          <canvas id="network-topo" aria-label="Interactive home network topology"></canvas>
+          <div class="topo-detail" id="topo-detail" hidden></div>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel-head">
+          <h3>Devices</h3>
+          <p>One row per physical device. Multi-homed devices list every IP. Search by name, type, IP, vendor, or connection.</p>
+        </div>
+        <label class="search-label">
+          <span class="sr-only">Search devices</span>
+          <input type="search" id="device-search" placeholder="Search devices…" autocomplete="off">
+        </label>
+        <div class="table-wrap"><table id="device-table"></table></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Snapshot for the San Rafael home. Numbers come from <code>data.json</code> and can be replaced without changing the page.</p>
+    <p id="foot-stamp"></p>
+  </footer>
+
+  <div class="error-banner" id="error-banner" hidden></div>
+</body>
+</html>

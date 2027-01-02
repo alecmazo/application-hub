@@ -143,6 +143,24 @@ export const CATALOG: CatalogEntry[] = [
     tags: ["family history", "genealogy", "Mazo", "GitHub Pages"],
   },
   {
+    id: "home",
+    repo: "application-hub",
+    title: "San Rafael Home",
+    tagline:
+      "House dashboard for the San Rafael home: Flume water, PG&E electric and gas, Nest climate, Govee lights, and open maintenance issues.",
+    category: "live",
+    status: "live",
+    launchUrl: "https://alecmazo.github.io/application-hub/home/",
+    alwaysShow: true,
+    preferTagline: true,
+    surfaces: [
+      { label: "Live dashboard", url: "https://alecmazo.github.io/application-hub/home/" },
+      { label: "Data (JSON)", url: "https://github.com/alecmazo/application-hub/blob/main/public/home/data.json" },
+    ],
+    languageHint: "HTML",
+    tags: ["home", "San Rafael", "Flume", "PG&E", "Nest", "Govee", "GitHub Pages"],
+  },
+  {
     id: "workouts",
     repo: "application-hub",
     title: "Muscle Map",
