@@ -15,7 +15,7 @@ The public file uses **San Rafael home** in place of the street address. Device 
 
 ## Network slot
 
-A Network section is already in the page. It stays hidden until [`network.json`](network.json) exists next to `data.json`. Expected shape:
+A Network section is already in the page. It stays hidden until [`network.json`](network.json) exists next to `data.json`. The published snapshot includes Starlink health, topology, and one row per physical device. Expected shape:
 
 ```json
 {
@@ -38,4 +38,4 @@ A Network section is already in the page. It stays hidden until [`network.json`]
 }
 ```
 
-The public page shows names, types, IPs, vendors, and connections. MAC addresses are not rendered.
+The public page shows names, types, IPs, vendors, connections, and a quiet confirmed/inferred mark. MAC addresses, hardware IDs, and WAN addresses stay out of the published file. Multi-homed devices share a `physical_device_id` and appear once with every IP.

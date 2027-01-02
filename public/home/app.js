@@ -216,9 +216,13 @@
     );
   }
 
+  function esc(s) {
+    return String(s ?? "—").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  }
+
   function table(headers, rows) {
     return `<thead><tr>${headers.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${
-      rows.map((r) => `<tr>${r.map((c) => `<td>${c ?? "—"}</td>`).join("")}</tr>`).join("")
+      rows.map((r) => `<tr>${r.map((c) => `<td>${typeof c === "string" && c.startsWith("<span class=\"conf\">") ? c : esc(c)}</td>`).join("")}</tr>`).join("")
     }</tbody>`;
   }
 
@@ -585,95 +589,219 @@
   }
 
   /* ---------- Network (optional network.json) ---------- */
-  const topo = { nodes: [], edges: [], scale: 1, ox: 0, oy: 0, drag: null, selected: null };
+  const topo = { nodes: [], edges: [], scale: 0.82, ox: 0, oy: 0, drag: null, pinch: null, selected: null };
 
-  function pick(obj, keys) {
-    if (!obj) return "";
-    for (const k of keys) if (obj[k] != null && obj[k] !== "") return obj[k];
-    return "";
+  function mbps(bps) {
+    if (bps == null || Number.isNaN(Number(bps))) return "—";
+    return `${fmt.n(Number(bps) / 1e6, 2)} Mbps`;
+  }
+
+  function pct(v, digits = 2) {
+    if (v == null || Number.isNaN(Number(v))) return "—";
+    return `${fmt.n(Number(v) * 100, digits)}%`;
+  }
+
+  function reasonLabel(reason) {
+    return String(reason || "event").replace(/^EVENT_REASON_/, "").replaceAll("_", " ").toLowerCase();
+  }
+
+  function physicalDevices(net) {
+    if (Array.isArray(net.physical_devices) && net.physical_devices.length) {
+      const byId = new Map();
+      (net.devices || []).forEach((d) => {
+        const id = d.physical_device_id || d.ip;
+        if (!byId.has(id)) byId.set(id, []);
+        byId.get(id).push(d);
+      });
+      return net.physical_devices.map((p) => {
+        const rows = byId.get(p.id) || [];
+        const first = rows[0] || {};
+        return {
+          ...first,
+          id: p.id,
+          name: p.name || first.name,
+          type: p.type || first.type,
+          confidence: p.confidence || first.confidence,
+          ips: p.ips || rows.map((r) => r.ip).filter(Boolean),
+          subnets: [...new Set(rows.map((r) => r.subnet).filter(Boolean))],
+          parents: [...new Set(rows.map((r) => r.parent).filter(Boolean))],
+          vendor: rows.map((r) => r.vendor).find(Boolean) || first.vendor,
+          connection: [...new Set(rows.map((r) => r.connection).filter((v) => v && v !== "unknown"))].join(", ") || first.connection,
+          rows,
+        };
+      });
+    }
+    const groups = new Map();
+    (net.devices || []).forEach((d) => {
+      const id = d.physical_device_id || d.ip;
+      if (!groups.has(id)) groups.set(id, { ...d, id, ips: [], subnets: [], parents: [], rows: [] });
+      const g = groups.get(id);
+      if (d.ip && !g.ips.includes(d.ip)) g.ips.push(d.ip);
+      if (d.subnet && !g.subnets.includes(d.subnet)) g.subnets.push(d.subnet);
+      if (d.parent && !g.parents.includes(d.parent)) g.parents.push(d.parent);
+      g.rows.push(d);
+    });
+    return [...groups.values()];
   }
 
   function renderNetwork(net) {
     $("network").hidden = false;
     $("nav-network").hidden = false;
-    $("network-note").textContent = net.scanned_at ? `Scanned ${formatPT(net.scanned_at)}` : "";
+    $("network-note").textContent = net.scanned_at_display || (net.scanned_at ? `Scanned ${formatPT(net.scanned_at)}` : "");
     const dish = net.starlink?.dish || {};
     const router = net.starlink?.router || {};
-    const devices = net.devices || [];
+    const history = dish.history || {};
+    const devices = physicalDevices(net);
+    const lossCount = history.event_counts_last_24h?.EVENT_REASON_HIGH_DOWNLINK_PACKET_LOSS
+      ?? (history.events_last_24h || []).filter((e) => e.reason === "EVENT_REASON_HIGH_DOWNLINK_PACKET_LOSS").length;
     $("network-kpis").innerHTML = [
-      kpi("Dish", pick(dish, ["state", "status", "connected"]) || "Present", pick(dish, ["uptime", "software", "id"]) || "Starlink"),
-      kpi("Starlink router", pick(router, ["state", "status"]) || "Present", pick(router, ["ip", "ssid", "clients"]) || ""),
-      kpi("Devices", String(devices.length), `${new Set(devices.map((d) => d.type).filter(Boolean)).size} types`),
-      kpi("Subnets", String(new Set(devices.map((d) => d.subnet).filter(Boolean)).size || 1), "Seen on the scan"),
+      kpi("Dish", dish.state || "Present", `${dish.uptime || "—"} · ${dish.ip || ""}`),
+      kpi("Latency", dish.ping_latency_ms == null ? "—" : `${fmt.n(dish.ping_latency_ms, 1)} ms`, `Router POP ${router.pop_ping_latency_ms == null ? "—" : `${fmt.n(router.pop_ping_latency_ms, 1)} ms`}`),
+      kpi("Physical devices", String(devices.length), `${(net.devices || []).length} IP entries`),
+      kpi("Packet-loss events", String(lossCount || 0), "High downlink loss in 24h"),
     ].join("");
-    buildTopology(net);
+
+    $("starlink-health-note").textContent = dish.throughput_note || "Live traffic, not a speed test.";
+    $("starlink-health").innerHTML = [
+      kpi("Drop rate", pct(dish.drop_rate, 2), history.pop_ping_drop_rate?.all ? `15 min avg ${pct(history.pop_ping_drop_rate.all.avg, 2)}` : ""),
+      kpi("Obstruction", pct(dish.obstruction_fraction, 2), dish.currently_obstructed ? "Currently obstructed" : "Clear view"),
+      kpi("Throughput", `${mbps(dish.downlink_throughput_bps)} down`, `${mbps(dish.uplink_throughput_bps)} up`),
+      kpi("Uptime", dish.uptime || "—", `Router ${router.uptime || "—"}`),
+      kpi("Dish software", dish.software_version || "—", dish.software_update_state || ""),
+      kpi("Router software", router.software_version || "—", router.model || router.ip || ""),
+      kpi("Signal", dish.signal_quality == null ? "—" : fmt.n(dish.signal_quality, 2), dish.ethernet_speed_mbps ? `${fmt.n(dish.ethernet_speed_mbps, 0)} Mbps Ethernet` : ""),
+      kpi("15 min latency", history.pop_ping_latency_ms?.all ? `${fmt.n(history.pop_ping_latency_ms.all.avg, 1)} ms avg` : "—", history.pop_ping_latency_ms?.all ? `p95 ${fmt.n(history.pop_ping_latency_ms.all.p95, 1)} ms` : ""),
+    ].join("");
+
+    const events = history.events_last_24h || [];
+    $("starlink-events-note").textContent = `${lossCount || 0} high downlink packet-loss events, plus ${(history.event_counts_last_24h?.EVENT_REASON_OUTAGE_NO_PINGS || 0) + (history.event_counts_last_24h?.EVENT_REASON_OUTAGE_UNKNOWN || 0)} short outages.`;
+    $("starlink-events").innerHTML = events.map((ev) => `
+      <article class="event">
+        <span class="tag ${String(ev.reason || "").includes("OUTAGE") ? "leak" : "gap"}">${reasonLabel(ev.reason)}</span>
+        <div>
+          <h4>${formatPT(ev.started_at)}</h4>
+          <p>${fmt.n(ev.duration_s, ev.duration_s < 1 ? 2 : 1)} s · ${String(ev.severity || "").replace("EVENT_SEVERITY_", "").toLowerCase()}</p>
+        </div>
+      </article>
+    `).join("") || `<article class="event"><h4>No events in the last 24 hours</h4></article>`;
+
+    const minutes = history.pop_ping_latency_ms?.minute_averages_oldest_first || [];
+    if (window.Chart && minutes.length) {
+      const c = chartColors();
+      upsertChart("starlinkLatency", "chart-starlink-latency", {
+        type: "line",
+        data: {
+          labels: minutes.map((_, i) => `${minutes.length - 1 - i}m ago`),
+          datasets: [{
+            label: "POP ping ms",
+            data: minutes,
+            borderColor: c.water,
+            backgroundColor: "rgba(78,205,196,0.16)",
+            fill: true,
+            tension: 0.3,
+            pointRadius: 0,
+          }],
+        },
+        options: baseChartOptions("ms"),
+      });
+    }
+
+    buildTopology(net, devices);
     drawTopology();
     renderDeviceTable(devices, "");
     $("device-search").oninput = (e) => renderDeviceTable(devices, e.target.value);
   }
 
+  function confMark(confidence) {
+    if (!confidence) return "";
+    return `<span class="conf">${confidence}</span>`;
+  }
+
   function renderDeviceTable(devices, query) {
     const q = query.trim().toLowerCase();
-    const rows = devices.filter((d) => !q || [d.name, d.type, d.ip, d.subnet, d.vendor, d.connection, d.source].join(" ").toLowerCase().includes(q));
+    const rows = devices.filter((d) => !q || [d.name, d.type, (d.ips || []).join(" "), (d.subnets || []).join(" "), d.vendor, d.connection, d.confidence].join(" ").toLowerCase().includes(q));
     $("device-table").innerHTML = table(
-      ["Name", "Type", "IP", "Subnet", "Vendor", "Connection", "Confidence"],
-      rows.map((d) => [d.name, d.type, d.ip, d.subnet, d.vendor, d.connection, d.confidence]),
+      ["Name", "Type", "IP", "Vendor", "Connection", "Confidence"],
+      rows.map((d) => [d.name, d.type, (d.ips || [d.ip]).filter(Boolean).join(", "), d.vendor, d.connection, confMark(d.confidence)]),
     );
   }
 
-  function buildTopology(net) {
-    const devices = net.devices || [];
+  function buildTopology(net, devices) {
     const nodes = [];
     const edges = [];
     const add = (node) => { nodes.push(node); return node; };
-    add({ id: "internet", label: "Internet", kind: "core", x: 0, y: 0 });
-    add({ id: "dish", label: "Starlink dish", kind: "core", x: 0, y: 90, meta: net.starlink?.dish });
-    add({ id: "sl-router", label: "Starlink router", kind: "core", x: 0, y: 180, meta: net.starlink?.router });
-    edges.push(["internet", "dish"], ["dish", "sl-router"]);
-
-    const subnets = [...new Set(devices.map((d) => d.subnet).filter(Boolean))];
-    const second = subnets.find((s) => /192\.168\.(?!1\.)/.test(s)) || subnets[1];
-    if (second) {
-      add({ id: "router-2", label: `Second router`, kind: "core", x: 220, y: 180, meta: { subnet: second } });
-      edges.push(["sl-router", "router-2"]);
-    }
-
-    const groups = new Map();
-    devices.forEach((d) => {
-      const type = d.type || "device";
-      if (!groups.has(type)) groups.set(type, []);
-      groups.get(type).push(d);
+    const core = Object.fromEntries((net.topology?.nodes || []).map((n) => [n.id, n]));
+    add({ id: "internet", label: "Internet", kind: "core", x: 0, y: 0, meta: core.internet });
+    add({ id: "starlink-dish", label: "Starlink dish", sub: core["starlink-dish"]?.ip || "192.168.100.1", kind: "core", x: 0, y: 88, meta: { ...(net.starlink?.dish || {}), ip: "192.168.100.1" } });
+    add({ id: "starlink-router", label: "Starlink router", sub: "192.168.1.1", kind: "core", x: 0, y: 176, meta: { ...(net.starlink?.router || {}), ip: "192.168.1.1" } });
+    add({ id: "linksys-main", label: "Linksys Velop", sub: "192.168.1.190 · 10.138.1.1", kind: "core", x: 250, y: 176, meta: { name: "Linksys Velop", ip: "10.138.1.1", wan_ip: "192.168.1.190", type: "router" } });
+    add({ id: "linksys-node-12893", label: "Velop node", sub: "10.138.1.229", kind: "core", x: 250, y: 264, meta: { name: "Linksys12893", ip: "10.138.1.229", type: "mesh node", confidence: "inferred" } });
+    (net.topology?.edges || [
+      { from: "internet", to: "starlink-dish" },
+      { from: "starlink-dish", to: "starlink-router" },
+      { from: "starlink-router", to: "linksys-main" },
+      { from: "linksys-main", to: "linksys-node-12893" },
+    ]).forEach((e) => {
+      if (["subnet-starlink", "subnet-linksys"].includes(e.from) || ["subnet-starlink", "subnet-linksys"].includes(e.to)) return;
+      edges.push([e.from, e.to]);
     });
-    let gi = 0;
-    for (const [type, list] of groups) {
-      const parent = second && list.some((d) => d.subnet === second) ? "router-2" : "sl-router";
-      const gx = (gi - (groups.size - 1) / 2) * 170;
-      const gy = 300;
-      const gid = `group-${type}`;
-      add({ id: gid, label: type, kind: "group", x: gx, y: gy });
-      edges.push([parent, gid]);
-      list.forEach((d, i) => {
-        const col = i % 3;
-        const row = Math.floor(i / 3);
-        const id = `dev-${gi}-${i}`;
-        add({
-          id,
-          label: d.name || d.ip || "Device",
-          sub: d.ip || "",
-          kind: "device",
-          x: gx + (col - 1) * 70,
-          y: gy + 70 + row * 58,
-          meta: d,
-        });
-        edges.push([gid, id]);
+    if (!edges.some((e) => e[0] === "starlink-router" && e[1] === "linksys-main")) edges.push(["starlink-router", "linksys-main"]);
+    if (!edges.some((e) => e[0] === "linksys-main" && e[1] === "linksys-node-12893")) edges.push(["linksys-main", "linksys-node-12893"]);
+
+    const skip = new Set(["starlink-dish", "starlink-router", "linksys-main", "linksys-node-12893"]);
+    const buckets = { starlink: [], linksys: [], both: [] };
+    devices.forEach((d) => {
+      if (skip.has(d.id)) return;
+      const parents = d.parents || [];
+      const onStarlink = parents.includes("starlink-router") || (d.subnets || []).includes("192.168.1.0/24");
+      const onLinksys = parents.includes("linksys-main") || (d.subnets || []).includes("10.138.1.0/24");
+      if (onStarlink && onLinksys) buckets.both.push(d);
+      else if (onLinksys) buckets.linksys.push(d);
+      else buckets.starlink.push(d);
+    });
+
+    function placeGroups(list, parentId, originX, originY) {
+      const groups = new Map();
+      list.forEach((d) => {
+        const type = d.type || "device";
+        if (!groups.has(type)) groups.set(type, []);
+        groups.get(type).push(d);
       });
-      gi += 1;
+      let y = originY;
+      for (const [type, items] of groups) {
+        const gid = `${parentId}-${type}`;
+        add({ id: gid, label: type, kind: "group", x: originX, y });
+        edges.push([parentId, gid]);
+        const cols = Math.min(4, Math.max(1, items.length));
+        items.forEach((d, i) => {
+          const col = i % cols;
+          const row = Math.floor(i / cols);
+          const id = `dev-${d.id}`;
+          add({
+            id,
+            label: d.name || d.ips?.[0] || "Device",
+            sub: (d.ips || []).join(" · "),
+            kind: "device",
+            inferred: d.confidence === "inferred" || d.confidence === "unknown",
+            x: originX + (col - (cols - 1) / 2) * 92,
+            y: y + 70 + row * 62,
+            meta: d,
+          });
+          edges.push([gid, id]);
+        });
+        y += 92 + Math.ceil(items.length / cols) * 62;
+      }
     }
+
+    placeGroups(buckets.starlink, "starlink-router", -260, 300);
+    placeGroups(buckets.both, "starlink-router", 0, 300);
+    placeGroups(buckets.linksys, "linksys-main", 280, 360);
+
     topo.nodes = nodes;
     topo.edges = edges;
-    topo.scale = 1;
+    topo.scale = window.innerWidth < 560 ? 0.4 : 0.78;
     topo.ox = 0;
-    topo.oy = 0;
+    topo.oy = 8;
   }
 
   function drawTopology() {
@@ -708,6 +836,7 @@
       ctx.fillStyle = n.kind === "core" ? c.water : n.kind === "group" ? c.energy : c.card;
       ctx.strokeStyle = topo.selected === n.id ? c.tx : c.line;
       ctx.lineWidth = topo.selected === n.id ? 2.4 : 1;
+      ctx.globalAlpha = n.inferred ? 0.72 : 1;
       const r = n.kind === "device" ? 16 : 22;
       ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
       ctx.fill();
@@ -715,11 +844,15 @@
       ctx.fillStyle = n.kind === "device" ? c.tx : "#10211e";
       ctx.font = "11px Outfit, sans-serif";
       ctx.textAlign = "center";
-      ctx.fillText(n.label.slice(0, 16), n.x, n.y + r + 12);
-      if (n.sub) {
-        ctx.fillStyle = c.mut;
-        ctx.fillText(n.sub, n.x, n.y + r + 24);
+      const showDetail = n.kind !== "device" || topo.scale >= 0.42 || topo.selected === n.id;
+      if (showDetail) {
+        ctx.fillText(String(n.label || "").slice(0, 18), n.x, n.y + r + 12);
+        if (n.sub) {
+          ctx.fillStyle = c.mut;
+          ctx.fillText(String(n.sub).slice(0, 28), n.x, n.y + r + 24);
+        }
       }
+      ctx.globalAlpha = 1;
     });
     ctx.restore();
   }
@@ -734,29 +867,50 @@
   function bindTopology() {
     const canvas = $("network-topo");
     if (!canvas) return;
+    const pointers = new Map();
     canvas.addEventListener("pointerdown", (e) => {
       canvas.setPointerCapture(e.pointerId);
+      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pointers.size === 2) {
+        const [a, b] = [...pointers.values()];
+        topo.pinch = { dist: Math.hypot(a.x - b.x, a.y - b.y), scale: topo.scale };
+        topo.drag = null;
+        return;
+      }
       const node = hitNode(canvas, e.clientX, e.clientY);
       topo.drag = { x: e.clientX, y: e.clientY, ox: topo.ox, oy: topo.oy, node };
     });
     canvas.addEventListener("pointermove", (e) => {
+      if (pointers.has(e.pointerId)) pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (topo.pinch && pointers.size === 2) {
+        const [a, b] = [...pointers.values()];
+        const dist = Math.hypot(a.x - b.x, a.y - b.y);
+        topo.scale = Math.max(0.35, Math.min(2.4, topo.pinch.scale * (dist / topo.pinch.dist)));
+        drawTopology();
+        return;
+      }
       if (!topo.drag) return;
       topo.ox = topo.drag.ox + (e.clientX - topo.drag.x);
       topo.oy = topo.drag.oy + (e.clientY - topo.drag.y);
       drawTopology();
     });
-    canvas.addEventListener("pointerup", (e) => {
+    const endPointer = (e) => {
+      pointers.delete(e.pointerId);
+      if (pointers.size < 2) topo.pinch = null;
       if (topo.drag?.node && Math.hypot(e.clientX - topo.drag.x, e.clientY - topo.drag.y) < 6) {
         const n = topo.drag.node;
         topo.selected = n.id;
         const detail = $("topo-detail");
         const meta = n.meta || {};
         detail.hidden = false;
-        detail.innerHTML = `<strong>${n.label}</strong> ${n.sub || meta.ip || ""}<div class="status-sub">${[meta.type, meta.vendor, meta.connection, meta.subnet, meta.confidence].filter(Boolean).join(" · ")}</div>`;
+        const ips = (meta.ips || [meta.ip, meta.wan_ip]).filter(Boolean).join(" · ");
+        detail.innerHTML = `<strong>${esc(n.label)}</strong> ${esc(ips || n.sub || "")}<div class="status-sub">${[meta.type, meta.vendor, meta.connection, (meta.subnets || [meta.subnet]).filter(Boolean).join(", "), meta.confidence].filter(Boolean).map(esc).join(" · ")}</div>`;
         drawTopology();
       }
       topo.drag = null;
-    });
+    };
+    canvas.addEventListener("pointerup", endPointer);
+    canvas.addEventListener("pointercancel", endPointer);
     canvas.addEventListener("wheel", (e) => {
       e.preventDefault();
       topo.scale = Math.max(0.45, Math.min(2.4, topo.scale * (e.deltaY > 0 ? 0.92 : 1.08)));
